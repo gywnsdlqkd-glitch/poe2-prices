@@ -41,7 +41,7 @@
         {"q": "\"거래 적음\"은 무슨 뜻인가요?", "a": ["24시간 동안 거래된 것이 30개 또는 신성한 오브 20개어치가 안 되는 품목입니다.", "몇 사람의 거래로도 값이 크게 흔들려서 최저·최고와 비교하지 않습니다."]},
         {"q": "엑잘과 신성 가운데 무엇으로 적나요?", "a": ["신성한 오브 1개보다 낮은 값은 엑잘로, 그 이상은 신성으로 적습니다.", "신성한 오브는 엑잘로, 엑잘티드 오브는 신성으로 적습니다."]},
         {"q": "카카오 서버와 글로벌 서버의 시세가 다른가요?", "a": ["두 서버의 거래소에는 같은 매물이 올라오고, 화폐 거래소 기록도 나뉘어 있지 않습니다.", "그래서 표도 하나입니다."]},
-        {"q": "장비 시세도 볼 수 있나요?", "a": ["이 표에는 화폐 거래소에서 거래되는 품목만 있습니다.", "장비는 옵션마다 값이 달라서, 게임에서 아이템에 Ctrl+C 하면 시세가 뜨는 Poe2PriceCheck 프로그램으로 봅니다."]}
+        {"q": "장비 시세도 볼 수 있나요?", "a": ["이 표에는 화폐 거래소에서 거래되는 품목만 있습니다.", "장비는 옵션마다 값이 달라서, 게임에서 아이템에 마우스를 올리고 Ctrl+E를 누르면 시세가 뜨는 Poe2PriceCheck 프로그램으로 봅니다."]}
       ]
     },
     "cat": {
@@ -610,7 +610,7 @@
         {"q": "How are the prices calculated?", "a": ["From the hourly Currency Exchange records that Grinding Gear Games publishes, using the amounts that actually changed hands.", "Trades are added from the newest one back until they reach 20 Divine Orbs in value, going back at most 24 hours before that newest trade.", "Trades more than 3 times away from the usual price are left out."]},
         {"q": "What does \"Low volume\" mean?", "a": ["Fewer than 30 units, or less than 20 Divine Orbs' worth, changed hands in the last 24 hours.", "A few trades can swing such a price, so it is not compared with its low and high."]},
         {"q": "Are prices in Exalted or Divine Orbs?", "a": ["Anything below one Divine Orb is shown in Exalted Orbs, the rest in Divine Orbs.", "The Divine Orb is shown in Exalted Orbs and the Exalted Orb in Divine Orbs."]},
-        {"q": "Can I look up gear prices here?", "a": ["Only items traded on the Currency Exchange are listed.", "Gear prices depend on the mods, so check them in game with the Poe2PriceCheck app: press Ctrl+C on an item."]}
+        {"q": "Can I look up gear prices here?", "a": ["Only items traded on the Currency Exchange are listed.", "Gear prices depend on the mods, so check them in game with the Poe2PriceCheck app: press Ctrl+E on an item."]}
       ]
     },
     "cat": {
