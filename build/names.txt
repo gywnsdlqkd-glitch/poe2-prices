@@ -700,3 +700,4 @@ SoulCores/UlamansGaze		Ulaman's Gaze	울라만의 응시
 Ultimatum/TrialmasterKey1		Cowardly Fate	비겁한 운명
 Ultimatum/TrialmasterKey2		Deadly Fate	치명적인 운명
 Ultimatum/TrialmasterKey3		Victorious Fate	승리의 운명
+Currency/ConquerorsBloodmoon		Mark of Silas	실라스의 징표
