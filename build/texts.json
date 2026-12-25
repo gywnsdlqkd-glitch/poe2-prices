@@ -1,0 +1,1171 @@
+{
+  "_쓰는법": [
+    "index 는 첫 쪽, cat 은 종류 쪽, emotion 은 액체 감정 조합 쪽, item 은 품목 쪽(종류별), special 은 품목별로 덮어쓰는 글. 종류는 prices.json 의 cat 이고 없는 종류는 other 를 쓴다. cat 에 글이 없는 종류는 자기 쪽을 만들지 않는다.",
+    "배열은 한 칸이 한 문장이다. 모르는 값이 든 문장은 빼고 이으며, 남은 문장이 없으면 그 글(묻고 답하기는 그 물음)을 뺀다.",
+    "자리표시자: {ko} {en} 이름 · {price} {unit} 지금 1개의 값 · {day} 24시간 전과의 차이 · {week} 7일 전과의 차이 · {updated} 자료 시각 · {league} 리그 · {count} 품목 수. 첫 쪽과 종류 쪽에는 뒤의 셋만 있고, 종류 쪽의 {count} 는 그 종류의 수, emotion(액체 감정 조합 쪽)의 {count} 는 조합의 수다.",
+    "special 은 주소에 쓰는 이름(slug)이 match(정규식)에 맞는 첫 줄만 쓰고, 거기 적힌 칸만 덮어쓴다. \"use\": false 는 그 글이 이미 쓰임을 말하고 있어 품목 쪽에 쓰임 한 줄(uses.txt)을 따로 두지 않는다는 표시다.",
+    "open 은 사이트맵에 넣을 품목이다. 나머지 품목 쪽에는 noindex 를 붙이고, 비우면 모두 넣는다."
+  ],
+  "open": [
+    "divine-orb", "chaos-orb", "omen-of-light", "omen-of-whittling", "mirror-of-kalandra", "exalted-orb",
+    "hinekoras-lock", "orb-of-annulment", "omen-of-abyssal-echoes", "perfect-exalted-orb", "atziris-communion", "ancient-jawbone",
+    "voranas-siege", "perfect-chaos-orb", "aldurs-legacy", "ataluis-bloodletting", "omen-of-sinistral-erasure", "omen-of-sinistral-annulment",
+    "perfect-flux", "fracturing-orb", "omen-of-dextral-annulment", "perfect-orb-of-augmentation", "omen-of-dextral-erasure", "uul-netols-embrace",
+    "perfect-jewellers-orb", "khatals-rejuvenation", "raven-touched-shard", "diallas-desire", "uncut-skill-gem-level-20", "rigwalds-ferocity",
+    "concentrated-liquid-isolation", "kulemaks-invitation", "faded-crisis-fragment", "auric-gold", "ravens-reflection", "ancient-crisis-fragment",
+    "weathered-crisis-fragment", "greater-chaos-orb", "ancient-rib", "silas-hunger", "sanguine-iron", "simulacrum",
+    "ancient-collarbone", "head-of-the-king", "rakiatas-flow", "reaver-catalyst", "incurable-hide", "seviras-second-signet",
+    "seviras-third-signet", "breachlord-sac", "seviras-first-signet", "omen-of-sinistral-necromancy", "her-declaration", "sovereign-iron",
+    "masterwork-rune", "vaal-orb", "eternal-gold", "tecrods-gaze", "omen-of-chance", "an-audience-with-the-king",
+    "architects-orb", "concentrated-liquid-suffering", "undying-hide", "uncut-spirit-gem-level-20", "liquid-verisium", "preserved-collarbone",
+    "potent-liquid-ferocity", "orb-of-chance", "omen-of-dextral-necromancy", "medveds-felling", "astrids-creativity", "sibilant-catalyst",
+    "uhtreds-augury", "bloodvial-of-komaki", "zerphis-infamy", "vaal-blacksmiths-infuser", "concentrated-liquid-fear", "vaal-cultivation-orb",
+    "bloodvial-of-eldra", "xophs-pyre", "greater-exalted-orb", "armourers-scrap", "vaal-catalysing-infuser", "tuls-stillness",
+    "simulacrum-splinter", "uhtreds-omen", "xophs-catalyst", "perfect-orb-of-transmutation", "eshs-radiance", "core-destabiliser",
+    "omen-of-amelioration", "breachstone", "uhtreds-saga", "origin-core", "perfect-iron-rune", "orb-of-extraction",
+    "guatelitzis-thesis", "origin-spark", "uhtreds-exodus", "expedition-logbook", "verisium", "scroll-of-wisdom",
+    "orb-of-alchemy", "breach-splinter", "orb-of-augmentation", "blacksmiths-whetstone", "regal-orb", "orb-of-transmutation",
+    "gemcutters-prism", "greater-orb-of-augmentation", "greater-orb-of-transmutation", "uncut-support-gem-level-5", "artificers-orb", "flesh-catalyst",
+    "arcanists-etcher", "omen-of-bartering", "omen-of-greater-exaltation", "glassblowers-bauble", "neural-catalyst", "adaptive-catalyst",
+    "eshs-catalyst", "tuls-catalyst", "greater-regal-orb", "carapace-catalyst", "preserved-rib"
+  ],
+  "ko": {
+    "index": {
+      "title": "POE2 시세표 - 패스 오브 엑자일 2 화폐·룬·징조·에센스 시세",
+      "description": ["패스 오브 엑자일 2(POE2) 신성한 오브·엑잘티드 오브와 룬, 징조, 에센스, 젬 {count}개 품목의 시세.", "1시간마다 갱신, 오늘 오른 것과 내린 것, 7일 가격 그래프."],
+      "h1": "POE2 시세표",
+      "intro": ["{league} 리그 화폐 거래소에서 실제로 거래된 1개의 값."],
+      "faq": [
+        {"q": "시세는 얼마나 자주 바뀌나요?", "a": ["1시간마다 새로 만듭니다.", "지금 값에는 {updated}까지의 거래가 들어 있습니다."]},
+        {"q": "값은 어떻게 셈하나요?", "a": ["Grinding Gear Games가 공개하는 화폐 거래소의 시간별 거래 기록에서, 실제로 바뀐 수량으로 셈합니다.", "가장 최근 거래부터 신성한 오브 20개어치가 모일 때까지, 길어도 그 거래보다 24시간 앞선 것까지 더합니다.", "평소 값에서 3배 넘게 벗어난 거래는 뺍니다."]},
+        {"q": "\"거래 적음\"은 무슨 뜻인가요?", "a": ["24시간 동안 거래된 것이 30개 또는 신성한 오브 20개어치가 안 되는 품목입니다.", "몇 사람의 거래로도 값이 크게 흔들려서 최저·최고와 비교하지 않습니다."]},
+        {"q": "엑잘과 신성 가운데 무엇으로 적나요?", "a": ["신성한 오브 1개보다 낮은 값은 엑잘로, 그 이상은 신성으로 적습니다.", "신성한 오브는 엑잘로, 엑잘티드 오브는 신성으로 적습니다."]},
+        {"q": "카카오 서버와 글로벌 서버의 시세가 다른가요?", "a": ["두 서버의 거래소에는 같은 매물이 올라오고, 화폐 거래소 기록도 나뉘어 있지 않습니다.", "그래서 표도 하나입니다."]},
+        {"q": "장비 시세도 볼 수 있나요?", "a": ["이 표에는 화폐 거래소에서 거래되는 품목만 있습니다.", "장비는 옵션마다 값이 달라서, 게임에서 아이템에 Ctrl+C 하면 시세가 뜨는 Poe2PriceCheck 프로그램으로 봅니다."]}
+      ]
+    },
+    "cat": {
+      "currency": {
+        "title": "패스 오브 엑자일 2 화폐 시세 - POE2 디바인·엑잘티드·카오스 오브 환율",
+        "description": ["POE2 화폐 {count}종의 지금 시세와 쓰임.", "디바인(신성한 오브)·엑잘티드 오브·카오스 오브의 환율과 제작 재료의 값을 1시간마다 갱신."],
+        "h1": "POE2 화폐 시세",
+        "intro": ["아이템을 만들 때도 값을 치를 때도 쓰는 오브와 제작 재료 {count}종의 값과 쓰임.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "rune": {
+        "title": "패스 오브 엑자일 2 룬 시세 - POE2 룬 가격과 부위별 효과",
+        "description": ["POE2 룬 {count}종의 지금 시세와 부위별 효과.", "오늘 오른 룬과 내린 룬, 거래가 많은 룬을 1시간마다 갱신."],
+        "h1": "POE2 룬 시세",
+        "intro": ["장비의 증강물 홈에 장착하는 룬 {count}종의 값과 부위별 효과.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "omen": {
+        "title": "패스 오브 엑자일 2 징조 시세 - POE2 징조 가격과 효과",
+        "description": ["POE2 징조 {count}종의 지금 시세와 효과.", "빛·절사·심연의 메아리·좌측 말소의 징조까지, 오늘 오른 것과 내린 것을 1시간마다 갱신."],
+        "h1": "POE2 징조 시세",
+        "intro": ["소지품에서 활성화해 두면 한 번 발동하고 없어지는 징조 {count}종의 값과 효과.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "essence": {
+        "title": "패스 오브 엑자일 2 에센스 시세 - POE2 에센스 가격과 효과",
+        "description": ["POE2 에센스 {count}종의 지금 시세와 효과.", "하위·상위·완벽한 에센스의 값을 1시간마다 갱신."],
+        "h1": "POE2 에센스 시세",
+        "intro": ["아이템에 정해진 속성을 붙이는 에센스 {count}종의 값과 효과.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "soulcore": {
+        "title": "패스 오브 엑자일 2 영혼 핵·우상 시세 - POE2 증강물 가격과 효과",
+        "description": ["POE2 영혼 핵·우상 등 증강물 {count}종의 지금 시세와 부위별 효과.", "오늘 오른 것과 내린 것, 거래가 많은 것을 1시간마다 갱신."],
+        "h1": "POE2 영혼 핵·우상 시세",
+        "intro": ["장비의 홈에 장착하는 영혼 핵·우상 등 증강물 {count}종의 값과 부위별 효과.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "gem": {
+        "title": "패스 오브 엑자일 2 젬 시세 - POE2 혈통 보조 젬·미가공 젬 가격",
+        "description": ["POE2 혈통 보조 젬과 미가공 젬 {count}종의 지금 시세와 효과.", "레벨마다 따로 거래되는 미가공 젬의 값도 1시간마다 갱신."],
+        "h1": "POE2 젬 시세",
+        "intro": ["퀄리티도 타락도 없는 혈통 보조 젬과 미가공 젬 {count}종의 값과 효과.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      },
+      "fragment": {
+        "title": "패스 오브 엑자일 2 조각·열쇠 시세 - POE2 균열석·복제된 영토 가격",
+        "description": ["POE2 조각·열쇠 {count}종의 지금 시세와 쓰는 곳.", "균열석·복제된 영토·성유물 보관실 열쇠의 값을 1시간마다 갱신."],
+        "h1": "POE2 조각·열쇠 시세",
+        "intro": ["보스에게 도전하거나 지역을 여는 조각과 열쇠 {count}종의 값과 쓰는 곳.", "{league} 리그 화폐 거래소에서 실제로 거래된 값."]
+      }
+    },
+    "emotion": {
+      "title": "패스 오브 엑자일 2 액체 감정 조합표 - POE2 목걸이 성유 패시브와 재료 값",
+      "description": "POE2 목걸이에 붙이는 패시브 {count}가지의 액체 감정 조합. 감정 셋을 넣는 차례와 재료 값 합계. 이름이나 효과로 찾고, 가진 감정만으로 되는 것 고르기.",
+      "h1": "POE2 액체 감정 조합",
+      "intro": "액체 감정 셋을 주입해 목걸이에 붙이는 패시브 {count}가지와 재료 값. 같은 재료라도 넣는 차례가 바뀌면 다른 패시브. 게임 1.0 자료 기준."
+    },
+    "item": {
+      "currency": {
+        "name": "화폐",
+        "title": "{ko} 시세 - POE2 화폐 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 화폐 거래소의 실제 거래로 1시간마다 갱신."],
+        "h1": "{ko} 시세",
+        "intro": ["{league} 리그 화폐 거래소에서 거래된 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "rune": {
+        "name": "룬",
+        "title": "{ko} 시세 - POE2 룬 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 장비의 증강물 홈에 장착하는 룬."],
+        "h1": "{ko} 시세",
+        "intro": ["장비의 증강물 홈에 장착하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "장착한 뒤에 빼서 팔 수 있나요?", "a": ["홈에 장착한 것은 그대로 빼서 다시 쓸 수 없습니다.", "추출의 오브를 쓰면 장비가 없어지는 대신 장착한 증강물을 돌려받습니다. 홈에 귀속되는 증강물은 돌려받지 못합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "omen": {
+        "name": "징조",
+        "title": "{ko} 시세 - POE2 징조 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 소지품에서 활성화해 쓰는 징조."],
+        "h1": "{ko} 시세",
+        "intro": ["소지품에서 활성화해 쓰는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "징조는 여러 번 쓸 수 있나요?", "a": ["소지품에서 우클릭해 활성화해 두면 정해진 때에 효과가 발동하고, 발동한 징조는 없어집니다.", "한 번 쓸 때마다 {price} {unit}씩 드는 셈입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "essence": {
+        "name": "에센스",
+        "title": "{ko} 시세 - POE2 에센스 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 화폐 거래소의 실제 거래로 1시간마다 갱신."],
+        "h1": "{ko} 시세",
+        "intro": ["{league} 리그 화폐 거래소에서 거래된 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "하위·상위·완벽한 에센스는 시세가 따로인가요?", "a": ["이름이 다르면 화폐 거래소에서 따로 거래되고 값도 다릅니다.", "이 페이지는 {ko} 1개의 값입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "soulcore": {
+        "name": "영혼 핵·우상",
+        "title": "{ko} 시세 - POE2 증강물 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 장비의 홈에 장착하는 증강물."],
+        "h1": "{ko} 시세",
+        "intro": ["장비의 홈에 장착하는 증강물 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "장착한 뒤에 빼서 팔 수 있나요?", "a": ["홈에 장착한 것은 그대로 빼서 다시 쓸 수 없습니다.", "추출의 오브를 쓰면 장비가 없어지는 대신 장착한 증강물을 돌려받습니다. 홈에 귀속되는 증강물은 돌려받지 못합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "gem": {
+        "name": "젬",
+        "title": "{ko} 시세 - POE2 젬 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 퀄리티나 타락이 없는 젬의 값."],
+        "h1": "{ko} 시세",
+        "intro": ["화폐 거래소에서 거래된, 손대지 않은 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "퀄리티가 있거나 타락한 젬도 같은 값인가요?", "a": ["아닙니다.", "화폐 거래소는 손대지 않은 젬만 받으므로, 손댄 젬은 거래소에 올라온 매물로 따로 봅니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "fragment": {
+        "name": "조각·열쇠",
+        "title": "{ko} 시세 - POE2 조각·열쇠 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 화폐 거래소의 실제 거래로 1시간마다 갱신."],
+        "h1": "{ko} 시세",
+        "intro": ["{league} 리그 화폐 거래소에서 거래된 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      "other": {
+        "name": "그 밖",
+        "title": "{ko} 시세 - POE2 가격과 7일 그래프",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 화폐 거래소의 실제 거래로 1시간마다 갱신."],
+        "h1": "{ko} 시세",
+        "intro": ["{league} 리그 화폐 거래소에서 거래된 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      }
+    },
+    "special": [
+      {
+        "match": "^divine-orb$",
+        "title": "신성한 오브(디바인) 시세, 1개에 몇 엑잘 - POE2 7일 그래프",
+        "description": ["POE2 신성한 오브(디바인) 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 엑잘·카오스로 본 값과 가격 그래프."],
+        "intro": ["신성한 오브 1개를 엑잘티드 오브로 바꾼 값."],
+        "faq": [
+          {"q": "신성한 오브 1개는 몇 엑잘인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "신성한 오브는 어디에 쓰나요?", "a": ["아이템에 부여된 속성의 수치를 무작위로 다시 정합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^exalted-orb$",
+        "title": "엑잘티드 오브(엑잘) 시세, 신성으로 얼마 - POE2 7일 그래프",
+        "description": ["POE2 엑잘티드 오브(엑잘) 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 신성·카오스로 본 값과 가격 그래프."],
+        "intro": ["엑잘티드 오브 1개를 신성한 오브로 바꾼 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "엑잘티드 오브는 어디에 쓰나요?", "a": ["희귀 아이템에 새로운 속성을 무작위로 하나 부여합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^chaos-orb$",
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "카오스 오브는 어디에 쓰나요?", "a": ["희귀 아이템에서 무작위 속성을 없애고 새로운 무작위 속성으로 채웁니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^orb-of-extraction$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 장비에 장착한 증강물을 돌려받는 화폐."],
+        "intro": ["장비에 장착한 증강물을 돌려받는 추출의 오브 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "추출의 오브는 어디에 쓰나요?", "a": ["장비를 없애고, 홈에 귀속되지 않은 증강물을 모두 돌려받습니다."]},
+          {"q": "언제 쓰면 이득인가요?", "a": ["돌려받을 증강물의 값이 추출의 오브 값과 장비 값을 더한 것보다 클 때입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^masterwork-rune$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 이미 장착한 룬을 업그레이드하는 룬."],
+        "intro": ["이미 장착한 룬을 업그레이드하는 일품 룬 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "일품 룬은 어디에 쓰나요?", "a": ["아무 등급의 룬이나 장착된 증강물 홈에 장착하면 그 룬이 업그레이드됩니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^aldurs-legacy$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 고유 아이템을 룬으로 바꾸는 룬."],
+        "intro": ["고유 아이템을 룬으로 바꾸는 알두르의 유산 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "알두르의 유산은 어디에 쓰나요?", "a": ["타락하지 않은 칼구르 또는 에조미어 고유 아이템의 빈 홈에 장착합니다.", "그 아이템은 없어지고, 아이템의 힘이 깃든 룬이 만들어집니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^raven-touched-shard$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 투구의 빈 홈에 장착하는 증강물."],
+        "intro": ["투구의 빈 홈에 장착하는 큰까마귀의 손길에 닿은 파편 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "장착한 뒤에 빼거나 바꿀 수 있나요?", "a": ["투구에만 장착하고, 장착한 뒤에는 빼거나 다른 증강물로 바꿀 수 없습니다.", "홈에 귀속되므로 추출의 오브로도 돌려받지 못합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^uncut-",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 레벨마다 따로 거래."],
+        "intro": ["레벨마다 따로 거래되는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "미가공 젬은 레벨이 다르면 값도 다른가요?", "a": ["레벨마다 따로 거래되고 값도 따로 매겨집니다.", "이 페이지는 {ko} 1개의 값입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(lesser|greater)-essence-",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 마법 아이템을 희귀 아이템으로 바꾸는 에센스."],
+        "intro": ["마법 아이템을 희귀 아이템으로 바꾸는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 쓰면 무엇이 되나요?", "a": ["마법 아이템이 희귀 아이템이 되면서 정해진 속성 1개가 붙습니다."]},
+          {"q": "하위·상위·완벽한 에센스는 시세가 따로인가요?", "a": ["이름이 다르면 화폐 거래소에서 따로 거래되고 값도 다릅니다.", "이 페이지는 {ko} 1개의 값입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^perfect-essence-",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 아이템에 정해진 속성을 붙이는 에센스."],
+        "intro": ["희귀 아이템에 쓰는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 쓰면 무엇이 되나요?", "a": ["희귀 아이템에서 무작위 속성을 없애고 정해진 속성을 붙입니다."]},
+          {"q": "하위·상위·완벽한 에센스는 시세가 따로인가요?", "a": ["이름이 다르면 화폐 거래소에서 따로 거래되고 값도 다릅니다.", "이 페이지는 {ko} 1개의 값입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^refined-.*-catalyst$",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 주얼의 퀄리티를 올리는 기폭제."],
+        "intro": ["주얼의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["주얼에 퀄리티를 더해 정해진 종류의 속성을 높입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "-catalyst$",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 반지와 목걸이의 퀄리티를 올리는 기폭제."],
+        "intro": ["반지와 목걸이의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["반지나 목걸이에 퀄리티를 더해 정해진 종류의 속성을 높입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-jawbone$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 무기나 화살통을 훼손하는 재료."],
+        "intro": ["희귀 무기나 화살통을 훼손하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어느 장비에 쓰나요?", "a": ["희귀 무기와 화살통에 씁니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-rib$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 방어구를 훼손하는 재료."],
+        "intro": ["희귀 방어구를 훼손하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어느 장비에 쓰나요?", "a": ["희귀 방어구에 씁니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-collarbone$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 목걸이·반지·허리띠를 훼손하는 재료."],
+        "intro": ["희귀 목걸이·반지·허리띠를 훼손하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어느 장비에 쓰나요?", "a": ["희귀 목걸이, 반지, 허리띠에 씁니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(diluted-|concentrated-|potent-)?liquid-(?!verisium)",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 목걸이에 주요 패시브 스킬을 주입하는 재료."],
+        "intro": ["목걸이에 주요 패시브 스킬을 주입하는 재료 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["시든 버드나무에서 목걸이에 주요 패시브 스킬을 주입할 때 씁니다.", "희귀 주얼에 쓰면 무작위 속성 하나를 없애고 정해진 속성 하나를 붙입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^idol-of-(?!estazunti)|-idol$",
+        "title": "{ko} 시세 - POE2 우상 가격과 7일 그래프"
+      },
+      {
+        "match": "soul-core",
+        "title": "{ko} 시세 - POE2 영혼 핵 가격과 7일 그래프"
+      },
+      {
+        "match": "^mirror-of-kalandra$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 장비 하나를 복제하는 화폐."],
+        "intro": ["장비 하나를 복제하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["장착할 수 있고 고유가 아닌 아이템 하나를 복제합니다.", "복제된 아이템은 다시 개조할 수 없습니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^hinekoras-lock$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 다음에 쓸 화폐의 결과를 미리 보여 주는 화폐."],
+        "intro": ["다음에 쓸 화폐의 결과를 미리 보여 주는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["아이템에 쓰면, 그 아이템에 다음에 쓸 화폐의 결과를 미리 볼 수 있습니다.", "어떤 방식으로든 그 아이템에 속성을 부여하면 미리 보는 능력이 없어집니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^orb-of-annulment$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 아이템의 속성 하나를 무작위로 없애는 화폐."],
+        "intro": ["아이템의 속성 하나를 무작위로 없애는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["마법 또는 희귀 아이템에서 무작위 속성 하나를 없앱니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^fracturing-orb$",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 아이템의 속성 하나를 고정하는 화폐."],
+        "intro": ["희귀 아이템의 속성 하나를 고정하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["분열할 수 있는 속성이 4개 이상인 희귀 아이템에서 무작위 속성 1개를 고정합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^perfect-exalted-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 아이템에 새로운 속성을 부여하는 화폐."],
+        "intro": ["희귀 아이템에 새로운 속성을 부여하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["희귀 아이템에 새로운 속성을 무작위로 부여합니다.", "부여되는 속성의 최소 레벨은 50입니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^greater-exalted-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 아이템에 새로운 속성을 부여하는 화폐."],
+        "intro": ["희귀 아이템에 새로운 속성을 부여하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["희귀 아이템에 새로운 속성을 무작위로 부여합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^(greater|perfect)-chaos-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 희귀 아이템의 속성 하나를 새 속성으로 바꾸는 화폐."],
+        "intro": ["희귀 아이템의 속성 하나를 새 속성으로 바꾸는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["희귀 아이템에서 무작위 속성을 없애고 새로운 무작위 속성으로 채웁니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^perfect-jewellers-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 스킬 젬의 보조 젬 홈을 5개로 만드는 화폐."],
+        "intro": ["스킬 젬의 보조 젬 홈을 5개로 만드는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["보조 젬 홈이 5개보다 적은 스킬 젬의 보조 젬 홈을 5개로 만듭니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^vaal-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 아이템을 타락시키는 화폐."],
+        "intro": ["아이템을 타락시키는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["아이템을 예측할 수 없게 바꾸고 타락시킵니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?regal-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 마법 아이템을 희귀 아이템으로 바꾸는 화폐."],
+        "intro": ["마법 아이템을 희귀 아이템으로 바꾸는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["마법 아이템을 희귀 아이템으로 업그레이드하면서 속성 1개를 더합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^orb-of-alchemy$",
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 일반·마법 아이템을 희귀 아이템으로 바꾸는 화폐."],
+        "intro": ["일반·마법 아이템을 희귀 아이템으로 바꾸는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["일반 또는 마법 아이템을 무작위 속성 4개가 붙은 희귀 아이템으로 업그레이드합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?orb-of-augmentation$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 마법 아이템에 새로운 속성을 부여하는 화폐."],
+        "intro": ["마법 아이템에 새로운 속성을 부여하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["마법 아이템에 새로운 속성을 무작위로 부여합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?orb-of-transmutation$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 일반 아이템을 마법 아이템으로 바꾸는 화폐."],
+        "intro": ["일반 아이템을 마법 아이템으로 바꾸는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["일반 아이템을 속성 1개가 붙은 마법 아이템으로 업그레이드합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^artificers-orb$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 장비에 증강물 홈을 추가하는 화폐."],
+        "intro": ["장비에 증강물 홈을 추가하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["무도 무기, 마법봉, 지팡이, 방어구에 증강물 홈을 추가합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^gemcutters-prism$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 스킬 젬의 퀄리티를 올리는 화폐."],
+        "intro": ["스킬 젬의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["스킬 젬의 퀄리티를 올립니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^orb-of-chance$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 일반 아이템을 고유 아이템으로 바꾸거나 파괴하는 화폐."],
+        "intro": ["일반 아이템을 고유 아이템으로 바꾸거나 파괴하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["일반 아이템을 고유 아이템으로 업그레이드하거나 파괴합니다.", "어느 쪽이 될지는 미리 알 수 없습니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^scroll-of-wisdom$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 미확인 아이템을 감정하는 화폐."],
+        "intro": ["미확인 아이템을 감정하는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["미확인 아이템을 감정합니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^arcanists-etcher$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 마법봉·지팡이·셉터의 퀄리티를 올리는 화폐."],
+        "intro": ["마법봉·지팡이·셉터의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["마법봉, 지팡이, 셉터의 퀄리티를 올립니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^blacksmiths-whetstone$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 무도 무기의 퀄리티를 올리는 화폐."],
+        "intro": ["무도 무기의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["무도 무기의 퀄리티를 올립니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^armourers-scrap$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 방어구의 퀄리티를 올리는 화폐."],
+        "intro": ["방어구의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["방어구의 퀄리티를 올립니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      },
+      {
+        "match": "^glassblowers-bauble$",
+        "use": false,
+        "description": ["POE2 {ko} 시세, 1개 {price} {unit} ({updated} 기준).", "24시간 {day}.", "7일 {week}.", "영어 이름 {en}, 플라스크의 퀄리티를 올리는 화폐."],
+        "intro": ["플라스크의 퀄리티를 올리는 {ko} 1개의 값."],
+        "faq": [
+          {"q": "{ko} 1개는 지금 얼마인가요?", "a": ["{updated} 기준 {price} {unit}입니다."]},
+          {"q": "{ko}, 어디에 쓰나요?", "a": ["플라스크의 퀄리티를 올립니다."]},
+          {"q": "{ko} 시세는 오르고 있나요?", "a": ["24시간 전과 비교하면 {day}입니다.", "7일 전과 비교하면 {week}입니다."]}
+        ]
+      }
+    ]
+  },
+  "en": {
+    "index": {
+      "title": "PoE2 Currency Prices - Path of Exile 2 Orbs, Runes, Omens, Essences",
+      "description": ["Path of Exile 2 (PoE2) prices for {count} items: Divine and Exalted Orbs, runes, omens, essences and gems.", "Updated every hour, with today's movers and 7-day charts."],
+      "h1": "PoE2 currency prices",
+      "intro": ["What one item actually traded for on the Currency Exchange in {league}."],
+      "faq": [
+        {"q": "How often do the prices update?", "a": ["Every hour.", "The current prices include trades up to {updated}."]},
+        {"q": "How are the prices calculated?", "a": ["From the hourly Currency Exchange records that Grinding Gear Games publishes, using the amounts that actually changed hands.", "Trades are added from the newest one back until they reach 20 Divine Orbs in value, going back at most 24 hours before that newest trade.", "Trades more than 3 times away from the usual price are left out."]},
+        {"q": "What does \"Low volume\" mean?", "a": ["Fewer than 30 units, or less than 20 Divine Orbs' worth, changed hands in the last 24 hours.", "A few trades can swing such a price, so it is not compared with its low and high."]},
+        {"q": "Are prices in Exalted or Divine Orbs?", "a": ["Anything below one Divine Orb is shown in Exalted Orbs, the rest in Divine Orbs.", "The Divine Orb is shown in Exalted Orbs and the Exalted Orb in Divine Orbs."]},
+        {"q": "Can I look up gear prices here?", "a": ["Only items traded on the Currency Exchange are listed.", "Gear prices depend on the mods, so check them in game with the Poe2PriceCheck app: press Ctrl+C on an item."]}
+      ]
+    },
+    "cat": {
+      "currency": {
+        "title": "Path of Exile 2 Currency Prices - PoE2 Divine, Exalted and Chaos Orb Rates",
+        "description": ["Current prices and uses of {count} PoE2 currency items.", "Divine, Exalted and Chaos Orb exchange rates and crafting materials, updated every hour."],
+        "h1": "PoE2 currency item prices",
+        "intro": ["Prices and uses of {count} orbs and crafting materials, used both to craft and to pay.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "rune": {
+        "title": "Path of Exile 2 Rune Prices - PoE2 Runes and Their Effects",
+        "description": ["Current prices and effects of {count} PoE2 runes.", "Runes that went up or down today and the most traded ones, updated every hour."],
+        "h1": "PoE2 rune prices",
+        "intro": ["Prices and effects of {count} runes for augment sockets on equipment.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "omen": {
+        "title": "Path of Exile 2 Omen Prices - PoE2 Omens and What They Do",
+        "description": ["Current prices and effects of {count} PoE2 omens.", "From Omen of Light and Whittling to Sinistral Erasure, with today's movers, updated every hour."],
+        "h1": "PoE2 omen prices",
+        "intro": ["Prices and effects of {count} omens, activated in your inventory and consumed when they trigger.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "essence": {
+        "title": "Path of Exile 2 Essence Prices - PoE2 Essences and Their Effects",
+        "description": ["Current prices and effects of {count} PoE2 essences.", "Lesser, Greater and Perfect Essences, updated every hour."],
+        "h1": "PoE2 essence prices",
+        "intro": ["Prices and effects of {count} essences, which put a guaranteed mod on an item.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "soulcore": {
+        "title": "Path of Exile 2 Soul Core and Idol Prices - PoE2 Augments",
+        "description": ["Current prices and effects of {count} PoE2 soul cores, idols and other augments.", "Today's movers and the most traded ones, updated every hour."],
+        "h1": "PoE2 soul core and idol prices",
+        "intro": ["Prices and effects of {count} soul cores, idols and other augments for equipment sockets.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "gem": {
+        "title": "Path of Exile 2 Gem Prices - PoE2 Lineage Support and Uncut Gems",
+        "description": ["Current prices and effects of {count} PoE2 lineage support gems and uncut gems.", "Every uncut gem level is priced separately, updated every hour."],
+        "h1": "PoE2 gem prices",
+        "intro": ["Prices and effects of {count} lineage support gems and uncut gems, with no quality or corruption.", "What they actually traded for on the Currency Exchange in {league}."]
+      },
+      "fragment": {
+        "title": "Path of Exile 2 Fragment and Key Prices - PoE2 Breachstone, Simulacrum",
+        "description": ["Current prices of {count} PoE2 fragments and keys and where to use them.", "Breachstones, Simulacrums and reliquary keys, updated every hour."],
+        "h1": "PoE2 fragment and key prices",
+        "intro": ["Prices of {count} fragments and keys that open areas and boss fights.", "What they actually traded for on the Currency Exchange in {league}."]
+      }
+    },
+    "emotion": {
+      "title": "Path of Exile 2 Liquid Emotion Recipes - PoE2 Amulet Anoints and Cost",
+      "description": "All {count} liquid emotion recipes that instil a passive into a PoE2 amulet: the order to add the three emotions and what they cost now. Search by name or effect, or pick the emotions you have.",
+      "h1": "PoE2 liquid emotion recipes",
+      "intro": "{count} passives you can instil into an amulet with three liquid emotions, and what the three cost. The same three in a different order give a different passive. Based on game version 1.0 data."
+    },
+    "item": {
+      "currency": {
+        "name": "Currency",
+        "title": "{en} Price - PoE2 Currency, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "From real Currency Exchange trades, updated hourly."],
+        "h1": "{en} price",
+        "intro": ["What one {en} trades for on the Currency Exchange in {league}."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "rune": {
+        "name": "Runes",
+        "title": "{en} Price - PoE2 Rune, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "A rune for augment sockets on equipment."],
+        "h1": "{en} price",
+        "intro": ["Price of one {en}, a rune for augment sockets on equipment."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Can I take it out of a socket and sell it?", "a": ["Once socketed, it can't simply be taken out and used again.", "An Orb of Extraction destroys the item and returns its augments, except those bound to their socket."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "omen": {
+        "name": "Omens",
+        "title": "{en} Price - PoE2 Omen, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Activated in your inventory, consumed when it triggers."],
+        "h1": "{en} price",
+        "intro": ["Price of one {en}, activated in your inventory."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Can an omen be used more than once?", "a": ["Right-click it in your inventory to activate it. It is consumed when it triggers.", "Each use costs about {price} {unit}."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "essence": {
+        "name": "Essences",
+        "title": "{en} Price - PoE2 Essence, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "From real Currency Exchange trades, updated hourly."],
+        "h1": "{en} price",
+        "intro": ["What one {en} trades for on the Currency Exchange in {league}."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Do Lesser, Greater and Perfect Essences have different prices?", "a": ["Each one is traded separately on the Currency Exchange and has its own price.", "This page covers {en} only."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "soulcore": {
+        "name": "Soul Cores & Idols",
+        "title": "{en} Price - PoE2 Augment, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "An augment for equipment sockets."],
+        "h1": "{en} price",
+        "intro": ["Price of one {en}, an augment for equipment sockets."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Can I take it out of a socket and sell it?", "a": ["Once socketed, it can't simply be taken out and used again.", "An Orb of Extraction destroys the item and returns its augments, except those bound to their socket."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "gem": {
+        "name": "Gems",
+        "title": "{en} Price - PoE2 Gem, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Price of an unmodified gem."],
+        "h1": "{en} price",
+        "intro": ["Price of one unmodified {en} on the Currency Exchange."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Is the price the same for a gem with quality or corruption?", "a": ["No.", "The Currency Exchange only takes unmodified gems. Modified ones are listed on the trade site instead."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "fragment": {
+        "name": "Fragments & Keys",
+        "title": "{en} Price - PoE2 Fragments & Keys, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "From real Currency Exchange trades, updated hourly."],
+        "h1": "{en} price",
+        "intro": ["What one {en} trades for on the Currency Exchange in {league}."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      "other": {
+        "name": "Other",
+        "title": "{en} Price - PoE2, 7-Day Chart",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "From real Currency Exchange trades, updated hourly."],
+        "h1": "{en} price",
+        "intro": ["What one {en} trades for on the Currency Exchange in {league}."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      }
+    },
+    "special": [
+      {
+        "match": "^divine-orb$",
+        "title": "Divine Orb Price in Exalted Orbs - PoE2, 7-Day Chart",
+        "description": ["One Divine Orb is worth {price} {unit} in Path of Exile 2 as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "See it in Chaos Orbs too, with price charts."],
+        "intro": ["One Divine Orb in Exalted Orbs."],
+        "faq": [
+          {"q": "How many Exalted Orbs is a Divine Orb worth?", "a": ["{price} {unit} as of {updated}."]},
+          {"q": "What does a Divine Orb do?", "a": ["It rerolls the values of the mods on an item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^exalted-orb$",
+        "title": "Exalted Orb Price in Divine Orbs - PoE2, 7-Day Chart",
+        "description": ["One Exalted Orb is worth {price} {unit} in Path of Exile 2 as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "See it in Chaos Orbs too, with price charts."],
+        "intro": ["One Exalted Orb in Divine Orbs."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does an Exalted Orb do?", "a": ["It adds a new random mod to a rare item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^chaos-orb$",
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does a Chaos Orb do?", "a": ["It removes a random mod from a rare item and adds a new random one."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^orb-of-extraction$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Returns the augments socketed in an item."],
+        "intro": ["Price of one Orb of Extraction, which returns the augments socketed in an item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does an Orb of Extraction do?", "a": ["It destroys an item and returns every augment that isn't bound to its socket."]},
+          {"q": "When is it worth using?", "a": ["When the returned augments are worth more than the orb and the item together."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^masterwork-rune$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a rune that is already socketed."],
+        "intro": ["Price of one Masterwork Rune, which upgrades a socketed rune."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does a Masterwork Rune do?", "a": ["Place it into an augment socket that holds a tiered rune, and that rune is upgraded."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^aldurs-legacy$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Turns a unique item into a rune."],
+        "intro": ["Price of one Aldur's Legacy, which turns a unique item into a rune."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does Aldur's Legacy do?", "a": ["It goes into an empty socket of a non-corrupted Kalguuran or Ezomyte unique.", "The item is destroyed and a rune imbued with its power is created."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^raven-touched-shard$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "An augment for an empty helmet socket."],
+        "intro": ["Price of one Raven-Touched Shard, an augment for an empty helmet socket."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Can it be taken out or replaced later?", "a": ["It only goes into a helmet, and once socketed it can't be removed or replaced.", "It is bound to its socket, so an Orb of Extraction doesn't return it."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^uncut-",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Each level is traded separately."],
+        "intro": ["Price of one {en}. Each level is traded separately."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Does the level of an uncut gem change its price?", "a": ["Each level is traded separately and has its own price.", "This page covers {en} only."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(lesser|greater)-essence-",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a magic item to a rare one."],
+        "intro": ["Price of one {en}, which upgrades a magic item to a rare one."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It upgrades a magic item to a rare one and adds one guaranteed mod."]},
+          {"q": "Do Lesser, Greater and Perfect Essences have different prices?", "a": ["Each one is traded separately on the Currency Exchange and has its own price.", "This page covers {en} only."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^perfect-essence-",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds a guaranteed mod to a rare item."],
+        "intro": ["Price of one {en}, used on a rare item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It removes a random mod from a rare item and adds a guaranteed one."]},
+          {"q": "Do Lesser, Greater and Perfect Essences have different prices?", "a": ["Each one is traded separately on the Currency Exchange and has its own price.", "This page covers {en} only."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^refined-.*-catalyst$",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds quality to a jewel."],
+        "intro": ["Price of one {en}, which adds quality to a jewel."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What is {en} used for?", "a": ["It adds quality to a jewel and raises one type of mod."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "-catalyst$",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds quality to a ring or amulet."],
+        "intro": ["Price of one {en}, which adds quality to a ring or amulet."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What is {en} used for?", "a": ["It adds quality to a ring or amulet and raises one type of mod."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-jawbone$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Desecrates a rare weapon or quiver."],
+        "intro": ["Price of one {en}, which desecrates a rare weapon or quiver."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Which items can {en} be used on?", "a": ["Rare weapons and quivers."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-rib$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Desecrates rare armour."],
+        "intro": ["Price of one {en}, which desecrates rare armour."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Which items can {en} be used on?", "a": ["Rare armour."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(preserved|ancient|gnawed)-collarbone$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Desecrates a rare amulet, ring or belt."],
+        "intro": ["Price of one {en}, which desecrates a rare amulet, ring or belt."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "Which items can {en} be used on?", "a": ["Rare amulets, rings and belts."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(diluted-|concentrated-|potent-)?liquid-(?!verisium)",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Instils a notable passive skill into an amulet."],
+        "intro": ["Price of one {en}, used to instil a notable passive skill into an amulet."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What is {en} used for?", "a": ["It instils a notable passive skill into an amulet.", "Used on a rare jewel, it removes a random mod and adds a guaranteed one."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^idol-of-(?!estazunti)|-idol$",
+        "title": "{en} Price - PoE2 Idol, 7-Day Chart"
+      },
+      {
+        "match": "soul-core",
+        "title": "{en} Price - PoE2 Soul Core, 7-Day Chart"
+      },
+      {
+        "match": "^mirror-of-kalandra$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Creates a mirrored copy of a piece of gear."],
+        "intro": ["Price of one {en}.", "Creates a mirrored copy of a piece of gear."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It copies one equippable item that isn't unique.", "The mirrored copy can't be modified again."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^hinekoras-lock$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Shows the result of the next currency used on an item."],
+        "intro": ["Price of one {en}.", "Shows the result of the next currency used on an item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["Use it on an item to foresee the result of the next currency item used on it.", "The foresight is lost once the item is modified in any way."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^orb-of-annulment$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Removes a random mod from an item."],
+        "intro": ["Price of one {en}.", "Removes a random mod from an item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It removes one random mod from a magic or rare item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^fracturing-orb$",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Locks a random mod on a rare item."],
+        "intro": ["Price of one {en}.", "Locks a random mod on a rare item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It fractures one random mod on a rare item that has at least 4 eligible mods, locking it in place."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^perfect-exalted-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds a new random mod to a rare item."],
+        "intro": ["Price of one {en}.", "Adds a new random mod to a rare item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It adds a new random mod to a rare item.", "The minimum modifier level is 50."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^greater-exalted-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds a new random mod to a rare item."],
+        "intro": ["Price of one {en}.", "Adds a new random mod to a rare item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It adds a new random mod to a rare item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^(greater|perfect)-chaos-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Replaces a random mod on a rare item with a new one."],
+        "intro": ["Price of one {en}.", "Replaces a random mod on a rare item with a new one."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It removes a random mod from a rare item and adds a new random one."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^perfect-jewellers-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Gives a skill gem 5 support gem sockets."],
+        "intro": ["Price of one {en}.", "Gives a skill gem 5 support gem sockets."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It sets the number of support gem sockets on a skill gem to 5."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^vaal-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Corrupts an item with unpredictable results."],
+        "intro": ["Price of one {en}.", "Corrupts an item with unpredictable results."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It changes an item unpredictably and corrupts it."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?regal-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a magic item to a rare one."],
+        "intro": ["Price of one {en}.", "Upgrades a magic item to a rare one."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It upgrades a magic item to a rare one and adds one mod."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^orb-of-alchemy$",
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a normal or magic item to a rare one."],
+        "intro": ["Price of one {en}.", "Upgrades a normal or magic item to a rare one."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It upgrades a normal or magic item to a rare one with 4 random mods."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?orb-of-augmentation$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds a new random mod to a magic item."],
+        "intro": ["Price of one {en}.", "Adds a new random mod to a magic item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It adds a new random mod to a magic item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^((greater|perfect)-)?orb-of-transmutation$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a normal item to a magic one."],
+        "intro": ["Price of one {en}.", "Upgrades a normal item to a magic one."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It upgrades a normal item to a magic one with 1 mod."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^artificers-orb$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Adds an augment socket to a piece of gear."],
+        "intro": ["Price of one {en}.", "Adds an augment socket to a piece of gear."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It adds an augment socket to a martial weapon, wand, staff or piece of armour."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^gemcutters-prism$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Improves the quality of a skill gem."],
+        "intro": ["Price of one {en}.", "Improves the quality of a skill gem."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It improves the quality of a skill gem."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^orb-of-chance$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Upgrades a normal item to a unique one or destroys it."],
+        "intro": ["Price of one {en}.", "Upgrades a normal item to a unique one or destroys it."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It unpredictably upgrades a normal item to a unique one or destroys it."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^scroll-of-wisdom$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Identifies an item."],
+        "intro": ["Price of one {en}.", "Identifies an item."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It identifies an unidentified item."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^arcanists-etcher$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Improves the quality of a wand, staff or sceptre."],
+        "intro": ["Price of one {en}.", "Improves the quality of a wand, staff or sceptre."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It improves the quality of a wand, staff or sceptre."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^blacksmiths-whetstone$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Improves the quality of a martial weapon."],
+        "intro": ["Price of one {en}.", "Improves the quality of a martial weapon."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It improves the quality of a martial weapon."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^armourers-scrap$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Improves the quality of armour."],
+        "intro": ["Price of one {en}.", "Improves the quality of armour."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It improves the quality of a piece of armour."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      },
+      {
+        "match": "^glassblowers-bauble$",
+        "use": false,
+        "description": ["{en} price in Path of Exile 2: {price} {unit} as of {updated}.", "{day} in 24 hours.", "{week} in 7 days.", "Improves the quality of a flask."],
+        "intro": ["Price of one {en}.", "Improves the quality of a flask."],
+        "faq": [
+          {"q": "How much is {en} worth right now?", "a": ["{price} {unit} each as of {updated}."]},
+          {"q": "What does {en} do?", "a": ["It improves the quality of a flask."]},
+          {"q": "Is the price of {en} going up?", "a": ["{day} compared with 24 hours ago.", "{week} compared with 7 days ago."]}
+        ]
+      }
+    ]
+  }
+}

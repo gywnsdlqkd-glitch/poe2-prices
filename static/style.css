@@ -1,0 +1,312 @@
+/* 오름 · 내림의 색. 목록 · 표 · 그래프가 모두 이 두 이름만 쓰므로 여기만 고치면 다 바뀐다. 윗줄은 어두운 바탕, 아랫줄은 밝은 바탕 */
+:root{--up:#5ccb8f;--down:#ef6f74}
+@media(prefers-color-scheme:light){:root{--up:#0f7345;--down:#bb2d37}}
+
+/* 밝은 바탕의 글자색은 어두운 바탕의 색을 대비 4.5 를 넘게 어둡게 한 것. 글꼴은 받아 오지 않고 기기에 든 것을 쓴다 */
+:root{color-scheme:dark light;--bg:#15171c;--card:#1d2027;--line:#2b303b;--ink:#e6e8ee;--dim:#a9afbd;--gold:#e7c46b;--on:#1a1c22;--warn:#f0a35e;--chip:#2a2e38;--hover:#242833;--dark:#15171c;--field:#12141a}
+@media(prefers-color-scheme:light){:root{--bg:#f4f4f1;--card:#fff;--line:#e3e3dd;--ink:#1a1c22;--dim:#5b6170;--gold:#7d5c0b;--warn:#99500a;--chip:#e8e8e2;--hover:#f7f6f0;--field:#fff}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR","Segoe UI","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p,ol,dl,dd{margin:0;padding:0}
+ol{list-style:none}
+h1{font-size:clamp(28px,3.6vw,40px);line-height:1.2;letter-spacing:-.01em}
+h2{font-size:18px;line-height:1.35}
+h3{font-size:16px}
+i,em{font-style:normal}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #6fb7f0;outline-offset:2px}
+button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.u{color:var(--up)}.d{color:var(--down)}.z{color:var(--dim)}
+header,main,.last,footer{--side:max(4vw,16px,calc((100vw - 1080px)/2));padding-left:var(--side);padding-right:var(--side)}
+
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;height:64px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;white-space:nowrap}
+.brand img{border-radius:7px}
+header nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,28px)}
+header nav a:not(.get){color:var(--dim);line-height:44px;white-space:nowrap}
+header nav a:not(.get):hover{color:var(--ink)}
+.get{display:inline-block;padding:14px 28px;border-radius:8px;background:#e7c46b;color:var(--on);font-weight:600;text-align:center}
+.get:hover{background:#f2d27e}
+header .get{padding:7px 16px;font-size:15px}
+.dark,.dark:hover{background:var(--dark);color:#e6e8ee}
+
+main{padding-top:36px;padding-bottom:56px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}
+.lead{flex-basis:100%;color:var(--dim)}
+.at{display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--dim)}
+.late{color:var(--warn);font-weight:600}
+.card{background:var(--card);border-radius:12px;padding:20px 22px}
+@media(prefers-color-scheme:light){.card{box-shadow:0 0 0 1px var(--line)}}
+.none{color:var(--dim)}
+
+.movers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.movers h2{display:flex;align-items:center;gap:8px;color:var(--ink)}
+.movers h2::before{content:"";border:6px solid transparent;border-top-width:0;border-bottom:9px solid var(--up)}
+.movers h2.d::before{border-width:9px 6px 0;border-color:var(--down) transparent transparent}
+.list{margin:10px -10px -8px}
+.list a{display:grid;grid-template-columns:minmax(0,1fr) auto 4.6em;gap:14px;align-items:baseline;padding:6px 10px;border-radius:7px}
+.list a:hover{background:var(--hover)}
+.list b,td{font-variant-numeric:tabular-nums}
+.list b,.list em{white-space:nowrap;text-align:right}
+.list b{font-weight:600}
+.list em{font-weight:600}
+b i,td i,.price i{font-weight:400;font-size:.86em;color:var(--dim)}
+.ic{flex:none;object-fit:contain;vertical-align:middle;margin-right:8px}
+.list a:has(.ic),.list span:has(.ic),#all a:has(.ic){align-items:center}
+.list span:has(.ic),#all a:has(.ic){display:flex}
+
+.rate{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 22px;margin-top:8px;font-size:17px}
+.rate span{color:var(--dim)}
+.rate b{display:inline-block;color:var(--gold);font-size:1.18em;font-variant-numeric:tabular-nums}
+.rate a:hover{color:var(--gold)}
+/* 종류 쪽의 "거래가 많은 것": 가는 막대 하나가 아래 줄들과 같은 차례의 몫, 끝의 옅은 칸이 나머지 */
+.busy{margin-top:16px}
+.busy small{margin-left:6px;font-size:14px;font-weight:400;color:var(--dim)}
+.part{display:flex;gap:2px;height:6px;margin-top:12px;border-radius:3px;overflow:hidden}
+.part i{min-width:2px;background:var(--dim);opacity:.75}
+.part i:last-child{opacity:.22}
+
+.all{margin-top:28px}
+.tools{display:flex;position:sticky;top:0;z-index:2;gap:10px 16px;align-items:center;justify-content:space-between;padding:12px 0;background:var(--bg);box-shadow:0 0 0 2px var(--bg)}
+.tools input{display:none}
+.js .tools input{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips a{flex:none;padding:6px 11px;border-radius:8px;background:var(--chip);color:var(--dim);white-space:nowrap}
+.chips a:hover{color:var(--ink)}
+.chips [aria-current]{background:#e7c46b;color:var(--on);font-weight:600}
+.tools input{flex:none;width:200px;height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--field)}
+.tools input::placeholder{color:var(--dim);opacity:1}
+.sheet{padding:6px 10px 10px;margin-top:4px}
+table{width:100%;border-collapse:collapse}
+#all th,#all td{padding:9px 12px;text-align:right;border-top:1px solid var(--line)}
+#all thead th{border:0;color:var(--dim);font-weight:400;font-size:14px;white-space:nowrap}
+#all th:first-child{text-align:left;font-weight:400}
+#all th .thin{display:block;font-size:13px;line-height:1.4}
+#all tbody tr{position:relative}
+#all tbody a::after{content:"";position:absolute;inset:0}
+#all td{white-space:nowrap;width:9%}
+#all td:nth-child(3){width:13%;font-weight:600}
+#all td:nth-child(2){width:15%;padding-top:0;padding-bottom:0}
+#all td:nth-child(n+6){width:13%}
+/* 최저(왼쪽 끝)와 최고(오른쪽 끝) 사이에서 지금의 자리(점) */
+#all u{position:relative;display:inline-block;width:86px;height:10px;margin:0 5px;vertical-align:middle;font-size:0;text-decoration:none}
+#all u::before{content:"";position:absolute;inset:3px -5px;border-radius:2px;background:var(--dim);opacity:.3}
+#all u::after{content:"";position:absolute;left:var(--p);width:10px;height:10px;margin-left:-5px;border-radius:5px;background:var(--ink)}
+#all tbody tr:hover{background:var(--hover)}
+#all tbody a:hover{color:var(--gold)}
+.js #all:not(.ready) tbody tr:nth-child(n+101){display:none}        /* app.js 가 백 줄로 줄이기 전에 길게 그려지지 않게 */
+#all svg{display:inline-block;width:108px;height:33px;vertical-align:middle}
+#all path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+#all thead button{position:relative;padding:4px 0;border:0;background:none;cursor:pointer;color:inherit;font-size:inherit}
+#all thead button:hover,#all [aria-sort] button{color:var(--ink)}
+#all thead button::after{content:"";position:absolute;left:calc(100% + 3px);top:50%;margin-top:-3px;border:4px solid transparent;border-top:6px solid;border-bottom:0;opacity:0}
+#all [aria-sort] button::after{opacity:1}
+#all [aria-sort=ascending] button::after{transform:rotate(180deg)}
+/* 종류 쪽의 표: 이름 아래에 쓰임 한 줄. 그 줄이 표의 너비를 다 쓰게 줄마다 격자로 놓는다 (격자를 이어 쓰지 못하는 옛 브라우저에서는 이름 칸 안에 들어간다) */
+#all .use{display:block;color:var(--dim);font-size:14px;line-height:1.5}
+#all .use .thin{display:inline;margin-right:8px;font-size:inherit;color:var(--ink)}
+@supports(grid-template-columns:subgrid){
+  #all.uses{display:grid;grid-template-columns:minmax(0,1fr) repeat(6,auto)}
+  #all.uses thead,#all.uses tbody,#all.uses tbody th{display:contents}
+  #all.uses tr{display:grid;grid-column:1/-1;grid-template-columns:subgrid;align-items:center;border-top:1px solid var(--line)}
+  #all.uses thead tr{border:0}
+  #all.uses tbody a{padding:9px 12px 0}
+  #all.uses td{width:auto;border:0;padding-bottom:0}
+  #all.uses td:nth-child(2){padding-top:9px}
+  #all.uses svg{width:80px;height:24px}
+  #all.uses .use{grid-area:2/1/auto/-1;padding:0 12px 9px}
+}
+/* 액체 감정 조합: 재료가 같은 것끼리 한 묶음(tbody), 값은 묶음에 하나 */
+.chips .mix{margin-left:9px;background:none;box-shadow:inset 0 0 0 1px var(--line)}
+.own{display:grid;grid-template-columns:repeat(auto-fill,minmax(74px,1fr));gap:6px;margin-top:24px}
+.own span{display:none;grid-column:1/-1;color:var(--dim);font-size:15px}
+.js .own span{display:block}
+.own a{padding:6px 2px;border-radius:8px;background:var(--chip);line-height:1.35;text-align:center;white-space:nowrap}
+:lang(en)>body .own a{font-size:14px}
+.own a:hover{background:var(--hover)}
+.own small{display:block;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+.own [aria-pressed=true]{background:#e7c46b;color:var(--on);font-weight:600}
+.own [aria-pressed=true] :is(small,i){color:inherit;font-weight:400}
+.own+.all{margin-top:14px}
+.own+.all input{width:300px}
+#mix th,#mix td{padding:5px 12px;text-align:left;vertical-align:top;font-weight:400}
+#mix thead th{color:var(--dim);font-size:14px;padding:9px 12px;white-space:nowrap;vertical-align:middle}
+#mix tbody{border-top:1px solid var(--line)}
+#mix tbody tr:first-child>*{padding-top:11px}
+#mix tbody tr:last-child td{padding-bottom:11px}
+#mix tbody th{width:112px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+#mix th i{font-size:.86em;color:var(--dim)}
+#mix td:nth-last-child(3){width:256px}
+#mix td:nth-last-child(2){width:206px;font-weight:600}
+#mix td:last-child{color:var(--dim);font-size:15px}
+#mix .off td{opacity:.42}
+.js #mix:not(.ready) tbody:nth-of-type(n+61){display:none}        /* app.js 가 예순 묶음으로 줄이기 전에 길게 그려지지 않게 */
+#mix button{position:relative;padding:4px 0;border:0;background:none;cursor:pointer;color:var(--ink);font-size:inherit}
+#mix button::after{content:"";position:absolute;left:calc(100% + 3px);top:50%;margin-top:-3px;border:4px solid transparent;border-top:6px solid;border-bottom:0}
+#mix [aria-sort=ascending] button::after{transform:rotate(180deg)}
+.from{margin-top:14px;color:var(--dim);font-size:14px}
+.from a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.from a:hover{color:var(--ink)}
+.sheet .none{padding:28px 12px;text-align:center}
+.more{display:block;width:100%;padding:13px;border:0;border-top:1px solid var(--line);background:none;color:var(--dim);cursor:pointer}
+.more:hover{color:var(--ink)}
+
+.trail{display:flex;flex-wrap:wrap;margin:-12px 0 14px;color:var(--dim);font-size:15px}
+.trail a{padding:4px 0}
+.trail a:hover{color:var(--ink)}
+.trail a+a::before{content:"›";margin:0 9px}
+.also{color:var(--dim)}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px;margin-top:14px;line-height:1.15}
+.price b{font-size:clamp(44px,6vw,60px);color:var(--gold);letter-spacing:-.02em}
+.price>i{font-size:24px;color:var(--gold)}
+.moves{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:12px;font-size:17px;color:var(--dim)}
+.moves b{font-size:inherit;letter-spacing:0;color:var(--dim)}
+.moves .u{color:var(--up)}.moves .d{color:var(--down)}
+.one .at{margin-top:10px}
+.one .use{margin-top:12px;font-size:17px}
+.one .use+.lead{margin-top:4px}
+.one .use a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--dim)}
+.one .use a:hover{color:var(--gold)}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) 318px;gap:16px;margin-top:24px;align-items:start}
+.wideside,.narrow{display:grid;gap:16px}
+.as{margin-top:8px}
+.as div{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid var(--line)}
+.as div:first-child{border:0}
+.as dt{color:var(--dim)}
+.as dd{font-weight:600;font-variant-numeric:tabular-nums}
+.narrow .list a{grid-template-columns:minmax(0,1fr) 4.2em;row-gap:0}
+.narrow .list b{display:none}
+.alike .list,.busy .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}
+.app p{color:var(--dim)}
+.app .get{display:block;margin-top:14px}
+
+.tabs{display:none;gap:6px;margin-bottom:18px}
+.js .tabs{display:flex}
+.tabs button{padding:5px 14px;border:0;border-radius:8px;background:var(--chip);color:var(--dim);cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.js[data-chart=w] .tabs [data-k=w],.js[data-chart=d] .tabs [data-k=d]{background:#e7c46b;color:var(--on);font-weight:600}
+.js .two h3{display:none}
+.js[data-chart=w] .two .chart.d-day,.js[data-chart=d] .two .chart.w-week{display:none}
+.chart+.chart{margin-top:28px}
+.js .two .chart{margin-top:0}
+.chart h3{color:var(--ink);margin-bottom:14px}
+.plot{padding-right:calc(var(--gut) + 12px)}
+.area{position:relative;height:clamp(180px,30vw,250px);touch-action:pan-y}
+.area svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.area path{vector-effect:non-scaling-stroke}
+.grid{stroke:var(--line);stroke-width:1;fill:none}
+.line{stroke:currentColor;stroke-width:2;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.dot{stroke:currentColor;stroke-width:9;stroke-linecap:round}
+.area span{position:absolute;left:calc(100% + 12px);transform:translateY(-50%);font-size:13px;color:var(--dim);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hi{top:12%}.lo{top:88%}.mid{top:50%}
+.charts p{margin-bottom:12px;color:var(--ink)}
+.charts>p{color:var(--dim)}
+.peak{stroke:currentColor;stroke-width:7;stroke-linecap:round}
+.area .tag{line-height:1.2;transform:translate(var(--x,-50%),7px)}
+.area .high{transform:translate(var(--x,-50%),calc(-100% - 7px))}
+.dates{position:relative;height:22px;font-size:13px;color:var(--dim)}
+.dates span{position:absolute;top:4px;transform:translateX(-50%);white-space:nowrap}
+.dates span:first-child{transform:none}
+.dates span:last-child{transform:translateX(-100%)}
+.area .cross{left:0;top:0;bottom:0;width:1px;transform:none;background:var(--dim);opacity:.55;pointer-events:none}
+.area .tip{left:0;top:-10px;transform:none;padding:3px 10px;border-radius:7px;background:var(--chip);color:var(--ink);font-size:14px;pointer-events:none;z-index:1}
+.tip b{margin-left:8px}
+details{margin-top:16px}
+summary{display:inline-block;cursor:pointer;color:var(--dim);font-size:15px;padding:4px 0}
+summary::before{content:"";display:inline-block;margin-right:8px;border:4px solid transparent;border-left:6px solid;border-right:0}
+[open]>summary::before{transform:rotate(90deg)}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--ink)}
+.nums table{display:block;columns:3 190px;column-gap:32px;font-size:15px;margin-top:6px}
+.nums tbody{display:contents}
+.nums tbody tr{display:flex;justify-content:space-between;break-inside:avoid;padding:3px 0;border-top:1px solid var(--line)}
+.nums td{padding:0}
+.nums td{color:var(--ink)}
+.nums td:first-child{color:var(--dim)}
+
+.faq{margin-top:40px}
+.faq>div{columns:2;column-gap:40px;margin-top:16px}
+.faq>div>div{break-inside:avoid;padding-bottom:22px}
+.faq p{margin-top:4px;color:var(--dim)}
+.last{margin:56px calc(-1*var(--side)) -56px;padding-top:32px;padding-bottom:32px;background:#e7c46b;color:var(--on);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.last h2{font-size:clamp(21px,2.4vw,26px)}
+.last span{font-size:.66em;font-weight:400;margin-left:8px}
+footer{padding-top:26px;padding-bottom:36px;font-size:15px;color:var(--dim)}
+footer a{display:inline-block;margin-left:18px;line-height:32px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+footer a:hover{color:var(--ink)}
+.fan{font-size:13px;margin-top:6px}
+.lost main{padding-top:8vh}
+.lost form{display:flex;gap:8px;max-width:420px;margin-top:22px}
+.lost input{flex:1;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink)}
+.lost button{padding:0 20px;border:0;cursor:pointer}
+.lost .card{max-width:520px;margin-top:22px}
+.lost main div{margin-top:56px;color:var(--dim)}
+.lost p{margin-top:14px}
+.lost p a{text-decoration:underline;text-underline-offset:3px}
+
+@media(max-width:960px){
+  #all th,#all td{padding-left:8px;padding-right:8px}
+  #all svg{width:82px;height:25px}
+  #all.uses tbody a{padding:9px 8px 0}
+  #all.uses .use{padding:0 8px 9px}
+}
+@media(max-width:820px){
+  #all th:nth-child(n+6),#all td:nth-child(n+6){display:none}
+  #all tr:has(.thin) th::after{content:var(--thin);display:block;color:var(--dim);font-size:13px;line-height:1.4}
+  #all.uses tr:has(.thin) th::after{content:none}
+  #all tr:has(td .thin) .use::before{content:var(--thin);margin-right:8px;color:var(--ink)}
+  #all .use{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:13px}
+  .sides,.movers,.busy .list{grid-template-columns:minmax(0,1fr)}
+  .wideside,.narrow{display:contents}
+  .other{order:1}.alike{order:2}.up{order:3}.app{order:4}
+  .tools{flex-wrap:wrap}
+  .js .tools{padding:10px 0}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:-3px calc(-1*var(--side));padding:3px var(--side);width:100vw}
+  .chips a{padding:6px 13px}
+  .tools input,.own+.all input{width:100%;height:44px}
+  #mix,#mix thead,#mix thead tr{display:block}
+  #mix thead th:nth-child(n+2){display:none}
+  #mix tbody{display:grid;grid-template-columns:104px minmax(0,1fr);padding:11px 12px 1px}
+  #mix tbody tr{display:contents}
+  #mix tbody th{grid-area:1/1/span 40/auto}
+  #mix tbody tr:first-child>*,#mix tbody tr:last-child td,#mix tbody tr>*{width:auto;padding:0}
+  #mix td{grid-column:2}
+  #mix td:nth-last-child(3){color:var(--dim);font-size:14px}
+  #mix tbody tr td:last-child{padding-bottom:11px}
+}
+@media(max-width:620px){
+  .wide{display:none}
+  main{padding-top:24px;padding-bottom:40px}
+  .trail{margin-top:-6px}
+  .card{padding:16px}
+  .sheet{padding:4px 4px 8px}
+  #all th,#all td{padding:9px 5px}
+  #all th:first-child{font-size:15px;min-width:7.6em}
+  .sheet{overflow-x:auto}        /* 값이 아홉 자리가 되어도 카드 밖으로 나가지 않게 */
+  #all th:nth-child(5),#all td:nth-child(5){display:none}
+  #all td,#all td:nth-child(2){width:1%;font-size:15px}
+  #all.uses tbody a{padding:9px 5px 0;font-size:15px}
+  #all.uses svg{width:49px;height:15px}
+  #all.uses .use{padding:0 5px;margin-bottom:9px}
+  #all svg{width:49px;height:15px}
+  #all path{stroke-width:3}
+  .moves{margin-left:0}
+  .faq>div{columns:1}
+  .last{margin-bottom:-40px}
+  .last .get{width:100%}
+  .last span{display:block;margin:4px 0 0}
+  .movers li:nth-child(n+5){display:none}
+  .alike .list{grid-template-columns:minmax(0,1fr)}
+  .own a{padding:5px 2px;font-size:15px}
+  #mix thead th{padding:9px 8px}
+  #mix tbody{grid-template-columns:80px minmax(0,1fr);padding:10px 8px 0}
+  #mix tbody th,#mix td:nth-last-child(2){font-size:15px}
+  #mix td:last-child{font-size:14px}
+  .rate{font-size:14.5px;letter-spacing:-.01em}
+  .rate b{font-size:1.1em}
+  .dates.many span:nth-last-child(even){display:none}
+  footer a:first-of-type{margin-left:0}
+}
+@media(max-width:350px){#all th:nth-child(2),#all td:nth-child(2){display:none}}

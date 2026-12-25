@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{lost_title_ko}} · {{brand}}</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" href="{{base}}static/icon.png">
+<link rel="stylesheet" href="{{base}}static/style.css?v={{css}}">
+</head>
+<body class="lost">
+<main>
+<h1>{{lost_title_ko}}</h1>
+<p class="lead">{{lost_ko}}</p>
+<form action="{{base}}"><input type="search" name="q" placeholder="{{find_ko}}" aria-label="{{find_ko}}" autocomplete="off" spellcheck="false"><button class="get">{{search_ko}}</button></form>
+{{&busy_ko}}
+<p><a href="{{base}}">{{home_ko}}</a></p>
+<div lang="en">
+<h2>{{lost_title_en}}</h2>
+<p class="lead">{{lost_en}}</p>
+<form action="{{base}}en/"><input type="search" name="q" placeholder="{{find_en}}" aria-label="{{find_en}}" autocomplete="off" spellcheck="false"><button class="get">{{search_en}}</button></form>
+{{&busy_en}}
+<p><a href="{{base}}en/">{{home_en}}</a></p>
+</div>
+</main>
+</body>
+</html>

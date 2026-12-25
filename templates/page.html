@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">{{&robots}}
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#15171c" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme: light)">
+<link rel="canonical" href="{{base}}{{path}}">
+{{&twins}}<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{site}}">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:url" content="{{base}}{{path}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="{{base}}static/share-{{lang}}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="{{root}}static/icon.png">
+<link rel="stylesheet" href="{{root}}static/style.css?v={{css}}">
+<script>(function(r){r.className="js";r.dataset.chart="w";try{if(localStorage["poe2-prices-chart"]=="d")r.dataset.chart="d"}catch(e){}})(document.documentElement)</script>
+<script src="{{root}}static/app.js?v={{js}}" defer onerror="document.documentElement.className=''"></script>
+<script type="application/ld+json">{{&graph}}</script>
+</head>
+<body class="{{kind}}">
+<header>
+  <a class="brand" href="{{home}}"><img src="{{root}}static/icon.png" alt="" width="32" height="32">{{brand}}</a>
+  <nav>
+    <a class="wide" href="{{intro_url}}">{{intro}}</a>
+    <a href="{{other_href}}" hreflang="{{other_lang}}" lang="{{other_lang}}">{{other_name}}</a>
+    <a class="get wide" href="{{exe}}">{{get}}</a>
+  </nav>
+</header>
+<main>
+{{&body}}</main>
+<footer>
+  <p>{{source}} <a href="{{intro_url}}">Poe2PriceCheck</a><a href="{{issues}}">{{ask}}</a></p>
+  <p class="fan">{{fan}}</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,702 @@
+# 웹 시세판의 이름표: 화폐 거래소의 내부 번호 · (빈칸) · 영어 이름 · 한국어 이름. 새 품목은 맨 끝에 한 줄 더한다 (순서가 바뀌면 주소가 바뀔 수 있다).
+# Item id and name pairs from https://github.com/repoe-fork/poe2 (MIT License):
+# Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Currency/Abyss/AbyssPinnacleKey		Kulemak's Invitation	쿨레막의 초대
+Currency/AbyssalBenchTicketArmour		Preserved Rib	보존된 갈비뼈
+Currency/AbyssalBenchTicketArmourHigh		Ancient Rib	고대 갈비뼈
+Currency/AbyssalBenchTicketArmourLow		Gnawed Rib	갉힌 갈비뼈
+Currency/AbyssalBenchTicketBreach		Altered Collarbone	뒤바뀐 빗장뼈
+Currency/AbyssalBenchTicketJewel		Preserved Cranium	보존된 두개골
+Currency/AbyssalBenchTicketJewellery		Preserved Collarbone	보존된 빗장뼈
+Currency/AbyssalBenchTicketJewelleryHigh		Ancient Collarbone	고대 빗장뼈
+Currency/AbyssalBenchTicketJewelleryLow		Gnawed Collarbone	갉힌 빗장뼈
+Currency/AbyssalBenchTicketWaystone		Preserved Vertebrae	보존된 등골
+Currency/AbyssalBenchTicketWeapon		Preserved Jawbone	보존된 턱뼈
+Currency/AbyssalBenchTicketWeaponHigh		Ancient Jawbone	고대 턱뼈
+Currency/AbyssalBenchTicketWeaponLow		Gnawed Jawbone	갉힌 턱뼈
+Currency/Breach/BreachPinnacleKey		Breachlord Sac	균열 군주 낭
+Currency/Conquerors/EzomyteKey		Sevira's First Signet	세비라의 첫 번째 인장
+Currency/Conquerors/KaruiKey		Sevira's Third Signet	세비라의 세 번째 인장
+Currency/Conquerors/MarakethKey		Sevira's Second Signet	세비라의 두 번째 인장
+Currency/ConquerorsReforgeArmour		Incurable Hide	보존 불가능한 가죽
+Currency/ConquerorsReforgeArmourHigh		Undying Hide	죽지 않는 가죽
+Currency/ConquerorsReforgeArmourLow		Scarlet Hide	다홍색 가죽
+Currency/ConquerorsReforgeArmourModTier		Sanguar Thread	혈귀 실낱
+Currency/ConquerorsReforgeEzomyte		Bloodvial of Eldra	엘드라의 피 약병
+Currency/ConquerorsReforgeJewel		Raw Bloodstone	미가공 혈석
+Currency/ConquerorsReforgeJewellery		Auric Gold	금빛 골드
+Currency/ConquerorsReforgeJewelleryHigh		Eternal Gold	영원의 골드
+Currency/ConquerorsReforgeJewelleryLow		Vermilion Gold	주홍빛 골드
+Currency/ConquerorsReforgeJewelleryModTier		Sanguar Oil	혈귀 성유
+Currency/ConquerorsReforgeKarui		Bloodvial of Komaki	코마키의 피 약병
+Currency/ConquerorsReforgeMaraketh		Bloodvial of Rithva	리트바의 피 약병
+Currency/ConquerorsReforgeVampireJewellery		Bloodvial of Sevira	세비라의 피 약병
+Currency/ConquerorsReforgeWeapon		Sanguine Iron	핏빛철
+Currency/ConquerorsReforgeWeaponHigh		Sovereign Iron	군왕철
+Currency/ConquerorsReforgeWeaponLow		Crimson Iron	진홍철
+Currency/ConquerorsReforgeWeaponModTier		Sanguar Resin	혈귀 수지
+Currency/CurrencyAddEquipmentSocket		Artificer's Orb	숙련공의 오브
+Currency/CurrencyAddEquipmentSocketShard		Artificer's Shard	숙련공의 파편
+Currency/CurrencyAddModToMagic		Orb of Augmentation	확장의 오브
+Currency/CurrencyAddModToMagic2		Greater Orb of Augmentation	상위 확장의 오브
+Currency/CurrencyAddModToMagic3		Perfect Orb of Augmentation	완벽한 확장의 오브
+Currency/CurrencyAddModToRare		Exalted Orb	엑잘티드 오브
+Currency/CurrencyAddModToRare2		Greater Exalted Orb	상위 엑잘티드 오브
+Currency/CurrencyAddModToRare3		Perfect Exalted Orb	완벽한 엑잘티드 오브
+Currency/CurrencyAddSkillGemSocket3		Lesser Jeweller's Orb	하위 쥬얼러 오브
+Currency/CurrencyAddSkillGemSocket4		Greater Jeweller's Orb	상위 쥬얼러 오브
+Currency/CurrencyAddSkillGemSocket5		Perfect Jeweller's Orb	완벽한 쥬얼러 오브
+Currency/CurrencyAfflictionShard		Simulacrum Splinter	복제된 영토 파편
+Currency/CurrencyArcaneFluxChaos		Void Flux	공허 유동체
+Currency/CurrencyArcaneFluxCold		Chilling Flux	오싹한 유동체
+Currency/CurrencyArcaneFluxFire		Blazing Flux	맹렬한 유동체
+Currency/CurrencyArcaneFluxLightning		Crackling Flux	치직대는 유동체
+Currency/CurrencyArmourQuality		Armourer's Scrap	방어구 장인의 고철
+Currency/CurrencyBreachShard		Breach Splinter	균열 파편
+Currency/CurrencyConquerorsBloodboundEssence		Bloodbound Essence	혈속박 정수
+Currency/CurrencyConquerorsSanguarEssence		Essence of the Sanguar	혈귀의 정수
+Currency/CurrencyCorrupt		Vaal Orb	바알 오브
+Currency/CurrencyCorruptedEssenceAbyss		Essence of the Abyss	심연의 에센스
+Currency/CurrencyCorruptedEssenceBreach		Essence of the Breach	균열의 에센스
+Currency/CurrencyCorruptedEssenceDelirium		Essence of Delirium	섬망의 에센스
+Currency/CurrencyCorruptedEssenceHorror		Essence of Horror	경악의 에센스
+Currency/CurrencyCorruptedEssenceHysteria		Essence of Hysteria	발작의 에센스
+Currency/CurrencyCorruptedEssenceInsanity		Essence of Insanity	광기의 에센스
+Currency/CurrencyDuplicate		Mirror of Kalandra	칼란드라의 거울
+Currency/CurrencyEssenceAlly		Essence of Command	지휘의 에센스
+Currency/CurrencyEssenceAttack		Essence of Battle	전투의 에센스
+Currency/CurrencyEssenceAttribute		Essence of the Infinite	무한의 에센스
+Currency/CurrencyEssenceCaster		Essence of Sorcery	마술의 에센스
+Currency/CurrencyEssenceChaos		Essence of Ruin	폐허의 에센스
+Currency/CurrencyEssenceCold		Essence of Ice	얼음의 에센스
+Currency/CurrencyEssenceColdResist		Essence of Thawing	해동의 에센스
+Currency/CurrencyEssenceCritical		Essence of Seeking	추구의 에센스
+Currency/CurrencyEssenceDefences		Essence of Enhancement	강화의 에센스
+Currency/CurrencyEssenceFire		Essence of Flames	화염의 에센스
+Currency/CurrencyEssenceFireResist		Essence of Insulation	절연의 에센스
+Currency/CurrencyEssenceLife		Essence of the Body	육신의 에센스
+Currency/CurrencyEssenceLightning		Essence of Electricity	전기의 에센스
+Currency/CurrencyEssenceLightningResist		Essence of Grounding	접지의 에센스
+Currency/CurrencyEssenceMana		Essence of the Mind	정신의 에센스
+Currency/CurrencyEssencePhysical		Essence of Abrasion	마모의 에센스
+Currency/CurrencyEssenceRarity		Essence of Opulence	풍요의 에센스
+Currency/CurrencyEssenceSpeed		Essence of Haste	가속의 에센스
+Currency/CurrencyEssenceSpeedCaster		Essence of Alacrity	기민성의 에센스
+Currency/CurrencyFlaskQuality		Glassblower's Bauble	유리직공의 방울
+Currency/CurrencyFractureRare		Fracturing Orb	분열의 오브
+Currency/CurrencyGemQuality		Gemcutter's Prism	세공사의 프리즘
+Currency/CurrencyGreaterEssenceAlly		Greater Essence of Command	상위 지휘의 에센스
+Currency/CurrencyGreaterEssenceAttack		Greater Essence of Battle	상위 전투의 에센스
+Currency/CurrencyGreaterEssenceAttribute		Greater Essence of the Infinite	상위 무한의 에센스
+Currency/CurrencyGreaterEssenceCaster		Greater Essence of Sorcery	상위 마술의 에센스
+Currency/CurrencyGreaterEssenceChaos		Greater Essence of Ruin	상위 폐허의 에센스
+Currency/CurrencyGreaterEssenceCold		Greater Essence of Ice	상위 얼음의 에센스
+Currency/CurrencyGreaterEssenceColdResist		Greater Essence of Thawing	상위 해동의 에센스
+Currency/CurrencyGreaterEssenceCritical		Greater Essence of Seeking	상위 추구의 에센스
+Currency/CurrencyGreaterEssenceDefences		Greater Essence of Enhancement	상위 강화의 에센스
+Currency/CurrencyGreaterEssenceFire		Greater Essence of Flames	상위 화염의 에센스
+Currency/CurrencyGreaterEssenceFireResist		Greater Essence of Insulation	상위 절연의 에센스
+Currency/CurrencyGreaterEssenceLife		Greater Essence of the Body	상위 육신의 에센스
+Currency/CurrencyGreaterEssenceLightning		Greater Essence of Electricity	상위 전기의 에센스
+Currency/CurrencyGreaterEssenceLightningResist		Greater Essence of Grounding	상위 접지의 에센스
+Currency/CurrencyGreaterEssenceMana		Greater Essence of the Mind	상위 정신의 에센스
+Currency/CurrencyGreaterEssencePhysical		Greater Essence of Abrasion	상위 마모의 에센스
+Currency/CurrencyGreaterEssenceRarity		Greater Essence of Opulence	상위 풍요의 에센스
+Currency/CurrencyGreaterEssenceSpeed		Greater Essence of Haste	상위 가속의 에센스
+Currency/CurrencyGreaterEssenceSpeedCaster		Greater Essence of Alacrity	상위 기민성의 에센스
+Currency/CurrencyHinekorasLock		Hinekora's Lock	히네코라의 머리카락
+Currency/CurrencyIdentification		Scroll of Wisdom	감정 주문서
+Currency/CurrencyIncursionCasterWeaponQuality		Vaal Arcanist's Infuser	바알 신비학자의 주입기
+Currency/CurrencyIncursionCorruptTablet		Ancient Infuser	고대 주입기
+Currency/CurrencyIncursionDoubleCorrupt		Architect's Orb	건축가의 오브
+Currency/CurrencyIncursionDoubleCorruptGem		Crystallised Corruption	결정화된 타락
+Currency/CurrencyIncursionExtractAllSocketablesCurrency		Orb of Extraction	추출의 오브
+Currency/CurrencyIncursionJewelleryQuality		Vaal Catalysing Infuser	바알 촉진시키는 주입기
+Currency/CurrencyIncursionMartialWeaponQuality		Vaal Blacksmith's Infuser	바알 대장장이의 주입기
+Currency/CurrencyIncursionModifySoulCore		Core Destabiliser	핵 불안정화기
+Currency/CurrencyIncursionMutateCorruptionEnchantArmour		Kopec's Orb of Sacrifice	코펙의 희생의 오브
+Currency/CurrencyIncursionMutateCorruptionEnchantJewel		Yugul's Orb of Sacrifice	유굴의 희생의 오브
+Currency/CurrencyIncursionMutateCorruptionEnchantJewellery		Kamasa's Orb of Sacrifice	카마사의 희생의 오브
+Currency/CurrencyIncursionMutateCorruptionEnchantWeapon		Yaomac's Orb of Sacrifice	야오맥의 희생의 오브
+Currency/CurrencyIncursionMutateUnique		Vaal Cultivation Orb	바알 함양 오브
+Currency/CurrencyIncursionVaalIncubator		Vaal Siphoner	바알 착취기
+Currency/CurrencyIncursionWeaponOrArmourQualityHigh		Vaal Armourer's Infuser	바알 방어구 장인의 주입기
+Currency/CurrencyJewelQualityAttack		Refined Reaver Catalyst	제련된 강탈자 기폭제
+Currency/CurrencyJewelQualityAttribute		Refined Adaptive Catalyst	제련된 적응형 기폭제
+Currency/CurrencyJewelQualityCaster		Refined Sibilant Catalyst	제련된 쇳소리 기폭제
+Currency/CurrencyJewelQualityChaos		Refined Chayula's Catalyst	제련된 차율라의 기폭제
+Currency/CurrencyJewelQualityCold		Refined Tul's Catalyst	제련된 툴의 기폭제
+Currency/CurrencyJewelQualityDefences		Refined Carapace Catalyst	제련된 갑각 기폭제
+Currency/CurrencyJewelQualityFire		Refined Xoph's Catalyst	제련된 조프의 기폭제
+Currency/CurrencyJewelQualityLife		Refined Flesh Catalyst	제련된 육체 기폭제
+Currency/CurrencyJewelQualityLightning		Refined Esh's Catalyst	제련된 에쉬의 기폭제
+Currency/CurrencyJewelQualityMana		Refined Neural Catalyst	제련된 신경 기폭제
+Currency/CurrencyJewelQualityMinion		Refined Necrotic Catalyst	제련된 괴사의 기폭제
+Currency/CurrencyJewelQualityPhysical		Refined Uul-Netol's Catalyst	제련된 울네톨의 기폭제
+Currency/CurrencyJewelQualitySpeed		Refined Skittering Catalyst	제련된 달리는 기폭제
+Currency/CurrencyJewelleryQualityAttack		Reaver Catalyst	강탈자 기폭제
+Currency/CurrencyJewelleryQualityAttribute		Adaptive Catalyst	적응형 기폭제
+Currency/CurrencyJewelleryQualityCaster		Sibilant Catalyst	쇳소리 기폭제
+Currency/CurrencyJewelleryQualityChaos		Chayula's Catalyst	차율라의 기폭제
+Currency/CurrencyJewelleryQualityCold		Tul's Catalyst	툴의 기폭제
+Currency/CurrencyJewelleryQualityDefences		Carapace Catalyst	갑각 기폭제
+Currency/CurrencyJewelleryQualityFire		Xoph's Catalyst	조프의 기폭제
+Currency/CurrencyJewelleryQualityLife		Flesh Catalyst	육체 기폭제
+Currency/CurrencyJewelleryQualityLightning		Esh's Catalyst	에쉬의 기폭제
+Currency/CurrencyJewelleryQualityMana		Neural Catalyst	신경 기폭제
+Currency/CurrencyJewelleryQualityMinion		Necrotic Catalyst	괴사의 기폭제
+Currency/CurrencyJewelleryQualityPhysical		Uul-Netol's Catalyst	울네톨의 기폭제
+Currency/CurrencyJewelleryQualitySpeed		Skittering Catalyst	달리는 기폭제
+Currency/CurrencyLesserEssenceAlly		Lesser Essence of Command	하위 지휘의 에센스
+Currency/CurrencyLesserEssenceAttack		Lesser Essence of Battle	하위 전투의 에센스
+Currency/CurrencyLesserEssenceAttribute		Lesser Essence of the Infinite	하위 무한의 에센스
+Currency/CurrencyLesserEssenceCaster		Lesser Essence of Sorcery	하위 마술의 에센스
+Currency/CurrencyLesserEssenceChaos		Lesser Essence of Ruin	하위 폐허의 에센스
+Currency/CurrencyLesserEssenceCold		Lesser Essence of Ice	하위 얼음의 에센스
+Currency/CurrencyLesserEssenceColdResist		Lesser Essence of Thawing	하위 해동의 에센스
+Currency/CurrencyLesserEssenceCritical		Lesser Essence of Seeking	하위 추구의 에센스
+Currency/CurrencyLesserEssenceDefences		Lesser Essence of Enhancement	하위 강화의 에센스
+Currency/CurrencyLesserEssenceFire		Lesser Essence of Flames	하위 화염의 에센스
+Currency/CurrencyLesserEssenceFireResist		Lesser Essence of Insulation	하위 절연의 에센스
+Currency/CurrencyLesserEssenceLife		Lesser Essence of the Body	하위 육신의 에센스
+Currency/CurrencyLesserEssenceLightning		Lesser Essence of Electricity	하위 전기의 에센스
+Currency/CurrencyLesserEssenceLightningResist		Lesser Essence of Grounding	하위 접지의 에센스
+Currency/CurrencyLesserEssenceMana		Lesser Essence of the Mind	하위 정신의 에센스
+Currency/CurrencyLesserEssencePhysical		Lesser Essence of Abrasion	하위 마모의 에센스
+Currency/CurrencyLesserEssenceRarity		Lesser Essence of Opulence	하위 풍요의 에센스
+Currency/CurrencyLesserEssenceSpeed		Lesser Essence of Haste	하위 가속의 에센스
+Currency/CurrencyLesserEssenceSpeedCaster		Lesser Essence of Alacrity	하위 기민성의 에센스
+Currency/CurrencyMagicQuality		Arcanist's Etcher	신비학자의 식각기
+Currency/CurrencyModValues		Divine Orb	신성한 오브
+Currency/CurrencyPerfectEssenceAlly		Perfect Essence of Command	완벽한 지휘의 에센스
+Currency/CurrencyPerfectEssenceAttack		Perfect Essence of Battle	완벽한 전투의 에센스
+Currency/CurrencyPerfectEssenceAttribute		Perfect Essence of the Infinite	완벽한 무한의 에센스
+Currency/CurrencyPerfectEssenceCaster		Perfect Essence of Sorcery	완벽한 마술의 에센스
+Currency/CurrencyPerfectEssenceChaos		Perfect Essence of Ruin	완벽한 폐허의 에센스
+Currency/CurrencyPerfectEssenceCold		Perfect Essence of Ice	완벽한 얼음의 에센스
+Currency/CurrencyPerfectEssenceColdResist		Perfect Essence of Thawing	완벽한 해동의 에센스
+Currency/CurrencyPerfectEssenceCritical		Perfect Essence of Seeking	완벽한 추구의 에센스
+Currency/CurrencyPerfectEssenceDefences		Perfect Essence of Enhancement	완벽한 강화의 에센스
+Currency/CurrencyPerfectEssenceFire		Perfect Essence of Flames	완벽한 화염의 에센스
+Currency/CurrencyPerfectEssenceFireResist		Perfect Essence of Insulation	완벽한 절연의 에센스
+Currency/CurrencyPerfectEssenceLife		Perfect Essence of the Body	완벽한 육신의 에센스
+Currency/CurrencyPerfectEssenceLightning		Perfect Essence of Electricity	완벽한 전기의 에센스
+Currency/CurrencyPerfectEssenceLightningResist		Perfect Essence of Grounding	완벽한 접지의 에센스
+Currency/CurrencyPerfectEssenceMana		Perfect Essence of the Mind	완벽한 정신의 에센스
+Currency/CurrencyPerfectEssencePhysical		Perfect Essence of Abrasion	완벽한 마모의 에센스
+Currency/CurrencyPerfectEssenceRarity		Perfect Essence of Opulence	완벽한 풍요의 에센스
+Currency/CurrencyPerfectEssenceSpeed		Perfect Essence of Haste	완벽한 가속의 에센스
+Currency/CurrencyPerfectEssenceSpeedCaster		Perfect Essence of Alacrity	완벽한 기민성의 에센스
+Currency/CurrencyRemoveMod		Orb of Annulment	소멸의 오브
+Currency/CurrencyRerollRare		Chaos Orb	카오스 오브
+Currency/CurrencyRerollRare2		Greater Chaos Orb	상위 카오스 오브
+Currency/CurrencyRerollRare3		Perfect Chaos Orb	완벽한 카오스 오브
+Currency/CurrencyRerollRemnant		Liquid Verisium	액체 베리시움
+Currency/CurrencySetKalguuranSkillGemLevel13		Thaumaturgic Flux (Level 13)	마석학 유동체 (13레벨)
+Currency/CurrencySetKalguuranSkillGemLevel15		Thaumaturgic Flux (Level 15)	마석학 유동체 (15레벨)
+Currency/CurrencySetKalguuranSkillGemLevel16		Thaumaturgic Flux (Level 16)	마석학 유동체 (16레벨)
+Currency/CurrencySetKalguuranSkillGemLevel17		Thaumaturgic Flux (Level 17)	마석학 유동체 (17레벨)
+Currency/CurrencySetKalguuranSkillGemLevel18		Thaumaturgic Flux (Level 18)	마석학 유동체 (18레벨)
+Currency/CurrencySetKalguuranSkillGemLevel19		Thaumaturgic Flux (Level 19)	마석학 유동체 (19레벨)
+Currency/CurrencySetKalguuranSkillGemLevel20		Thaumaturgic Flux (Level 20)	마석학 유동체 (20레벨)
+Currency/CurrencyUpgradeInherentTo20		Perfect Flux	완벽한 유동체
+Currency/CurrencyUpgradeMagicToRare		Regal Orb	제왕의 오브
+Currency/CurrencyUpgradeMagicToRare2		Greater Regal Orb	상위 제왕의 오브
+Currency/CurrencyUpgradeMagicToRare3		Perfect Regal Orb	완벽한 제왕의 오브
+Currency/CurrencyUpgradeMagicToRareShard		Regal Shard	제왕의 파편
+Currency/CurrencyUpgradeRandomly		Orb of Chance	기회의 오브
+Currency/CurrencyUpgradeRandomlyShard		Chance Shard	기회의 파편
+Currency/CurrencyUpgradeToMagic		Orb of Transmutation	진화의 오브
+Currency/CurrencyUpgradeToMagic2		Greater Orb of Transmutation	상위 진화의 오브
+Currency/CurrencyUpgradeToMagic3		Perfect Orb of Transmutation	완벽한 진화의 오브
+Currency/CurrencyUpgradeToMagicShard		Transmutation Shard	진화의 파편
+Currency/CurrencyUpgradeToRare		Orb of Alchemy	연금술의 오브
+Currency/CurrencyVerisiumAlloy1		Runic Alloy	룬 합금
+Currency/CurrencyVerisiumAlloy10		Celestial Alloy	천공의 합금
+Currency/CurrencyVerisiumAlloy11		Transcendent Alloy	초월의 합금
+Currency/CurrencyVerisiumAlloy12		The Runebinder's Alloy	룬 결속사의 합금
+Currency/CurrencyVerisiumAlloy13		The Runefather's Alloy	룬 아버지의 합금
+Currency/CurrencyVerisiumAlloy2		Adaptive Alloy	적응형 합금
+Currency/CurrencyVerisiumAlloy3		Protective Alloy	보호의 합금
+Currency/CurrencyVerisiumAlloy4		Expansive Alloy	팽창하는 합금
+Currency/CurrencyVerisiumAlloy5		Swift Alloy	재빠른 합금
+Currency/CurrencyVerisiumAlloy6		Cyclonic Alloy	회오리바람 합금
+Currency/CurrencyVerisiumAlloy7		Prismatic Alloy	분광 합금
+Currency/CurrencyVerisiumAlloy8		Mystic Alloy	신비한 합금
+Currency/CurrencyVerisiumAlloy9		Sovereign Alloy	군왕의 합금
+Currency/CurrencyVerisiumMetal1		Verisium	베리시움
+Currency/CurrencyVerisiumMetal2		Exceptional Verisium	특출난 베리시움
+Currency/CurrencyVerisiumMetalUnique1		Medved's Crest of the Circle	메드베드의 원 문양
+Currency/CurrencyVerisiumMetalUnique2		Vorana's Crest of the Scythe	보라나의 낫 문양
+Currency/CurrencyVerisiumMetalUnique3		Uhtred's Crest of the Chalice	우트레드의 성배 문양
+Currency/CurrencyVerisiumMetalUnique4		Olroth's Crest of the Sun	올로스의 태양 문양
+Currency/CurrencyVerisiumOreUniqueEventidePetals		Veridical Starlit Ore	진실한 별빛 광석
+Currency/CurrencyVerisiumOreUniqueEyesOfTheRunefather		Venerable Starlit Ore	덕망 있는 별빛 광석
+Currency/CurrencyVerisiumOreUniqueStolvarheim		Warding Starlit Ore	수호하는 별빛 광석
+Currency/CurrencyVerisiumOreUniqueTheUnleashed		Revered Starlit Ore	존경받는 별빛 광석
+Currency/CurrencyWeaponQuality		Blacksmith's Whetstone	대장장이의 숫돌
+Currency/Delirium/DeliriumPinnacleKey		Raven's Reflection	큰까마귀의 투영
+Currency/DistilledEmotion1		Diluted Liquid Ire	희석된 액체 진노
+Currency/DistilledEmotion10		Concentrated Liquid Isolation	농축된 액체 고립
+Currency/DistilledEmotion2		Diluted Liquid Guilt	희석된 액체 죄책감
+Currency/DistilledEmotion3		Diluted Liquid Greed	희석된 액체 탐욕
+Currency/DistilledEmotion4		Liquid Paranoia	액체 집착
+Currency/DistilledEmotion5		Liquid Envy	액체 선망
+Currency/DistilledEmotion6		Liquid Disgust	액체 혐오
+Currency/DistilledEmotion7		Liquid Despair	액체 절망
+Currency/DistilledEmotion8		Concentrated Liquid Fear	농축된 액체 두려움
+Currency/DistilledEmotion9		Concentrated Liquid Suffering	농축된 액체 고통
+Currency/DistilledEmotionTimeLost1		Ancient Diluted Liquid Ire	고대 희석된 액체 진노
+Currency/DistilledEmotionTimeLost10		Ancient Concentrated Liquid Isolation	고대 농축된 액체 고립
+Currency/DistilledEmotionTimeLost2		Ancient Diluted Liquid Guilt	고대 희석된 액체 죄책감
+Currency/DistilledEmotionTimeLost3		Ancient Diluted Liquid Greed	고대 희석된 액체 탐욕
+Currency/DistilledEmotionTimeLost4		Ancient Liquid Paranoia	고대 액체 집착
+Currency/DistilledEmotionTimeLost5		Ancient Liquid Envy	고대 액체 선망
+Currency/DistilledEmotionTimeLost6		Ancient Liquid Disgust	고대 액체 혐오
+Currency/DistilledEmotionTimeLost7		Ancient Liquid Despair	고대 액체 절망
+Currency/DistilledEmotionTimeLost8		Ancient Concentrated Liquid Fear	고대 농축된 액체 두려움
+Currency/DistilledEmotionTimeLost9		Ancient Concentrated Liquid Suffering	고대 농축된 액체 고통
+Currency/EndgameDistilledEmotion1		Potent Liquid Melancholy	위력적인 액체 우울
+Currency/EndgameDistilledEmotion2		Potent Liquid Ferocity	위력적인 액체 흉포함
+Currency/EndgameDistilledEmotion3		Potent Liquid Contempt	위력적인 액체 경멸
+Currency/EndgameDistilledEmotionTimeLost1		Ancient Potent Liquid Melancholy	고대 위력적인 액체 우울
+Currency/EndgameDistilledEmotionTimeLost2		Ancient Potent Liquid Ferocity	고대 위력적인 액체 흉포함
+Currency/EndgameDistilledEmotionTimeLost3		Ancient Potent Liquid Contempt	고대 위력적인 액체 경멸
+Currency/Expedition/ExpeditionPinnacleKey		The Triskelion Reforged	재련된 트리스켈리온
+Currency/Expedition/ExpeditionPinnacleKeyShard		Shattered Triskelion	산산이 조각난 트리스켈리온
+Currency/OmenGambleNoGoldCost		Omen of Gambling	도박의 징조
+Currency/OmenOnAbyssAddPrefixes		Omen of Sinistral Necromancy	좌측 강령술의 징조
+Currency/OmenOnAbyssAddSuffixes		Omen of Dextral Necromancy	우측 강령술의 징조
+Currency/OmenOnAbyssGuarenteeLichTypeMod1		Omen of the Sovereign	군주의 징조
+Currency/OmenOnAbyssGuarenteeLichTypeMod2		Omen of the Liege	군왕의 징조
+Currency/OmenOnAbyssGuarenteeLichTypeMod3		Omen of the Blackblooded	검은 피의 징조
+Currency/OmenOnAbyssRerollOptions		Omen of Abyssal Echoes	심연의 메아리의 징조
+Currency/OmenOnAbyssVeilAllAndCorrupt		Omen of Putrefaction	부패의 징조
+Currency/OmenOnAnnulRemoveAbyssMod		Omen of Light	빛의 징조
+Currency/OmenOnAnnulRemovePrefixes		Omen of Sinistral Annulment	좌측 소멸의 징조
+Currency/OmenOnAnnulRemoveSuffixes		Omen of Dextral Annulment	우측 소멸의 징조
+Currency/OmenOnChanceAncientOrb		Omen of the Ancients	고대인의 징조
+Currency/OmenOnChanceNotDestroy		Omen of Chance	기회의 징조
+Currency/OmenOnChaosLowestLevelMod		Omen of Whittling	절사의 징조
+Currency/OmenOnChaosMapItemRarity		Omen of Chaotic Rarity	혼란스러운 희귀도의 징조
+Currency/OmenOnChaosMapMonsterEffectiveness		Omen of Chaotic Effectiveness	혼란스러운 효율의 징조
+Currency/OmenOnChaosMapMonsterRarity		Omen of Chaotic Monsters	혼란스러운 괴물의 징조
+Currency/OmenOnChaosMapPackSize		Omen of Chaotic Quantity	혼란스러운 수량의 징조
+Currency/OmenOnChaosPrefix		Omen of Sinistral Erasure	좌측 말소의 징조
+Currency/OmenOnChaosSuffix		Omen of Dextral Erasure	우측 말소의 징조
+Currency/OmenOnDeathPreventExpLoss		Omen of Amelioration	개량의 징조
+Currency/OmenOnDivineRerollImplicits		Omen of the Blessed	축복받은 자의 징조
+Currency/OmenOnDivineSanctify		Omen of Sanctification	축성의 징조
+Currency/OmenOnExaltAddPrefixes		Omen of Sinistral Exaltation	좌측 찬미의 징조
+Currency/OmenOnExaltAddSuffixes		Omen of Dextral Exaltation	우측 찬미의 징조
+Currency/OmenOnExaltAddTwoMods		Omen of Greater Exaltation	상위 찬미의 징조
+Currency/OmenOnExaltConsumeQuality		Omen of Catalysing Exaltation	촉진하는 찬미의 징조
+Currency/OmenOnLowLifeFullyHeal		Omen of Resurgence	재기의 징조
+Currency/OmenOnLowLifeRecoverCharges		Omen of Refreshment	원기 회복의 징조
+Currency/OmenOnPerfectEssencePrefix		Omen of Sinistral Crystallisation	좌측 결정화의 징조
+Currency/OmenOnPerfectEssenceSuffix		Omen of Dextral Crystallisation	우측 결정화의 징조
+Currency/OmenRogueExileSummonsPartyMember		Omen of Reinforcements	보강의 징조
+Currency/OmenSellVendorRandomise		Omen of Bartering	물물교환의 징조
+Currency/OmenShrineAdditionalEffect		Omen of Answered Prayers	응답받은 기도의 징조
+Currency/OmenStrongboxOpenableAgain		Omen of Secret Compartments	비밀 공간의 징조
+Currency/OmenTormentedMonsterReleased		Omen of the Hunt	사냥의 징조
+Currency/Ritual/RitualPinnacleKey		Head of the King	왕의 머리
+Currency/StrongboxKey		Cryptic Key	난해한 열쇠
+Expedition/Expedition2Logbook		Expedition Logbook	탐험 일지
+Expedition/Expedition2LogbookMedved		Medved's Saga	메드베드의 영웅담
+Expedition/Expedition2LogbookOlroth		Olroth's Saga	올로스의 영웅담
+Expedition/Expedition2LogbookSpecial		Aldur's Saga	알두르의 영웅담
+Expedition/Expedition2LogbookUhtred		Uhtred's Saga	우트레드의 영웅담
+Expedition/Expedition2LogbookVorana		Vorana's Saga	보라나의 영웅담
+Gem/SupportGemAmanamusTithe		Amanamu's Tithe	아마나무의 십일조
+Gem/SupportGemAmmoConservationFour		Arjun's Medal	아르준의 메달
+Gem/SupportGemArakaalisLust		Arakaali's Lust	아라칼리의 욕망
+Gem/SupportGemArbitersIgnition		Arbiter's Ignition	중재자의 점화
+Gem/SupportGemArbitersReach		Arbiter's Reach	중재자의 역량
+Gem/SupportGemAtzirisAllure		Atziri's Allure	앗지리의 매혹
+Gem/SupportGemAtzirisCommunion		Atziri's Communion	앗지리의 성찬식
+Gem/SupportGemAtzirisImpatience		Atziri's Impatience	앗지리의 조바심
+Gem/SupportGemBreachlordsAmalgam		Breachlord's Amalgam	균열 군주의 융합체
+Gem/SupportGemBreachlordsRift		Breachlord's Rift	균열 군주의 틈새
+Gem/SupportGemCombatReload		Ratha's Assault	라타의 공격
+Gem/SupportGemDaressosPassion		Daresso's Passion	다레소의 열정
+Gem/SupportGemDarktonguesReproach		Darktongue's Reproach	검은혀의 책망
+Gem/SupportGemDiallasDesire		Dialla's Desire	디알라의 갈망
+Gem/SupportGemDoedresUndoing		Doedre's Undoing	도이드리의 파멸
+Gem/SupportGemEshsProwess		Esh's Prowess	에쉬의 기량
+Gem/SupportGemEshsRadiance		Esh's Radiance	에쉬의 광휘
+Gem/SupportGemFlamepierce		Innocence's Ambition	이노센스의 야심
+Gem/SupportGemFlukeTwo		Ixchel's Torment	익스첼의 고통
+Gem/SupportGemFreezefork		Sin's Lament	씬의 한탄
+Gem/SupportGemGarukhansResolve		Garukhan's Resolve	가루칸의 투지
+Gem/SupportGemGreatwood		Cirel's Cultivation	키렐의 함양
+Gem/SupportGemGuatelitzi		Guatelitzi's Ablation	과텔리치의 삭마
+Gem/SupportGemHardyTotemsThree		Tawhoa's Tending	타호아의 보살핌
+Gem/SupportGemHayoxisFulmination		Hayoxi's Fulmination	하욕시의 뇌전
+Gem/SupportGemHelbrymsHide		Helbrym's Hide	헬브림의 가죽
+Gem/SupportGemHerDeclaration		Her Declaration	그녀의 선언
+Gem/SupportGemKalisasCrescendo		Kalisa's Crescendo	칼리사의 크레센도
+Gem/SupportGemKaomsMadness		Kaom's Madness	카옴의 광기
+Gem/SupportGemKhatalsRejuvenation		Khatal's Rejuvenation	카탈의 회춘
+Gem/SupportGemKulemaksDominion		Kulemak's Dominion	쿨레막의 지배
+Gem/SupportGemKurgalsLeash		Kurgal's Leash	쿠르갈의 가죽끈
+Gem/SupportGemLundarasGale		Lundara's Gale	룬다라의 강풍
+Gem/SupportGemMedvedsFelling		Medved's Felling	메드베드의 살상
+Gem/SupportGemMeginordsPride		Meginord's Pride	메기노드의 자부심
+Gem/SupportGemMorganasTempest		Morgana's Tempest	모르가나의 폭풍
+Gem/SupportGemMorrigansInsight		Mórrigan's Insight	모리건의 통찰
+Gem/SupportGemPietysMercy		Dominus' Grasp	도미누스의 장악
+Gem/SupportGemPrototypeSeventeen		Prototype Seventeen	프로토타입 17호
+Gem/SupportGemRakiatasFlow		Rakiata's Flow	라키아타의 흐름
+Gem/SupportGemRigwaldsFerocity		Rigwald's Ferocity	리그월드의 흉포함
+Gem/SupportGemRomirasRequital		Romira's Requital	로미라의 보답
+Gem/SupportGemSeraphsHeart		Seraph's Heart	고위 천사의 심장
+Gem/SupportGemStyrnsFerocity		Styrn's Ferocity	스티른의 흉포함
+Gem/SupportGemStyrnsMountain		Styrn's Mountain	스티른의 산
+Gem/SupportGemTacatisIre		Tacati's Ire	타카티의 진노
+Gem/SupportGemTangmazusThurible		Tangmazu's Thurible	탕마주의 향로
+Gem/SupportGemTasaliosRhythm		Tasalio's Rhythm	타살리오의 리듬
+Gem/SupportGemTecrodsRevenge		Tecrod's Revenge	테크로드의 복수
+Gem/SupportGemTrickstersShard		Trickster's Shard	협잡꾼의 파편
+Gem/SupportGemTulsAvalanche		Tul's Avalanche	툴의 산사태
+Gem/SupportGemTulsStillness		Tul's Stillness	툴의 고요
+Gem/SupportGemUhtredsAugury		Uhtred's Augury	우트레드의 점술
+Gem/SupportGemUhtredsConstellation		Uhtred's Constellation	우트레드의 별자리
+Gem/SupportGemUhtredsExodus		Uhtred's Exodus	우트레드의 탈출
+Gem/SupportGemUhtredsOmen		Uhtred's Omen	우트레드의 징조
+Gem/SupportGemUhtredsRite		Uhtred's Rite	우트레드의 의례
+Gem/SupportGemUulNetolsEmbrace		Uul-Netol's Embrace	울네톨의 포옹
+Gem/SupportGemVarashtasBlessing		Varashta's Blessing	바라시타의 축복
+Gem/SupportGemVoranasSiege		Vorana's Siege	보라나의 공성
+Gem/SupportGemVruunsAftermath		Vruun's Aftermath	브룬의 여파
+Gem/SupportGemVruunsInevitability		Vruun's Inevitability	브룬의 필연
+Gem/SupportGemWildshardsThree		Sione's Temper	시온의 성미
+Gem/SupportGemXibaquasRending		Xibaqua's Rending	지바콰의 분리
+Gem/SupportGemXophsPyre		Xoph's Pyre	조프의 장작
+Gem/SupportGemZarokhsRefrain		Zarokh's Refrain	자로크의 절제
+Gem/SupportGemZerphisLegacy		Zerphi's Infamy	제르피의 악명
+Gems/ReservationGemUncut10		Uncut Spirit Gem (Level 10)	미가공 정신력 젬 (10레벨)
+Gems/ReservationGemUncut11		Uncut Spirit Gem (Level 11)	미가공 정신력 젬 (11레벨)
+Gems/ReservationGemUncut12		Uncut Spirit Gem (Level 12)	미가공 정신력 젬 (12레벨)
+Gems/ReservationGemUncut13		Uncut Spirit Gem (Level 13)	미가공 정신력 젬 (13레벨)
+Gems/ReservationGemUncut14		Uncut Spirit Gem (Level 14)	미가공 정신력 젬 (14레벨)
+Gems/ReservationGemUncut15		Uncut Spirit Gem (Level 15)	미가공 정신력 젬 (15레벨)
+Gems/ReservationGemUncut16		Uncut Spirit Gem (Level 16)	미가공 정신력 젬 (16레벨)
+Gems/ReservationGemUncut17		Uncut Spirit Gem (Level 17)	미가공 정신력 젬 (17레벨)
+Gems/ReservationGemUncut18		Uncut Spirit Gem (Level 18)	미가공 정신력 젬 (18레벨)
+Gems/ReservationGemUncut19		Uncut Spirit Gem (Level 19)	미가공 정신력 젬 (19레벨)
+Gems/ReservationGemUncut20		Uncut Spirit Gem (Level 20)	미가공 정신력 젬 (20레벨)
+Gems/ReservationGemUncut4		Uncut Spirit Gem (Level 4)	미가공 정신력 젬 (4레벨)
+Gems/ReservationGemUncut5		Uncut Spirit Gem (Level 5)	미가공 정신력 젬 (5레벨)
+Gems/ReservationGemUncut6		Uncut Spirit Gem (Level 6)	미가공 정신력 젬 (6레벨)
+Gems/ReservationGemUncut7		Uncut Spirit Gem (Level 7)	미가공 정신력 젬 (7레벨)
+Gems/ReservationGemUncut8		Uncut Spirit Gem (Level 8)	미가공 정신력 젬 (8레벨)
+Gems/ReservationGemUncut9		Uncut Spirit Gem (Level 9)	미가공 정신력 젬 (9레벨)
+Gems/SkillGemUncut1		Uncut Skill Gem (Level 1)	미가공 스킬 젬 (1레벨)
+Gems/SkillGemUncut10		Uncut Skill Gem (Level 10)	미가공 스킬 젬 (10레벨)
+Gems/SkillGemUncut11		Uncut Skill Gem (Level 11)	미가공 스킬 젬 (11레벨)
+Gems/SkillGemUncut12		Uncut Skill Gem (Level 12)	미가공 스킬 젬 (12레벨)
+Gems/SkillGemUncut13		Uncut Skill Gem (Level 13)	미가공 스킬 젬 (13레벨)
+Gems/SkillGemUncut14		Uncut Skill Gem (Level 14)	미가공 스킬 젬 (14레벨)
+Gems/SkillGemUncut15		Uncut Skill Gem (Level 15)	미가공 스킬 젬 (15레벨)
+Gems/SkillGemUncut16		Uncut Skill Gem (Level 16)	미가공 스킬 젬 (16레벨)
+Gems/SkillGemUncut17		Uncut Skill Gem (Level 17)	미가공 스킬 젬 (17레벨)
+Gems/SkillGemUncut18		Uncut Skill Gem (Level 18)	미가공 스킬 젬 (18레벨)
+Gems/SkillGemUncut19		Uncut Skill Gem (Level 19)	미가공 스킬 젬 (19레벨)
+Gems/SkillGemUncut2		Uncut Skill Gem (Level 2)	미가공 스킬 젬 (2레벨)
+Gems/SkillGemUncut20		Uncut Skill Gem (Level 20)	미가공 스킬 젬 (20레벨)
+Gems/SkillGemUncut3		Uncut Skill Gem (Level 3)	미가공 스킬 젬 (3레벨)
+Gems/SkillGemUncut4		Uncut Skill Gem (Level 4)	미가공 스킬 젬 (4레벨)
+Gems/SkillGemUncut5		Uncut Skill Gem (Level 5)	미가공 스킬 젬 (5레벨)
+Gems/SkillGemUncut6		Uncut Skill Gem (Level 6)	미가공 스킬 젬 (6레벨)
+Gems/SkillGemUncut7		Uncut Skill Gem (Level 7)	미가공 스킬 젬 (7레벨)
+Gems/SkillGemUncut8		Uncut Skill Gem (Level 8)	미가공 스킬 젬 (8레벨)
+Gems/SkillGemUncut9		Uncut Skill Gem (Level 9)	미가공 스킬 젬 (9레벨)
+Gems/SupportGemAhnsCitadel		Ahn's Citadel	안의 성채
+Gems/SupportGemAilithLineage		Ailith's Chimes	아일리트의 종
+Gems/SupportGemAtaluiBloodletting		Atalui's Bloodletting	아탈루이의 사혈
+Gems/SupportGemBhatairsVengeance		Bhatair's Vengeance	바타이르의 복수
+Gems/SupportGemCorruptingCryThree		Paquate's Pact	파콰테의 맹약
+Gems/SupportGemEinharsBeastrite		Einhar's Beastrite	아인하르의 야수의식
+Gems/SupportGemEonyrsThunder		Eonyr's Thunder	에오니르의 천둥
+Gems/SupportGemGreatwolfsBane		Greatwolf's Bane	위대한 늑대의 파멸
+Gems/SupportGemHyrrisDraw		Hyrri's Draw	하이리의 당기기
+Gems/SupportGemLineageViridisLead		Viridi's Lead	비리디의 솔선
+Gems/SupportGemNgamahusFire		Ngamahu's Fire	나마후의 불
+Gems/SupportGemOisinsOath		Oisín's Oath	오이신의 서약
+Gems/SupportGemOlrothsHubris		Olroth's Hubris	올로스의 오만
+Gems/SupportGemSevirasDevotion		Sevira's Devotion	세비라의 헌신
+Gems/SupportGemSevirasMalice		Sevira's Malice	세비라의 적의
+Gems/SupportGemSilasHunger		Silas' Hunger	실라스의 굶주림
+Gems/SupportGemSoleraisSpite		Solerai's Spite	솔레라이의 앙심
+Gems/SupportGemUncut1		Uncut Support Gem (Level 1)	미가공 보조 젬 (1레벨)
+Gems/SupportGemUncut2		Uncut Support Gem (Level 2)	미가공 보조 젬 (2레벨)
+Gems/SupportGemUncut3		Uncut Support Gem (Level 3)	미가공 보조 젬 (3레벨)
+Gems/SupportGemUncut4		Uncut Support Gem (Level 4)	미가공 보조 젬 (4레벨)
+Gems/SupportGemUncut5		Uncut Support Gem (Level 5)	미가공 보조 젬 (5레벨)
+Gems/SupportGemUruksSmelting		Uruk's Smelting	우루크의 제련
+Gems/SupportGemVilentasPropulsion		Vilenta's Propulsion	바일렌타의 추진
+Gems/SupportGemZarokhsRevolt		Zarokh's Revolt	자로크의 봉기
+Gems/SupportOlrothsConviction		Olroth's Conviction	올로스의 신념
+MapFragments/CurrencyAfflictionFragment		Simulacrum	복제된 영토
+MapFragments/CurrencyBreachFragment		Breachstone	균열석
+MapFragments/CurrencyRitualBossFragment		An Audience with the King	왕 알현
+MapFragments/CurrencyWildwoodFragment		Sacred Bloom	신성한 꽃
+MapFragments/VaultKeyAzmeriSpirits		Azmeri Reliquary Key	아즈메리 성유물 보관실 열쇠
+MapFragments/VaultKeyBreach		Xesht's Reliquary Key	제쉬트의 성유물 보관실 열쇠
+MapFragments/VaultKeyDelirium		Tangmazu's Reliquary Key	탕마주의 성유물 보관실 열쇠
+MapFragments/VaultKeyExpedition		Olroth's Reliquary Key	올로스의 성유물 보관실 열쇠
+MapFragments/VaultKeyPinnacle		The Arbiter's Reliquary Key	중재자의 성유물 보관실 열쇠
+MapFragments/VaultKeyRitual		Ritualistic Reliquary Key	의식의 성유물 보관실 열쇠
+MapFragments/VaultKeySanctumRelic2		Zarokh's Reliquary Key: Against the Darkness	자로크의 성유물 보관실 열쇠: 어둠 저항
+MapFragments/VaultKeyUltimatum		The Trialmaster's Reliquary Key	시련의 대가의 성유물 보관실 열쇠
+MapFragments/VaultKeyWorldDrop		Twilight Reliquary Key	황혼 성유물 보관실 열쇠
+Pinnacle/BurningMonolithKey1		Ancient Crisis Fragment	고대 위기 조각
+Pinnacle/BurningMonolithKey2		Faded Crisis Fragment	빛바랜 위기 조각
+Pinnacle/BurningMonolithKey3		Weathered Crisis Fragment	풍화된 위기 조각
+Pinnacle/MothersoulCombined		Origin Core	기원 핵
+Pinnacle/MothersoulEgg		Origin Cradle	기원 요람
+Pinnacle/MothersoulEmbryo		Origin Spark	기원 전기불꽃
+Pinnacle/RitualPinnacleEffigyPiece		Call of the Shadows	그림자의 부름
+SoulCores/AmanamusGaze		Amanamu's Gaze	아마나무의 응시
+SoulCores/AugmentAnoint		Raven-Touched Shard	큰까마귀의 손길에 닿은 파편
+SoulCores/CarvedCunning		Carved Cunning	조각된 교활함
+SoulCores/CarvedMajesty		Carved Majesty	조각된 위엄
+SoulCores/CarvedMischief		Carved Mischief	조각된 장난기
+SoulCores/CarvedTenacity		Carved Tenacity	조각된 참을성
+SoulCores/EmergentInstinct		Emergent Instinct	발현된 본능
+SoulCores/EmergentPossibility		Emergent Possibility	발현된 가능성
+SoulCores/EmergentProtection		Emergent Protection	발현된 보호
+SoulCores/EmergentVigour		Emergent Vigour	발현된 활력
+SoulCores/IdolBat		Bat Idol	박쥐 우상
+SoulCores/IdolCorrupted1		Idol of the Sycophant	아첨꾼의 우상
+SoulCores/IdolCorrupted2		Idol of the Martyr	순교자의 우상
+SoulCores/IdolCorrupted3		Idol of the Pharisee	바리새인의 우상
+SoulCores/IdolHawk		Hawk Idol	매 우상
+SoulCores/IdolPanther		Panther Idol	흑표 우상
+SoulCores/IdolSpecial1		Idol of Greust	그루스트의 우상
+SoulCores/IdolSpecial2		Idol of Yeena	이이나의 우상
+SoulCores/IdolSpecial3		Idol of Eramir	에라미어의 우상
+SoulCores/IdolSpecial4		Idol of Oak	오크의 우상
+SoulCores/IdolSpecial5		Idol of Alira	알리라의 우상
+SoulCores/IdolSpecial6		Idol of Kraityn	크레이틴의 우상
+SoulCores/IdolSpecial7		Idol of Silk	실크의 우상
+SoulCores/IdolStoat		Stoat Idol	담비 우상
+SoulCores/KurgalsGaze		Kurgal's Gaze	쿠르갈의 응시
+SoulCores/RuneCold		Glacial Rune	빙하 룬
+SoulCores/RuneColdGreater		Greater Glacial Rune	상위 빙하 룬
+SoulCores/RuneColdLesser		Lesser Glacial Rune	하위 빙하 룬
+SoulCores/RuneColdPerfect		Perfect Glacial Rune	완벽한 빙하 룬
+SoulCores/RuneConvertChaos		Betrayal of Aldur	알두르의 배신
+SoulCores/RuneConvertCold		Breath of Aldur	알두르의 숨결
+SoulCores/RuneConvertFire		Passion of Aldur	알두르의 열정
+SoulCores/RuneConvertLightning		Ire of Aldur	알두르의 노여움
+SoulCores/RuneDexterity		Adept Rune	숙달 룬
+SoulCores/RuneDexterityGreater		Greater Adept Rune	상위 숙달 룬
+SoulCores/RuneDexterityLesser		Lesser Adept Rune	하위 숙달 룬
+SoulCores/RuneDexterityPerfect		Perfect Adept Rune	완벽한 숙달 룬
+SoulCores/RuneEnhance		Iron Rune	철 룬
+SoulCores/RuneEnhanceGreater		Greater Iron Rune	상위 철 룬
+SoulCores/RuneEnhanceLesser		Lesser Iron Rune	하위 철 룬
+SoulCores/RuneEnhancePerfect		Perfect Iron Rune	완벽한 철 룬
+SoulCores/RuneFire		Desert Rune	사막 룬
+SoulCores/RuneFireGreater		Greater Desert Rune	상위 사막 룬
+SoulCores/RuneFireLesser		Lesser Desert Rune	하위 사막 룬
+SoulCores/RuneFirePerfect		Perfect Desert Rune	완벽한 사막 룬
+SoulCores/RuneIntelligence		Resolve Rune	투지 룬
+SoulCores/RuneIntelligenceGreater		Greater Resolve Rune	상위 투지 룬
+SoulCores/RuneIntelligenceLesser		Lesser Resolve Rune	하위 투지 룬
+SoulCores/RuneIntelligencePerfect		Perfect Resolve Rune	완벽한 투지 룬
+SoulCores/RuneLife		Body Rune	육신 룬
+SoulCores/RuneLifeGreater		Greater Body Rune	상위 육신 룬
+SoulCores/RuneLifeLesser		Lesser Body Rune	하위 육신 룬
+SoulCores/RuneLifePerfect		Perfect Body Rune	완벽한 육신 룬
+SoulCores/RuneLifeRecovery		Rebirth Rune	부활 룬
+SoulCores/RuneLifeRecoveryGreater		Greater Rebirth Rune	상위 부활 룬
+SoulCores/RuneLifeRecoveryLesser		Lesser Rebirth Rune	하위 부활 룬
+SoulCores/RuneLifeRecoveryPerfect		Perfect Rebirth Rune	완벽한 부활 룬
+SoulCores/RuneLightning		Storm Rune	폭풍 룬
+SoulCores/RuneLightningGreater		Greater Storm Rune	상위 폭풍 룬
+SoulCores/RuneLightningLesser		Lesser Storm Rune	하위 폭풍 룬
+SoulCores/RuneLightningPerfect		Perfect Storm Rune	완벽한 폭풍 룬
+SoulCores/RuneMana		Mind Rune	정신 룬
+SoulCores/RuneManaGreater		Greater Mind Rune	상위 정신 룬
+SoulCores/RuneManaLesser		Lesser Mind Rune	하위 정신 룬
+SoulCores/RuneManaPerfect		Perfect Mind Rune	완벽한 정신 룬
+SoulCores/RuneManaRecovery		Inspiration Rune	영감 룬
+SoulCores/RuneManaRecoveryGreater		Greater Inspiration Rune	상위 영감 룬
+SoulCores/RuneManaRecoveryLesser		Lesser Inspiration Rune	하위 영감 룬
+SoulCores/RuneManaRecoveryPerfect		Perfect Inspiration Rune	완벽한 영감 룬
+SoulCores/RuneOfTheAncients1		Ancient Rune of Splinters	파편의 고대 룬
+SoulCores/RuneOfTheAncients10		Ancient Rune of the Horde	떼의 고대 룬
+SoulCores/RuneOfTheAncients11		Ancient Rune of Animosity	적대감의 고대 룬
+SoulCores/RuneOfTheAncients12		Ancient Rune of Detonation	기폭의 고대 룬
+SoulCores/RuneOfTheAncients13		Ancient Rune of Retaliation	보복의 고대 룬
+SoulCores/RuneOfTheAncients14		Rune of Vitality	활력의 룬
+SoulCores/RuneOfTheAncients15		Rune of the Hunt	사냥의 룬
+SoulCores/RuneOfTheAncients16		Rune of Liberation	해방의 룬
+SoulCores/RuneOfTheAncients17		Rune of Culmination	고조의 룬
+SoulCores/RuneOfTheAncients18		Rune of Renown	명성의 룬
+SoulCores/RuneOfTheAncients19		Rune of Accumulation	축적의 룬
+SoulCores/RuneOfTheAncients2		Ancient Rune of Dueling	결투의 고대 룬
+SoulCores/RuneOfTheAncients20		Rune of Foundations	기초의 룬
+SoulCores/RuneOfTheAncients21		Rune of the Prism	분광기의 룬
+SoulCores/RuneOfTheAncients22		Rune of the Blossom	만개의 룬
+SoulCores/RuneOfTheAncients23		Rune of Consistency	일관성의 룬
+SoulCores/RuneOfTheAncients24		Rune of Reach	범위의 룬
+SoulCores/RuneOfTheAncients25		Rune of Vital Flame	활력 불길의 룬
+SoulCores/RuneOfTheAncients26		Rune of Confrontation	대적의 룬
+SoulCores/RuneOfTheAncients27		Ancient Rune of Extraction	추출의 고대 룬
+SoulCores/RuneOfTheAncients28		Ancient Rune of Blades	칼날의 고대 룬
+SoulCores/RuneOfTheAncients29		Ancient Rune of Mechanism	기계 장치의 고대 룬
+SoulCores/RuneOfTheAncients3		Ancient Rune of the Titan	거신의 고대 룬
+SoulCores/RuneOfTheAncients4		Ancient Rune of Shattering	산산조각의 고대 룬
+SoulCores/RuneOfTheAncients5		Ancient Rune of Prowess	기량의 고대 룬
+SoulCores/RuneOfTheAncients6		Ancient Rune of Control	통제의 고대 룬
+SoulCores/RuneOfTheAncients7		Ancient Rune of Discovery	발견의 고대 룬
+SoulCores/RuneOfTheAncients8		Ancient Rune of Decay	부패의 고대 룬
+SoulCores/RuneOfTheAncients9		Ancient Rune of Witchcraft	마술의 고대 룬
+SoulCores/RuneSpecial1		Greater Rune of Leadership	통솔의 상위 룬
+SoulCores/RuneSpecial10		Craiceann's Rune of Warding	크라칸의 수호의 룬
+SoulCores/RuneSpecial11		Saqawal's Rune of Memory	사카왈의 기억의 룬
+SoulCores/RuneSpecial12		Saqawal's Rune of Erosion	사카왈의 침식의 룬
+SoulCores/RuneSpecial13		Farrul's Rune of the Hunt	페룰의 사냥의 룬
+SoulCores/RuneSpecial14		Craiceann's Rune of Recovery	크라칸의 회복의 룬
+SoulCores/RuneSpecial15		Courtesan Mannan's Rune of Cruelty	매춘부 마난의 잔혹의 룬
+SoulCores/RuneSpecial16		Thane Grannell's Rune of Mastery	테인 그라넬의 숙련의 룬
+SoulCores/RuneSpecial17		Fenumus' Rune of Spinning	페누무스의 회전의 룬
+SoulCores/RuneSpecial18		Countess Seske's Rune of Archery	세스케 백작 부인의 궁술의 룬
+SoulCores/RuneSpecial19		Thane Girt's Rune of Wildness	테인 거트의 야생의 룬
+SoulCores/RuneSpecial2		Greater Rune of Tithing	십일조의 상위 룬
+SoulCores/RuneSpecial20		Fenumus' Rune of Draining	페누무스의 고갈의 룬
+SoulCores/RuneSpecial21		Thane Myrk's Rune of Summer	테인 머크의 여름의 룬
+SoulCores/RuneSpecial22		Lady Hestra's Rune of Winter	헤스트라 부인의 겨울의 룬
+SoulCores/RuneSpecial23		Thane Leld's Rune of Spring	테인 렐드의 봄의 룬
+SoulCores/RuneSpecial24		The Greatwolf's Rune of Claws	위대한 늑대의 발톱의 룬
+SoulCores/RuneSpecial25		The Greatwolf's Rune of Willpower	위대한 늑대의 의지의 룬
+SoulCores/RuneSpecial3		Greater Rune of Alacrity	기민성의 상위 룬
+SoulCores/RuneSpecial4		Greater Rune of Nobility	고결성의 상위 룬
+SoulCores/RuneSpecial5		Hedgewitch Assandra's Rune of Wisdom	산울마녀 아산드라의 지혜의 룬
+SoulCores/RuneSpecial6		Saqawal's Rune of the Sky	사카왈의 하늘의 룬
+SoulCores/RuneSpecial7		Fenumus' Rune of Agony	페누무스의 괴로움의 룬
+SoulCores/RuneSpecial8		Farrul's Rune of Grace	페룰의 은총의 룬
+SoulCores/RuneSpecial9		Farrul's Rune of the Chase	페룰의 추격의 룬
+SoulCores/RuneStrength		Robust Rune	왕성한 룬
+SoulCores/RuneStrengthGreater		Greater Robust Rune	상위 왕성 룬
+SoulCores/RuneStrengthLesser		Lesser Robust Rune	하위 왕성 룬
+SoulCores/RuneStrengthPerfect		Perfect Robust Rune	완벽한 왕성한 룬
+SoulCores/RuneStun		Stone Rune	돌 룬
+SoulCores/RuneStunGreater		Greater Stone Rune	상위 돌 룬
+SoulCores/RuneStunLesser		Lesser Stone Rune	하위 돌 룬
+SoulCores/RuneStunPerfect		Perfect Stone Rune	완벽한 돌 룬
+SoulCores/RuneUpgrade		Masterwork Rune	일품 룬
+SoulCores/RuneWard1Greater		Greater Ward Rune	상위 수호 룬
+SoulCores/RuneWard1Lesser		Lesser Ward Rune	하위 수호 룬
+SoulCores/RuneWard1Normal		Ward Rune	수호 룬
+SoulCores/RuneWard1Perfect		Perfect Ward Rune	완벽한 수호 룬
+SoulCores/RuneWard2Greater		Greater Charging Rune	상위 충전 룬
+SoulCores/RuneWard2Normal		Charging Rune	충전 룬
+SoulCores/RuneWard2Perfect		Perfect Charging Rune	완벽한 충전 룬
+SoulCores/RuneWardSpecial1		Warding Rune of Reinforcement	보강의 수호하는 룬
+SoulCores/RuneWardSpecial10		Warding Rune of Stability	안정성의 수호하는 룬
+SoulCores/RuneWardSpecial13		Warding Rune of Glancing	튕김의 수호하는 룬
+SoulCores/RuneWardSpecial14		Warding Rune of Heart	심장의 수호하는 룬
+SoulCores/RuneWardSpecial15		Warding Rune of Nourishment	자양분의 수호하는 룬
+SoulCores/RuneWardSpecial16		Warding Rune of Annihilation	전멸의 수호하는 룬
+SoulCores/RuneWardSpecial18		Warding Rune of Armature	골조의 수호하는 룬
+SoulCores/RuneWardSpecial19		Warding Rune of Obsession	집착의 수호하는 룬
+SoulCores/RuneWardSpecial2		Warding Rune of Protection	보호의 수호하는 룬
+SoulCores/RuneWardSpecial20		Warding Rune of Equinox	지점의 수호하는 룬
+SoulCores/RuneWardSpecial21		Warding Rune of Salvaging	분해의 수호하는 룬
+SoulCores/RuneWardSpecial23		Warding Rune of Bodyguards	호위병의 수호하는 룬
+SoulCores/RuneWardSpecial24		Warding Rune of Hollowing	공동화의 수호하는 룬
+SoulCores/RuneWardSpecial3		Warding Rune of Disintegration	분해의 수호하는 룬
+SoulCores/RuneWardSpecial4		Warding Rune of Desperation	필사의 수호하는 룬
+SoulCores/RuneWardSpecial8		Warding Rune of Symbiosis	공생의 수호하는 룬
+SoulCores/RuneWardSpecial9		Warding Rune of Courage	용기의 수호하는 룬
+SoulCores/RuneWarpingAdditionalCraftedMod		Astrid's Creativity	아스트리드의 창의성
+SoulCores/RuneWarpingAdditionalSuffix		Serle's Triumph	세를의 승리
+SoulCores/RuneWarpingBerserkerInfluence		Vorana's Carnage	보라나의 학살
+SoulCores/RuneWarpingCreateJewelSocket		Cadigan's Epiphany	캐디건의 통찰
+SoulCores/RuneWarpingDecayInfluence		Katla's Gloom	카틀라의 순흑
+SoulCores/RuneWarpingDestructionInfluence		Thrud's Might	스루드의 완력
+SoulCores/RuneWarpingMarksmanInfluence		Kolr's Hunt	콜르의 사냥
+SoulCores/RuneWarpingOlrothsLegacy		Aldur's Legacy	알두르의 유산
+SoulCores/RuneWarpingSoulInfluence		Medved's Tending	메드베드의 보살핌
+SoulCores/RuneWarpingTimeInfluence		Uhtred's Sidereus	우트레드의 성좌
+SoulCores/SoulCoreBleed		Soul Core of Opiloti	오필로티의 영혼 핵
+SoulCores/SoulCoreChaos		Soul Core of Tacati	타카티의 영혼 핵
+SoulCores/SoulCoreCrit		Soul Core of Ticaba	티카바의 영혼 핵
+SoulCores/SoulCoreDexterity		Soul Core of Cholotl	촐로틀의 영혼 핵
+SoulCores/SoulCoreElemental		Soul Core of Topotante	토포탄테의 영혼 핵
+SoulCores/SoulCoreEnlighten		Soul Core of Citaqualotl	시타콰로틀의 영혼 핵
+SoulCores/SoulCoreFreeze		Soul Core of Tzamoto	자모토의 영혼 핵
+SoulCores/SoulCoreIgnite		Soul Core of Puhuarte	푸후알테의 영혼 핵
+SoulCores/SoulCoreIntelligence		Soul Core of Zantipi	잔티피의 영혼 핵
+SoulCores/SoulCoreLight		Soul Core of Azcapa	아즈카파의 영혼 핵
+SoulCores/SoulCoreMaxLife		Soul Core of Jiquani	지콰니의 영혼 핵
+SoulCores/SoulCoreMaxMana		Soul Core of Zalatl	잘라틀의 영혼 핵
+SoulCores/SoulCoreShock		Soul Core of Xopec	조펙의 영혼 핵
+SoulCores/SoulCoreSpecial1		Hayoxi's Soul Core of Heatproofing	하욕시의 내열의 영혼 핵
+SoulCores/SoulCoreSpecial10		Xopec's Soul Core of Power	조펙의 힘의 영혼 핵
+SoulCores/SoulCoreSpecial11		Estazunti's Soul Core of Convalescence	에스타준티의 요양의 영혼 핵
+SoulCores/SoulCoreSpecial12		Tacati's Soul Core of Affliction	타카티의 수난의 영혼 핵
+SoulCores/SoulCoreSpecial13		Cholotl's Soul Core of War	촐로틀의 전쟁의 영혼 핵
+SoulCores/SoulCoreSpecial14		Citaqualotl's Soul Core of Foulness	시타콰로틀의 부정의 영혼 핵
+SoulCores/SoulCoreSpecial15		Xipocado's Soul Core of Dominion	지포카도의 지배의 영혼 핵
+SoulCores/SoulCoreSpecial16		Jiquani's Soul Core of Automation	지콰니의 자동화 영혼 핵
+SoulCores/SoulCoreSpecial17		Jiquani's Soul Core of Malediction	지콰니의 악담 영혼 핵
+SoulCores/SoulCoreSpecial18		Jiquani's Soul Core of Targeting	지콰니의 대상 지정 영혼 핵
+SoulCores/SoulCoreSpecial19		Jiquani's Soul Core of Rallying	지콰니의 재집결 영혼 핵
+SoulCores/SoulCoreSpecial2		Zalatl's Soul Core of Insulation	잘라틀의 절연의 영혼 핵
+SoulCores/SoulCoreSpecial20		Jiquani's Soul Core of Radiance	지콰니의 광휘 영혼 핵
+SoulCores/SoulCoreSpecial21		Jiquani's Soul Core of Severing	지콰니의 단절 영혼 핵
+SoulCores/SoulCoreSpecial22		Jiquani's Soul Core of Rippling	지콰니의 물결 영혼 핵
+SoulCores/SoulCoreSpecial23		Jiquani's Soul Core of Quaking	지콰니의 진동 영혼 핵
+SoulCores/SoulCoreSpecial24		Jiquani's Soul Core of Munitions	지콰니의 군수품 영혼 핵
+SoulCores/SoulCoreSpecial25		Jiquani's Soul Core of Snares	지콰니의 올가미 영혼 핵
+SoulCores/SoulCoreSpecial26		Jiquani's Soul Core of Abundance	지콰니의 풍부 영혼 핵
+SoulCores/SoulCoreSpecial27		Jiquani's Soul Core of Squalls	지콰니의 돌풍 영혼 핵
+SoulCores/SoulCoreSpecial28		Jiquani's Soul Core of Thundering	지콰니의 천둥 영혼 핵
+SoulCores/SoulCoreSpecial29		Atziri's Soul Core of Devotion	앗지리의 헌신 영혼 핵
+SoulCores/SoulCoreSpecial3		Topotante's Soul Core of Dampening	토포탄테의 완화의 영혼 핵
+SoulCores/SoulCoreSpecial30		Atziri's Soul Core of Vitality	앗지리의 활력 영혼 핵
+SoulCores/SoulCoreSpecial31		Atziri's Soul Core of Alacrity	앗지리의 기민성 영혼 핵
+SoulCores/SoulCoreSpecial32		Atziri's Soul Core of Inoculation	앗지리의 접종 영혼 핵
+SoulCores/SoulCoreSpecial4		Atmohua's Soul Core of Retreat	앗모후아의 후퇴의 영혼 핵
+SoulCores/SoulCoreSpecial5		Quipolatl's Soul Core of Flow	퀴폴라틀의 흐름의 영혼 핵
+SoulCores/SoulCoreSpecial6		Tzamoto's Soul Core of Ferocity	자모토의 흉포함의 영혼 핵
+SoulCores/SoulCoreSpecial7		Uromoti's Soul Core of Attenuation	우로모티의 감쇠의 영혼 핵
+SoulCores/SoulCoreSpecial8		Opiloti's Soul Core of Assault	오필로티의 맹공의 영혼 핵
+SoulCores/SoulCoreSpecial9		Guatelitzi's Soul Core of Endurance	과텔리치의 인내의 영혼 핵
+SoulCores/SoulCoreSpeed		Soul Core of Quipolatl	퀴폴라틀의 영혼 핵
+SoulCores/SoulCoreStrength		Soul Core of Atmohua	앗모후아의 영혼 핵
+SoulCores/SoulCoreVision		Soul Core of Vizoma	비조마의 영혼 핵
+SoulCores/TalismanBear		Bear Idol	곰 우상
+SoulCores/TalismanBoar		Boar Idol	멧돼지 우상
+SoulCores/TalismanCat		Cat Idol	고양이 우상
+SoulCores/TalismanFox		Fox Idol	여우 우상
+SoulCores/TalismanMonkey		Primate Idol	영장류 우상
+SoulCores/TalismanOwl		Owl Idol	올빼미 우상
+SoulCores/TalismanOx		Ox Idol	소 우상
+SoulCores/TalismanRabbit		Rabbit Idol	토끼 우상
+SoulCores/TalismanSnake		Snake Idol	독사 우상
+SoulCores/TalismanSpecial1		Idol of Sirrius	시리우스의 우상
+SoulCores/TalismanSpecial2		Idol of Thruldana	스룰다나의 우상
+SoulCores/TalismanSpecial3		Idol of Grold	그롤드의 우상
+SoulCores/TalismanSpecial4		Idol of Eeshta	이쉬타의 우상
+SoulCores/TalismanSpecial5		Idol of Egrin	에그린의 우상
+SoulCores/TalismanSpecial6		Idol of Maxarius	막사리우스의 우상
+SoulCores/TalismanSpecial7		Idol of Ralakesh	랄라케쉬의 우상
+SoulCores/TalismanStag		Stag Idol	수사슴 우상
+SoulCores/TalismanWolf		Wolf Idol	늑대 우상
+SoulCores/TecrodsGaze		Tecrod's Gaze	테크로드의 응시
+SoulCores/ThesisOfBlood		Guatelitzi's Thesis	과텔리치의 명제
+SoulCores/ThesisOfExperiments		Quipolatl's Thesis	퀴폴라틀의 명제
+SoulCores/ThesisOfSacrifice		Citaqualotl's Thesis	시타콰로틀의 명제
+SoulCores/ThesisOfSouls		Jiquani's Thesis	지콰니의 명제
+SoulCores/UlamansGaze		Ulaman's Gaze	울라만의 응시
+Ultimatum/TrialmasterKey1		Cowardly Fate	비겁한 운명
+Ultimatum/TrialmasterKey2		Deadly Fate	치명적인 운명
+Ultimatum/TrialmasterKey3		Victorious Fate	승리의 운명

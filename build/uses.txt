@@ -1,0 +1,687 @@
+# 웹 시세판의 쓰임 글: 주소에 쓰는 이름 · 한국어 · 영어. 룬 · 영혼 핵 · 우상의 줄은 아래 자료에서 뽑고, 나머지는 게임의 설명을 읽고 우리 말로 새로 썼다.
+# Augment effects from https://github.com/repoe-fork/poe2 (MIT License):
+# Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+preserved-rib	희귀 방어구에 훼손된 속성 추가	Adds a desecrated mod to rare armour
+ancient-rib	희귀 방어구에 훼손된 속성 추가	Adds a desecrated mod to rare armour
+gnawed-rib	희귀 방어구에 훼손된 속성 추가	Adds a desecrated mod to rare armour
+altered-collarbone	희귀 목걸이·반지·허리띠에 훼손된 속성 추가, 일정 확률로 별세계의 속성	Adds a desecrated mod to a rare amulet, ring or belt, with a chance for an otherworldly mod
+preserved-cranium	희귀 주얼에 훼손된 속성 추가	Adds a desecrated mod to a rare jewel
+preserved-collarbone	희귀 목걸이·반지·허리띠에 훼손된 속성 추가	Adds a desecrated mod to a rare amulet, ring or belt
+ancient-collarbone	희귀 목걸이·반지·허리띠에 훼손된 속성 추가	Adds a desecrated mod to a rare amulet, ring or belt
+gnawed-collarbone	희귀 목걸이·반지·허리띠에 훼손된 속성 추가	Adds a desecrated mod to a rare amulet, ring or belt
+preserved-vertebrae	희귀 경로석에 훼손된 속성 추가	Adds a desecrated mod to a rare waystone
+preserved-jawbone	희귀 무기·화살통에 훼손된 속성 추가	Adds a desecrated mod to a rare weapon or quiver
+ancient-jawbone	희귀 무기·화살통에 훼손된 속성 추가	Adds a desecrated mod to a rare weapon or quiver
+gnawed-jawbone	희귀 무기·화살통에 훼손된 속성 추가	Adds a desecrated mod to a rare weapon or quiver
+breachlord-sac	수호자들의 수도원에 있는 몽상가에게 가져가는 재료	Taken to the dreamer at the keepers' monastery
+seviras-first-signet	혈귀의 성역에 있는 혈속박 수호자의 입에 넣는 인장	Placed in the mouth of a guardian in the Sanguar sanctum
+seviras-third-signet	혈귀의 성역에 있는 혈속박 수호자의 입에 넣는 인장	Placed in the mouth of a guardian in the Sanguar sanctum
+seviras-second-signet	혈귀의 성역에 있는 혈속박 수호자의 입에 넣는 인장	Placed in the mouth of a guardian in the Sanguar sanctum
+incurable-hide	방어구·허리띠에서 고른 속성 하나를 상위 제련의 징표로 교체	Replaces a chosen mod on armour or a belt with a Greater Forgemark
+undying-hide	방어구·허리띠에서 고른 속성 하나를 완벽한 제련의 징표로 교체	Replaces a chosen mod on armour or a belt with a Perfect Forgemark
+scarlet-hide	방어구·허리띠에서 고른 속성 하나를 제련의 징표로 교체	Replaces a chosen mod on armour or a belt with a Forgemark
+sanguar-thread	방어구·허리띠에서 고른 속성의 등급을 재련 작업대에서 한 단계 상승	Lets the Reforging Bench raise a chosen mod on armour or a belt by one tier
+bloodvial-of-eldra	방어구에서 고른 접미어 하나를 피의 징표로 교체	Replaces a chosen suffix on armour with a Bloodmark
+raw-bloodstone	주얼에서 고른 속성 하나를 제련의 징표로 교체	Replaces a chosen mod on a jewel with a Forgemark
+auric-gold	목걸이·반지에서 고른 속성 하나를 상위 제련의 징표로 교체	Replaces a chosen mod on an amulet or ring with a Greater Forgemark
+eternal-gold	목걸이·반지에서 고른 속성 하나를 완벽한 제련의 징표로 교체	Replaces a chosen mod on an amulet or ring with a Perfect Forgemark
+vermilion-gold	목걸이·반지에서 고른 속성 하나를 제련의 징표로 교체	Replaces a chosen mod on an amulet or ring with a Forgemark
+sanguar-oil	목걸이·반지에서 고른 속성의 등급을 재련 작업대에서 한 단계 상승	Lets the Reforging Bench raise a chosen mod on an amulet or ring by one tier
+bloodvial-of-komaki	무기에서 고른 접미어 하나를 피의 징표로 교체	Replaces a chosen suffix on a weapon with a Bloodmark
+bloodvial-of-rithva	목걸이·반지에서 고른 접미어 하나를 피의 징표로 교체	Replaces a chosen suffix on an amulet or ring with a Bloodmark
+bloodvial-of-sevira	목걸이·허리띠에서 고른 접미어 하나를 피의 징표로 교체	Replaces a chosen suffix on an amulet or belt with a Bloodmark
+sanguine-iron	무기·화살통에서 고른 속성 하나를 상위 제련의 징표로 교체	Replaces a chosen mod on a weapon or quiver with a Greater Forgemark
+sovereign-iron	무기·화살통에서 고른 속성 하나를 완벽한 제련의 징표로 교체	Replaces a chosen mod on a weapon or quiver with a Perfect Forgemark
+crimson-iron	무기·화살통에서 고른 속성 하나를 제련의 징표로 교체	Replaces a chosen mod on a weapon or quiver with a Forgemark
+sanguar-resin	무기·화살통에서 고른 속성의 등급을 재련 작업대에서 한 단계 상승	Lets the Reforging Bench raise a chosen mod on a weapon or quiver by one tier
+artificers-orb	무도 무기·마법봉·지팡이·방어구에 증강물 홈 추가	Adds an augment socket to a martial weapon, wand, staff or armour
+orb-of-augmentation	마법 아이템에 새 속성 하나 추가	Adds a new mod to a magic item
+greater-orb-of-augmentation	마법 아이템에 새 속성 하나 추가	Adds a new mod to a magic item
+perfect-orb-of-augmentation	마법 아이템에 새 속성 하나 추가	Adds a new mod to a magic item
+exalted-orb	희귀 아이템에 새 속성 하나 추가	Adds a new mod to a rare item
+greater-exalted-orb	희귀 아이템에 새 속성 하나 추가	Adds a new mod to a rare item
+perfect-exalted-orb	희귀 아이템에 새 속성 하나 추가	Adds a new mod to a rare item
+lesser-jewellers-orb	스킬 젬의 보조 젬 홈을 3개로	Gives a skill gem 3 support gem sockets
+greater-jewellers-orb	스킬 젬의 보조 젬 홈을 4개로	Gives a skill gem 4 support gem sockets
+perfect-jewellers-orb	스킬 젬의 보조 젬 홈을 5개로	Gives a skill gem 5 support gem sockets
+simulacrum-splinter	300개를 모으면 복제된 영토	300 combine into a Simulacrum
+void-flux	화염·냉기·번개 저항 속성 하나를 카오스 저항으로 변환	Turns a fire, cold or lightning resistance mod into chaos resistance
+chilling-flux	화염·번개 저항 속성 하나를 냉기 저항으로 변환	Turns a fire or lightning resistance mod into cold resistance
+blazing-flux	냉기·번개 저항 속성 하나를 화염 저항으로 변환	Turns a cold or lightning resistance mod into fire resistance
+crackling-flux	화염·냉기 저항 속성 하나를 번개 저항으로 변환	Turns a fire or cold resistance mod into lightning resistance
+armourers-scrap	방어구의 퀄리티 상승	Improves the quality of armour
+breach-splinter	300개를 모으면 드러내는 생명의 결실	300 combine into a Revelatory Wombgift
+bloodbound-essence	희귀 무도 무기의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare martial weapon with a guaranteed one
+essence-of-the-sanguar	희귀 시전자 무기의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare caster weapon with a guaranteed one
+vaal-orb	아이템을 예측할 수 없게 바꾸고 타락시킴	Changes an item unpredictably and corrupts it
+essence-of-the-abyss	희귀 아이템의 무작위 속성 하나를 심연의 군주의 징표로 교체	Replaces a random mod on a rare item with an abyssal lord's mark
+essence-of-the-breach	희귀 아이템의 무작위 속성 하나를 최대 퀄리티 +20% 분열된 속성으로 교체	Replaces a random mod on a rare item with a fractured +20% maximum quality mod
+essence-of-delirium	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+essence-of-horror	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+essence-of-hysteria	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+essence-of-insanity	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+mirror-of-kalandra	장비 하나를 똑같이 복제	Makes a mirrored copy of a piece of gear
+essence-of-command	마법 아이템을 희귀로 올리고 동료 속성 하나 확정	Upgrades a magic item to rare with a guaranteed ally mod
+essence-of-battle	마법 아이템을 희귀로 올리고 공격 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack mod
+essence-of-the-infinite	마법 아이템을 희귀로 올리고 능력치 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attribute mod
+essence-of-sorcery	마법 아이템을 희귀로 올리고 주문 속성 하나 확정	Upgrades a magic item to rare with a guaranteed spell mod
+essence-of-ruin	마법 아이템을 희귀로 올리고 카오스 속성 하나 확정	Upgrades a magic item to rare with a guaranteed chaos mod
+essence-of-ice	마법 아이템을 희귀로 올리고 냉기 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold mod
+essence-of-thawing	마법 아이템을 희귀로 올리고 냉기 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold resistance mod
+essence-of-seeking	마법 아이템을 희귀로 올리고 치명타 속성 하나 확정	Upgrades a magic item to rare with a guaranteed critical hit mod
+essence-of-enhancement	마법 아이템을 희귀로 올리고 방어 속성 하나 확정	Upgrades a magic item to rare with a guaranteed defence mod
+essence-of-flames	마법 아이템을 희귀로 올리고 화염 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire mod
+essence-of-insulation	마법 아이템을 희귀로 올리고 화염 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire resistance mod
+essence-of-the-body	마법 아이템을 희귀로 올리고 생명력 속성 하나 확정	Upgrades a magic item to rare with a guaranteed life mod
+essence-of-electricity	마법 아이템을 희귀로 올리고 번개 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning mod
+essence-of-grounding	마법 아이템을 희귀로 올리고 번개 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning resistance mod
+essence-of-the-mind	마법 아이템을 희귀로 올리고 마나 속성 하나 확정	Upgrades a magic item to rare with a guaranteed mana mod
+essence-of-abrasion	마법 아이템을 희귀로 올리고 물리 속성 하나 확정	Upgrades a magic item to rare with a guaranteed physical mod
+essence-of-opulence	마법 아이템을 희귀로 올리고 아이템 희귀도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed item rarity mod
+essence-of-haste	마법 아이템을 희귀로 올리고 공격 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack speed mod
+essence-of-alacrity	마법 아이템을 희귀로 올리고 시전 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cast speed mod
+glassblowers-bauble	플라스크의 퀄리티 상승	Improves the quality of a flask
+fracturing-orb	속성이 4개 이상인 희귀 아이템의 속성 하나를 무작위로 고정	Locks a random mod on a rare item with at least 4 mods
+gemcutters-prism	스킬 젬의 퀄리티 상승	Improves the quality of a skill gem
+greater-essence-of-command	마법 아이템을 희귀로 올리고 동료 속성 하나 확정	Upgrades a magic item to rare with a guaranteed ally mod
+greater-essence-of-battle	마법 아이템을 희귀로 올리고 공격 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack mod
+greater-essence-of-the-infinite	마법 아이템을 희귀로 올리고 능력치 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attribute mod
+greater-essence-of-sorcery	마법 아이템을 희귀로 올리고 주문 속성 하나 확정	Upgrades a magic item to rare with a guaranteed spell mod
+greater-essence-of-ruin	마법 아이템을 희귀로 올리고 카오스 속성 하나 확정	Upgrades a magic item to rare with a guaranteed chaos mod
+greater-essence-of-ice	마법 아이템을 희귀로 올리고 냉기 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold mod
+greater-essence-of-thawing	마법 아이템을 희귀로 올리고 냉기 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold resistance mod
+greater-essence-of-seeking	마법 아이템을 희귀로 올리고 치명타 속성 하나 확정	Upgrades a magic item to rare with a guaranteed critical hit mod
+greater-essence-of-enhancement	마법 아이템을 희귀로 올리고 방어 속성 하나 확정	Upgrades a magic item to rare with a guaranteed defence mod
+greater-essence-of-flames	마법 아이템을 희귀로 올리고 화염 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire mod
+greater-essence-of-insulation	마법 아이템을 희귀로 올리고 화염 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire resistance mod
+greater-essence-of-the-body	마법 아이템을 희귀로 올리고 생명력 속성 하나 확정	Upgrades a magic item to rare with a guaranteed life mod
+greater-essence-of-electricity	마법 아이템을 희귀로 올리고 번개 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning mod
+greater-essence-of-grounding	마법 아이템을 희귀로 올리고 번개 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning resistance mod
+greater-essence-of-the-mind	마법 아이템을 희귀로 올리고 마나 속성 하나 확정	Upgrades a magic item to rare with a guaranteed mana mod
+greater-essence-of-abrasion	마법 아이템을 희귀로 올리고 물리 속성 하나 확정	Upgrades a magic item to rare with a guaranteed physical mod
+greater-essence-of-opulence	마법 아이템을 희귀로 올리고 아이템 희귀도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed item rarity mod
+greater-essence-of-haste	마법 아이템을 희귀로 올리고 공격 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack speed mod
+greater-essence-of-alacrity	마법 아이템을 희귀로 올리고 시전 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cast speed mod
+hinekoras-lock	다음에 쓸 화폐의 결과를 미리 표시	Shows the result of the next currency used on an item
+scroll-of-wisdom	미확인 아이템 감정	Identifies an item
+vaal-arcanists-infuser	마법봉·지팡이·셉터의 퀄리티를 한도보다 최대 10% 더 상승, 타락할 수 있음	Raises the quality of a wand, staff or sceptre up to 10% past the limit, with a chance to corrupt it
+ancient-infuser	서판을 예측할 수 없게 바꾸고 타락시킴	Changes a tablet unpredictably and corrupts it
+architects-orb	타락한 장비·주얼을 예측할 수 없게 바꾸거나 파괴	Changes corrupted gear or a corrupted jewel unpredictably, or destroys it
+crystallised-corruption	타락한 스킬 젬을 예측할 수 없게 바꾸거나 파괴	Changes a corrupted skill gem unpredictably, or destroys it
+orb-of-extraction	장비를 없애고 장착한 증강물 회수	Destroys an item and returns its socketed augments
+vaal-catalysing-infuser	반지·목걸이의 퀄리티를 한도보다 최대 10% 더 상승, 타락할 수 있음	Raises the quality of a ring or amulet up to 10% past the limit, with a chance to corrupt it
+vaal-blacksmiths-infuser	무도 무기의 퀄리티를 한도보다 최대 10% 더 상승, 타락할 수 있음	Raises the quality of a martial weapon up to 10% past the limit, with a chance to corrupt it
+core-destabiliser	영혼 핵을 예측할 수 없게 바꿈, 파괴될 수 있음	Changes a soul core unpredictably, with a chance to destroy it
+kopecs-orb-of-sacrifice	희귀 방어구의 타락 인챈트 하나 강화, 무작위 속성 하나 제거	Upgrades a corruption enchantment on rare armour and removes a random mod
+yuguls-orb-of-sacrifice	희귀 주얼의 타락 인챈트 하나 강화, 무작위 속성 하나 제거	Upgrades a corruption enchantment on a rare jewel and removes a random mod
+kamasas-orb-of-sacrifice	희귀 목걸이·반지·허리띠의 타락 인챈트 하나 강화, 무작위 속성 하나 제거	Upgrades a corruption enchantment on a rare amulet, ring or belt and removes a random mod
+yaomacs-orb-of-sacrifice	희귀 무기·화살통의 타락 인챈트 하나 강화, 무작위 속성 하나 제거	Upgrades a corruption enchantment on a rare weapon or quiver and removes a random mod
+vaal-cultivation-orb	타락한 바알 고유의 속성을 2개까지 교체, 다른 고유는 같은 종류의 타락한 고유로 교체	Replaces up to 2 mods on a corrupted Vaal unique, or turns another unique into a corrupted one of the same type
+vaal-siphoner	타락한 희귀 장신구에 처치 목표 추가, 채우면 속성 하나를 잃고 나머지 수치 상승	Adds a kill goal to corrupted rare jewellery; reaching it removes one mod and raises the rest
+vaal-armourers-infuser	방어구의 퀄리티를 한도보다 최대 10% 더 상승, 타락할 수 있음	Raises the quality of armour up to 10% past the limit, with a chance to corrupt it
+refined-reaver-catalyst	퀄리티를 더해 주얼의 공격 속성 강화	Adds quality that boosts attack mods on a jewel
+refined-adaptive-catalyst	퀄리티를 더해 주얼의 능력치 속성 강화	Adds quality that boosts attribute mods on a jewel
+refined-sibilant-catalyst	퀄리티를 더해 주얼의 시전 속성 강화	Adds quality that boosts caster mods on a jewel
+refined-chayulas-catalyst	퀄리티를 더해 주얼의 카오스 속성 강화	Adds quality that boosts chaos mods on a jewel
+refined-tuls-catalyst	퀄리티를 더해 주얼의 냉기 속성 강화	Adds quality that boosts cold mods on a jewel
+refined-carapace-catalyst	퀄리티를 더해 주얼의 방어도·회피·에너지 보호막 속성 강화	Adds quality that boosts armour, evasion and energy shield mods on a jewel
+refined-xophs-catalyst	퀄리티를 더해 주얼의 화염 속성 강화	Adds quality that boosts fire mods on a jewel
+refined-flesh-catalyst	퀄리티를 더해 주얼의 생명력 속성 강화	Adds quality that boosts life mods on a jewel
+refined-eshs-catalyst	퀄리티를 더해 주얼의 번개 속성 강화	Adds quality that boosts lightning mods on a jewel
+refined-neural-catalyst	퀄리티를 더해 주얼의 마나 속성 강화	Adds quality that boosts mana mods on a jewel
+refined-necrotic-catalyst	퀄리티를 더해 주얼의 소환수 속성 강화	Adds quality that boosts minion mods on a jewel
+refined-uul-netols-catalyst	퀄리티를 더해 주얼의 물리 속성 강화	Adds quality that boosts physical mods on a jewel
+refined-skittering-catalyst	퀄리티를 더해 주얼의 속도 속성 강화	Adds quality that boosts speed mods on a jewel
+reaver-catalyst	퀄리티를 더해 반지·목걸이의 공격 속성 강화	Adds quality that boosts attack mods on a ring or amulet
+adaptive-catalyst	퀄리티를 더해 반지·목걸이의 능력치 속성 강화	Adds quality that boosts attribute mods on a ring or amulet
+sibilant-catalyst	퀄리티를 더해 반지·목걸이의 시전 속성 강화	Adds quality that boosts caster mods on a ring or amulet
+chayulas-catalyst	퀄리티를 더해 반지·목걸이의 카오스 속성 강화	Adds quality that boosts chaos mods on a ring or amulet
+tuls-catalyst	퀄리티를 더해 반지·목걸이의 냉기 속성 강화	Adds quality that boosts cold mods on a ring or amulet
+carapace-catalyst	퀄리티를 더해 반지·목걸이의 방어도·회피·에너지 보호막 속성 강화	Adds quality that boosts armour, evasion and energy shield mods on a ring or amulet
+xophs-catalyst	퀄리티를 더해 반지·목걸이의 화염 속성 강화	Adds quality that boosts fire mods on a ring or amulet
+flesh-catalyst	퀄리티를 더해 반지·목걸이의 생명력 속성 강화	Adds quality that boosts life mods on a ring or amulet
+eshs-catalyst	퀄리티를 더해 반지·목걸이의 번개 속성 강화	Adds quality that boosts lightning mods on a ring or amulet
+neural-catalyst	퀄리티를 더해 반지·목걸이의 마나 속성 강화	Adds quality that boosts mana mods on a ring or amulet
+necrotic-catalyst	퀄리티를 더해 반지·목걸이의 소환수 속성 강화	Adds quality that boosts minion mods on a ring or amulet
+uul-netols-catalyst	퀄리티를 더해 반지·목걸이의 물리 속성 강화	Adds quality that boosts physical mods on a ring or amulet
+skittering-catalyst	퀄리티를 더해 반지·목걸이의 속도 속성 강화	Adds quality that boosts speed mods on a ring or amulet
+lesser-essence-of-command	마법 아이템을 희귀로 올리고 동료 속성 하나 확정	Upgrades a magic item to rare with a guaranteed ally mod
+lesser-essence-of-battle	마법 아이템을 희귀로 올리고 공격 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack mod
+lesser-essence-of-the-infinite	마법 아이템을 희귀로 올리고 능력치 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attribute mod
+lesser-essence-of-sorcery	마법 아이템을 희귀로 올리고 주문 속성 하나 확정	Upgrades a magic item to rare with a guaranteed spell mod
+lesser-essence-of-ruin	마법 아이템을 희귀로 올리고 카오스 속성 하나 확정	Upgrades a magic item to rare with a guaranteed chaos mod
+lesser-essence-of-ice	마법 아이템을 희귀로 올리고 냉기 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold mod
+lesser-essence-of-thawing	마법 아이템을 희귀로 올리고 냉기 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cold resistance mod
+lesser-essence-of-seeking	마법 아이템을 희귀로 올리고 치명타 속성 하나 확정	Upgrades a magic item to rare with a guaranteed critical hit mod
+lesser-essence-of-enhancement	마법 아이템을 희귀로 올리고 방어 속성 하나 확정	Upgrades a magic item to rare with a guaranteed defence mod
+lesser-essence-of-flames	마법 아이템을 희귀로 올리고 화염 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire mod
+lesser-essence-of-insulation	마법 아이템을 희귀로 올리고 화염 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed fire resistance mod
+lesser-essence-of-the-body	마법 아이템을 희귀로 올리고 생명력 속성 하나 확정	Upgrades a magic item to rare with a guaranteed life mod
+lesser-essence-of-electricity	마법 아이템을 희귀로 올리고 번개 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning mod
+lesser-essence-of-grounding	마법 아이템을 희귀로 올리고 번개 저항 속성 하나 확정	Upgrades a magic item to rare with a guaranteed lightning resistance mod
+lesser-essence-of-the-mind	마법 아이템을 희귀로 올리고 마나 속성 하나 확정	Upgrades a magic item to rare with a guaranteed mana mod
+lesser-essence-of-abrasion	마법 아이템을 희귀로 올리고 물리 속성 하나 확정	Upgrades a magic item to rare with a guaranteed physical mod
+lesser-essence-of-opulence	마법 아이템을 희귀로 올리고 아이템 희귀도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed item rarity mod
+lesser-essence-of-haste	마법 아이템을 희귀로 올리고 공격 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed attack speed mod
+lesser-essence-of-alacrity	마법 아이템을 희귀로 올리고 시전 속도 속성 하나 확정	Upgrades a magic item to rare with a guaranteed cast speed mod
+arcanists-etcher	마법봉·지팡이·셉터의 퀄리티 상승	Improves the quality of a wand, staff or sceptre
+divine-orb	아이템에 붙은 속성의 수치를 다시 정함	Rerolls the values of an item's mods
+perfect-essence-of-command	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-battle	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-the-infinite	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-sorcery	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-ruin	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-ice	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-thawing	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-seeking	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-enhancement	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-flames	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-insulation	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-the-body	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-electricity	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-grounding	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-the-mind	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-abrasion	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-opulence	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-haste	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+perfect-essence-of-alacrity	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+orb-of-annulment	아이템의 속성 하나를 무작위로 제거	Removes a random mod from an item
+chaos-orb	희귀 아이템의 속성 하나를 새 속성으로 교체	Replaces a mod on a rare item with a new one
+greater-chaos-orb	희귀 아이템의 속성 하나를 새 속성으로 교체	Replaces a mod on a rare item with a new one
+perfect-chaos-orb	희귀 아이템의 속성 하나를 새 속성으로 교체	Replaces a mod on a rare item with a new one
+liquid-verisium	무작위 룬 명문이 있는 룬 유적 시작	Starts a runic remnant encounter with random inscriptions
+thaumaturgic-flux-level-13	칼구르 스킬 젬을 13레벨로	Upgrades a Kalguuran skill gem to level 13
+thaumaturgic-flux-level-15	칼구르 스킬 젬을 15레벨로	Upgrades a Kalguuran skill gem to level 15
+thaumaturgic-flux-level-16	칼구르 스킬 젬을 16레벨로	Upgrades a Kalguuran skill gem to level 16
+thaumaturgic-flux-level-17	칼구르 스킬 젬을 17레벨로	Upgrades a Kalguuran skill gem to level 17
+thaumaturgic-flux-level-18	칼구르 스킬 젬을 18레벨로	Upgrades a Kalguuran skill gem to level 18
+thaumaturgic-flux-level-19	칼구르 스킬 젬을 19레벨로	Upgrades a Kalguuran skill gem to level 19
+thaumaturgic-flux-level-20	칼구르 스킬 젬을 20레벨로	Upgrades a Kalguuran skill gem to level 20
+perfect-flux	아이템에 붙은 스킬을 20레벨로	Upgrades a skill granted by an item to level 20
+regal-orb	마법 아이템을 희귀로 올리고 속성 하나 추가	Upgrades a magic item to rare and adds a mod
+greater-regal-orb	마법 아이템을 희귀로 올리고 속성 하나 추가	Upgrades a magic item to rare and adds a mod
+perfect-regal-orb	마법 아이템을 희귀로 올리고 속성 하나 추가	Upgrades a magic item to rare and adds a mod
+orb-of-chance	일반 아이템을 고유 아이템으로 바꾸거나 파괴	Upgrades a normal item to a unique one or destroys it
+orb-of-transmutation	일반 아이템을 속성 하나가 붙은 마법 아이템으로	Upgrades a normal item to a magic one with one mod
+greater-orb-of-transmutation	일반 아이템을 속성 하나가 붙은 마법 아이템으로	Upgrades a normal item to a magic one with one mod
+perfect-orb-of-transmutation	일반 아이템을 속성 하나가 붙은 마법 아이템으로	Upgrades a normal item to a magic one with one mod
+orb-of-alchemy	일반·마법 아이템을 속성 4개가 붙은 희귀 아이템으로	Upgrades a normal or magic item to a rare one with 4 mods
+runic-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+celestial-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+transcendent-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+the-runebinders-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+the-runefathers-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+adaptive-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+protective-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+expansive-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+swift-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+cyclonic-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+prismatic-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+mystic-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+sovereign-alloy	희귀 아이템의 무작위 속성 하나를 정해진 속성으로 교체	Replaces a random mod on a rare item with a guaranteed one
+blacksmiths-whetstone	무도 무기의 퀄리티 상승	Improves the quality of a martial weapon
+ravens-reflection	시든 버드나무의 거울로 가져가는 조각	Taken to the mirror by the withered willow
+diluted-liquid-ire	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+concentrated-liquid-isolation	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+diluted-liquid-guilt	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+diluted-liquid-greed	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+liquid-paranoia	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+liquid-envy	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+liquid-disgust	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+liquid-despair	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+concentrated-liquid-fear	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+concentrated-liquid-suffering	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+ancient-diluted-liquid-ire	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-concentrated-liquid-isolation	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-diluted-liquid-guilt	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-diluted-liquid-greed	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-liquid-paranoia	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-liquid-envy	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-liquid-disgust	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-liquid-despair	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-concentrated-liquid-fear	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-concentrated-liquid-suffering	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+potent-liquid-melancholy	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+potent-liquid-ferocity	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed one
+potent-liquid-contempt	목걸이에 주요 패시브 주입 · 희귀 기본 주얼의 속성 하나를 정해진 분열된 속성으로 교체	Instils a notable passive into an amulet · Replaces a mod on a rare basic jewel with a guaranteed fractured one
+ancient-potent-liquid-melancholy	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-potent-liquid-ferocity	희귀 오래된 주얼의 속성 하나를 정해진 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed one
+ancient-potent-liquid-contempt	희귀 오래된 주얼의 속성 하나를 정해진 분열된 속성으로 교체	Replaces a mod on a rare Time-Lost jewel with a guaranteed fractured one
+the-triskelion-reforged	별똥별에서 쓰는 조각	Used at a fallen star
+shattered-triskelion	베리시움 모루에서 수리해 쓰는 조각	Repaired at a verisium anvil before use
+omen-of-gambling	도박 구매 때 50% 확률로 골드가 들지 않고 징조도 남음	50% chance that a gamble costs no gold and keeps the omen
+omen-of-sinistral-necromancy	다음에 훼손할 때 접두어만 추가	Your next desecration can only add a prefix
+omen-of-dextral-necromancy	다음에 훼손할 때 접미어만 추가	Your next desecration can only add a suffix
+omen-of-the-sovereign	다음에 무기·장신구를 훼손할 때 울라만 속성 확정	Your next weapon or jewellery desecration guarantees an Ulaman mod
+omen-of-the-liege	다음에 무기·장신구를 훼손할 때 아마나무 속성 확정	Your next weapon or jewellery desecration guarantees an Amanamu mod
+omen-of-the-blackblooded	다음에 무기·장신구를 훼손할 때 쿠르갈 속성 확정	Your next weapon or jewellery desecration guarantees a Kurgal mod
+omen-of-abyssal-echoes	훼손된 속성을 드러낼 때 선택지를 한 번 다시 뽑음	Lets you reroll the options once when revealing a desecrated mod
+omen-of-putrefaction	다음에 훼손할 때 모든 속성을 드러나지 않은 속성 최대 6개로 바꾸고 타락시킴	Your next desecration turns every mod into up to 6 unrevealed ones and corrupts the item
+omen-of-light	다음 소멸의 오브가 훼손된 속성만 제거	Your next Orb of Annulment removes only a desecrated mod
+omen-of-sinistral-annulment	다음 소멸의 오브가 접두어만 제거	Your next Orb of Annulment removes only a prefix
+omen-of-dextral-annulment	다음 소멸의 오브가 접미어만 제거	Your next Orb of Annulment removes only a suffix
+omen-of-the-ancients	다음 기회의 오브가 같은 종류의 무작위 고유 아이템으로 바꿈	Your next Orb of Chance turns the item into a random unique of the same class
+omen-of-chance	다음 기회의 오브가 아이템을 파괴하지 않음	Your next Orb of Chance won't destroy the item
+omen-of-whittling	다음 카오스 오브가 레벨이 가장 낮은 속성을 제거	Your next Chaos Orb removes the lowest-level mod
+omen-of-chaotic-rarity	다음 카오스 오브가 경로석의 속성을 아이템 희귀도가 붙지 않는 것으로 모두 바꿈	Your next Chaos Orb rerolls every mod on a waystone without item rarity
+omen-of-chaotic-effectiveness	다음 카오스 오브가 경로석의 속성을 몬스터 효율이 붙지 않는 것으로 모두 바꿈	Your next Chaos Orb rerolls every mod on a waystone without monster effectiveness
+omen-of-chaotic-monsters	다음 카오스 오브가 경로석의 속성을 몬스터 희귀도가 붙지 않는 것으로 모두 바꿈	Your next Chaos Orb rerolls every mod on a waystone without monster rarity
+omen-of-chaotic-quantity	다음 카오스 오브가 경로석의 속성을 무리 규모가 붙지 않는 것으로 모두 바꿈	Your next Chaos Orb rerolls every mod on a waystone without pack size
+omen-of-sinistral-erasure	다음 카오스 오브가 접두어만 제거	Your next Chaos Orb removes only a prefix
+omen-of-dextral-erasure	다음 카오스 오브가 접미어만 제거	Your next Chaos Orb removes only a suffix
+omen-of-amelioration	죽을 때 경험치 손실의 75% 방지	Prevents 75% of the experience lost on your next death
+omen-of-the-blessed	다음 신성한 오브가 고정 속성만 바꿈	Your next Divine Orb rerolls only implicit mods
+omen-of-sanctification	다음 신성한 오브가 희귀 아이템을 축성	Your next Divine Orb sanctifies a rare item
+omen-of-sinistral-exaltation	다음 엑잘티드 오브가 접두어만 추가	Your next Exalted Orb adds only a prefix
+omen-of-dextral-exaltation	다음 엑잘티드 오브가 접미어만 추가	Your next Exalted Orb adds only a suffix
+omen-of-greater-exaltation	다음 엑잘티드 오브가 속성을 2개 추가	Your next Exalted Orb adds 2 mods
+omen-of-catalysing-exaltation	다음 엑잘티드 오브가 기폭제 퀄리티를 모두 쓰고 그 종류의 속성이 나올 확률 상승	Your next Exalted Orb uses up catalyst quality to favour mods of that type
+omen-of-resurgence	생명력이 낮아지면 생명력·마나·에너지 보호막 완전 회복	Fully restores life, mana and energy shield when you reach low life
+omen-of-refreshment	생명력이 낮아지면 플라스크·호신부 충전 완전 회복	Fully refills flask and charm charges when you reach low life
+omen-of-sinistral-crystallisation	다음 합금·완벽한 에센스·타락한 에센스가 접두어만 제거	Your next alloy, perfect essence or corrupted essence removes only a prefix
+omen-of-dextral-crystallisation	다음 합금·완벽한 에센스·타락한 에센스가 접미어만 제거	Your next alloy, perfect essence or corrupted essence removes only a suffix
+omen-of-reinforcements	다음에 만나는 탈주 유배자가 동료를 부름	The next rogue exile you meet calls for allies
+omen-of-bartering	다음에 아이템을 팔 때 상인이 골드 값을 부정확하게 매김	The vendor misjudges the gold value of the next item you sell
+omen-of-answered-prayers	다음 성소가 효과를 하나 더 부여	Your next shrine grants one more effect
+omen-of-secret-compartments	다음 금고를 다시 열 수 있음	Lets the next strongbox be opened again
+omen-of-the-hunt	다음에 처치하는 사로잡힌 몬스터가 아즈메리 혼백을 내보냄	The next possessed monster you kill releases its Azmeri spirit
+head-of-the-king	캐어 타르스의 이퍼에게 가져가는 조각	
+cryptic-key	잠긴 금고를 열고 한 번 더 열리게 함	Opens a strongbox and lets it be opened one more time
+expedition-logbook	아틀라스에서 해양 환경을 드러냄	Reveals an ocean biome on the Atlas
+medveds-saga	다음 탐험 일지가 드러낸 환경에 메드베드의 인카운터 확정	Guarantees Medved's encounter in the biome your next logbook reveals
+olroths-saga	다음 탐험 일지가 드러낸 환경에 올로스의 인카운터 확정	Guarantees Olroth's encounter in the biome your next logbook reveals
+aldurs-saga	다음 탐험 일지가 드러낸 대탐험 지역에 특수한 속성 추가	Adds a special mod to the Grand Expedition areas your next logbook reveals
+uhtreds-saga	다음 탐험 일지가 드러낸 환경에 우트레드의 인카운터 확정	Guarantees Uhtred's encounter in the biome your next logbook reveals
+voranas-saga	다음 탐험 일지가 드러낸 환경에 보라나의 인카운터 확정	Guarantees Vorana's encounter in the biome your next logbook reveals
+amanamus-tithe	마무리 타격을 하면 심연 몬스터의 속성 하나 획득	Culling a target grants an abyssal monster mod
+arjuns-medal	적을 처치할 때마다 모든 석궁 탄약에 볼트 1개 장전	Each kill loads 1 bolt into every crossbow ammo skill
+arakaalis-lust	대상에게 걸린 중독이 많을수록 피해 증가	Deals more damage the more poisons are on the target
+arbiters-ignition	화염 주문으로 점화하면 원소 집정관 획득	Igniting with a fire spell grants Elemental Archon
+arbiters-reach	버프가 켜진 동안 주변 동료에게 주기적으로 가호	While the buff is active, nearby allies regularly gain Guard
+atziris-allure	저주가 저주 제한을 무시하지만 자신에게도 걸림	The curse ignores the curse limit but also affects you
+atziris-communion	유지형 스킬이 정신력 대신 생명력을 점유	Persistent skills reserve life instead of spirit
+atziris-impatience	재사용 대기시간이 훨씬 빨리 돌아오고 쓸 때 생명력·마나·에너지 보호막 소모	Cooldowns recover much faster, but each use costs life, mana and energy shield
+breachlords-amalgam	번개·냉기 투사체가 관통하고 돌아옴, 재사용 대기시간이 생김	Lightning or cold projectiles pierce and return, but the skill gains a cooldown
+breachlords-rift	동결·전기 처형한 대상의 방어구 파괴	Freezing or electrocuting a target breaks its armour
+rathas-assault	석궁 볼트를 더 장전하고 빨리 공격, 회피 구르기로 재장전	Holds more bolts and attacks faster, reloading on dodge roll
+daressos-passion	깃발 스킬에 드는 영광 크게 감소	Banner skills need far less Glory
+darktongues-reproach	고정된 적을 명중하면 뼈 첨탑 발동	Hitting a pinned enemy triggers bone spires
+diallas-desire	스킬의 레벨과 퀄리티 증가, 비용과 점유 감소	Raises the skill's level and quality and lowers its cost and reservation
+doedres-undoing	저주가 영역이 되고 그 안에 대상에게 뛰어들어 폭발하는 마녀두꺼비 생성	The curse becomes a zone that spawns hexed toads, which leap at targets and explode
+eshs-prowess	번개 스킬 레벨 +1, 번개 피해가 최솟값 아니면 최댓값	+1 level of the lightning skill; lightning damage rolls only its minimum or maximum
+eshs-radiance	추가 카오스 피해, 카오스 피해도 감전 유발	Adds chaos damage, which can also shock
+innocences-ambition	투사체가 점화된 대상을 관통, 직접 점화는 못 함	Projectiles pierce ignited targets but can't ignite
+ixchels-torment	발동되는 스킬의 피해·효과 범위·투사체 속도가 무작위로 오르내림	Triggered skills get random damage, area and projectile speed
+sins-lament	동결된 대상에 명중한 투사체가 갈라짐, 직접 동결은 못 함	Projectiles fork from frozen targets but can't freeze
+garukhans-resolve	연계를 쌓아야 쓸 수 있는 대신 치명타 확률이 최대	Needs built-up combo to use, but has maximum critical hit chance
+cirels-cultivation	토템을 하나만 두는 대신 주변 동료 토템 수만큼 강화	Limits you to one totem, empowered by nearby allied totems
+guatelitzis-ablation	공물에 생명력을 쓰고, 공물이 있는 동안 주기적으로 권능 충전 획득	The offering costs life and grants power charges while it lasts
+tawhoas-tending	토템의 생명력 증폭, 죽을 때 폭발	Totems have more life and explode when they die
+hayoxis-fulmination	저주가 영역이 되고 잠시 뒤 절멸 발동, 짧은 재사용 대기시간이 생김	The curse becomes a zone that soon triggers an annihilating blast; adds a short cooldown
+helbryms-hide	형태를 바꿀 때 헬브림의 평정 획득	Shapeshifting grants Helbrym's composure
+her-declaration	버프가 켜진 동안 가까이 온 대상을 위협	While the buff is active, targets that come close are intimidated
+kalisas-crescendo	저주가 끝나갈 때 대상을 진정시킴	Pacifies the target as the curse is about to end
+kaoms-madness	지면 균열이 여러 개 더 생김, 피해·속도·범위는 감소	Creates several more ground fissures with less damage, speed and area
+khatals-rejuvenation	잔류물을 주우면 카탈의 회춘 획득	Picking up remnants grants Khatal's rejuvenation
+kulemaks-dominion	연속 가능한 주문이 공물의 위치로 이어짐	Cascading spells continue at your offerings
+kurgals-leash	소환수에게 명령하면 함께 불경한 힘 획득	Commanding a minion grants you both unholy power
+lundaras-gale	폭풍이 도는 동안 돌개바람을 되풀이해 발사	Storms keep firing whirlwinds while they last
+medveds-felling	격노가 많을수록 근접 공격이 빨라짐, 쓸 때 생명력 소모	Melee attacks speed up with Rage and cost life
+meginords-pride	근접 공격이 영광을 쓰는 대신 피해 증폭	The melee attack needs Glory but deals more damage
+morganas-tempest	폭풍을 더 많이 두고, 폭풍이 목표 지점으로 이동	Allows more storms, which move to the target location
+morrigans-insight	동결을 소모해 피해 증폭	Consumes freeze to deal more damage
+dominus-grasp	연쇄 횟수 증폭	Chains more times
+prototype-seventeen	격노가 많을수록 치명타 확률 상승, 치명타가 나면 격노 제거	Critical hit chance rises with Rage; a critical hit removes all Rage
+rakiatas-flow	대상의 원소 저항을 반대로 계산	Treats the target's elemental resistances as inverted
+rigwalds-ferocity	무기 세트에 따라 빠르고 약하게, 또는 느리고 강하게 공격	Attacks fast and weak or slow and strong depending on the weapon set
+romiras-requital	반려수가 내가 받을 명중 피해의 일부를 대신 받음, 반려수의 최대 생명력은 감소	The companion takes part of the hits meant for you but has less life
+seraphs-heart	버프가 켜진 동안 받는 명중이 일정 확률로 내 저항을 90%로 계산	While the buff is active, hits on you may treat your resistances as 90%
+styrns-ferocity	방패 스킬이 대상을 타쇄	Shield skills crush the target
+styrns-mountain	막아내면 다른 근접 공격의 피해 증폭	Blocking makes your other melee attacks deal more damage
+tacatis-ire	격노가 많을수록 중독이 피해를 빨리 줌	Poisons deal their damage faster with more Rage
+tangmazus-thurible	반려수가 커지고 플레이어의 회피와 튕겨내기를 나눠 받음	The companion grows large and gains evasion and deflection from yours
+tasalios-rhythm	완벽한 타이밍에 쓸수록 피해 증폭, 놓치면 처음부터	Perfectly timed uses stack more damage; a miss resets it
+tecrods-revenge	치명상을 입은 부활 소환수가 잠시 더 싸우다 죽음	Mortally wounded reviving minions fight on faster for a while before dying
+tricksters-shard	분열된 모방물을 만들고, 일정 수가 모이면 같은 주문을 시전	Creates fractured copies that cast the same spell once enough of them gather
+tuls-avalanche	막아낼 때 주문을 봉인하고, 쓸 때 봉인 수만큼 메아리	Blocking seals the spell; using it breaks the seals for one echo each
+tuls-stillness	추가 카오스 피해, 카오스 피해도 동결 축적	Adds chaos damage, which also builds up freeze
+uhtreds-augury	다른 보조 젬이 둘일 때 스킬 레벨 크게 상승	Large bonus to skill level with exactly two other supports
+uhtreds-constellation	재사용 횟수 +2, 최근에 쓴 재사용 스킬 가짓수만큼 피해 증폭	+2 uses, and more damage per different cooldown skill used recently
+uhtreds-exodus	다른 보조 젬이 없을 때 스킬 레벨 크게 상승	Large bonus to skill level with no other supports
+uhtreds-omen	다른 보조 젬이 하나일 때 스킬 레벨 크게 상승	Large bonus to skill level with exactly one other support
+uhtreds-rite	생명력 플라스크 효과 중 피해 증폭, 마나 플라스크 효과 중 마나 소모 효율 증가	More damage during a life flask, better mana cost efficiency during a mana flask
+uul-netols-embrace	추가 카오스 피해, 카오스 피해도 방어구 파괴	Adds chaos damage, which also breaks armour
+varashtas-blessing	최근에 쓴 서로 다른 명령 스킬 수만큼 피해 증폭	More damage per different command skill used recently
+voranas-siege	효과 범위 증가, 고립된 대상에게 더 큰 피해	More area of effect, and more damage to isolated targets
+vruuns-aftermath	함성이 얼음 결정을 파괴하고 다음 공격 강화	Warcries shatter ice crystals and empower the next attacks
+vruuns-inevitability	다른 근접 공격으로 연계를 쌓을수록 효과 범위 증가	More area of effect the more combo other melee attacks build
+siones-temper	투사체 주문이 확률적으로 여러 발을 원형으로 추가 발사	Projectile spells can fire extra projectiles in a circle
+xibaquas-rending	도약해 착지할 때 불타는 교화 발동	Landing from a leap triggers a burning blast
+xophs-pyre	추가 카오스 피해, 카오스 피해도 점화 유발	Adds chaos damage, which also contributes to ignite
+zarokhs-refrain	주문이 3번 메아리침, 재사용 대기시간이 생김	The spell echoes 3 times but gains a cooldown
+zerphis-infamy	공격·함성에 영광이 필요해지는 대신 피해 증폭, 효과 범위 크게 증가	Attacks and warcries need Glory but deal more damage in a much larger area
+uncut-spirit-gem-level-10	10레벨 유지형 스킬 젬을 새기거나 가진 젬을 10레벨로	Engraves a level 10 persistent skill gem or raises an existing one to level 10
+uncut-spirit-gem-level-11	11레벨 유지형 스킬 젬을 새기거나 가진 젬을 11레벨로	Engraves a level 11 persistent skill gem or raises an existing one to level 11
+uncut-spirit-gem-level-12	12레벨 유지형 스킬 젬을 새기거나 가진 젬을 12레벨로	Engraves a level 12 persistent skill gem or raises an existing one to level 12
+uncut-spirit-gem-level-13	13레벨 유지형 스킬 젬을 새기거나 가진 젬을 13레벨로	Engraves a level 13 persistent skill gem or raises an existing one to level 13
+uncut-spirit-gem-level-14	14레벨 유지형 스킬 젬을 새기거나 가진 젬을 14레벨로	Engraves a level 14 persistent skill gem or raises an existing one to level 14
+uncut-spirit-gem-level-15	15레벨 유지형 스킬 젬을 새기거나 가진 젬을 15레벨로	Engraves a level 15 persistent skill gem or raises an existing one to level 15
+uncut-spirit-gem-level-16	16레벨 유지형 스킬 젬을 새기거나 가진 젬을 16레벨로	Engraves a level 16 persistent skill gem or raises an existing one to level 16
+uncut-spirit-gem-level-17	17레벨 유지형 스킬 젬을 새기거나 가진 젬을 17레벨로	Engraves a level 17 persistent skill gem or raises an existing one to level 17
+uncut-spirit-gem-level-18	18레벨 유지형 스킬 젬을 새기거나 가진 젬을 18레벨로	Engraves a level 18 persistent skill gem or raises an existing one to level 18
+uncut-spirit-gem-level-19	19레벨 유지형 스킬 젬을 새기거나 가진 젬을 19레벨로	Engraves a level 19 persistent skill gem or raises an existing one to level 19
+uncut-spirit-gem-level-20	20레벨 유지형 스킬 젬을 새기거나 가진 젬을 20레벨로	Engraves a level 20 persistent skill gem or raises an existing one to level 20
+uncut-spirit-gem-level-4	4레벨 유지형 스킬 젬을 새기거나 가진 젬을 4레벨로	Engraves a level 4 persistent skill gem or raises an existing one to level 4
+uncut-spirit-gem-level-5	5레벨 유지형 스킬 젬을 새기거나 가진 젬을 5레벨로	Engraves a level 5 persistent skill gem or raises an existing one to level 5
+uncut-spirit-gem-level-6	6레벨 유지형 스킬 젬을 새기거나 가진 젬을 6레벨로	Engraves a level 6 persistent skill gem or raises an existing one to level 6
+uncut-spirit-gem-level-7	7레벨 유지형 스킬 젬을 새기거나 가진 젬을 7레벨로	Engraves a level 7 persistent skill gem or raises an existing one to level 7
+uncut-spirit-gem-level-8	8레벨 유지형 스킬 젬을 새기거나 가진 젬을 8레벨로	Engraves a level 8 persistent skill gem or raises an existing one to level 8
+uncut-spirit-gem-level-9	9레벨 유지형 스킬 젬을 새기거나 가진 젬을 9레벨로	Engraves a level 9 persistent skill gem or raises an existing one to level 9
+uncut-skill-gem-level-1	1레벨 스킬 젬을 새기거나 가진 젬을 1레벨로	Engraves a level 1 skill gem or raises an existing one to level 1
+uncut-skill-gem-level-10	10레벨 스킬 젬을 새기거나 가진 젬을 10레벨로	Engraves a level 10 skill gem or raises an existing one to level 10
+uncut-skill-gem-level-11	11레벨 스킬 젬을 새기거나 가진 젬을 11레벨로	Engraves a level 11 skill gem or raises an existing one to level 11
+uncut-skill-gem-level-12	12레벨 스킬 젬을 새기거나 가진 젬을 12레벨로	Engraves a level 12 skill gem or raises an existing one to level 12
+uncut-skill-gem-level-13	13레벨 스킬 젬을 새기거나 가진 젬을 13레벨로	Engraves a level 13 skill gem or raises an existing one to level 13
+uncut-skill-gem-level-14	14레벨 스킬 젬을 새기거나 가진 젬을 14레벨로	Engraves a level 14 skill gem or raises an existing one to level 14
+uncut-skill-gem-level-15	15레벨 스킬 젬을 새기거나 가진 젬을 15레벨로	Engraves a level 15 skill gem or raises an existing one to level 15
+uncut-skill-gem-level-16	16레벨 스킬 젬을 새기거나 가진 젬을 16레벨로	Engraves a level 16 skill gem or raises an existing one to level 16
+uncut-skill-gem-level-17	17레벨 스킬 젬을 새기거나 가진 젬을 17레벨로	Engraves a level 17 skill gem or raises an existing one to level 17
+uncut-skill-gem-level-18	18레벨 스킬 젬을 새기거나 가진 젬을 18레벨로	Engraves a level 18 skill gem or raises an existing one to level 18
+uncut-skill-gem-level-19	19레벨 스킬 젬을 새기거나 가진 젬을 19레벨로	Engraves a level 19 skill gem or raises an existing one to level 19
+uncut-skill-gem-level-2	2레벨 스킬 젬을 새기거나 가진 젬을 2레벨로	Engraves a level 2 skill gem or raises an existing one to level 2
+uncut-skill-gem-level-20	20레벨 스킬 젬을 새기거나 가진 젬을 20레벨로	Engraves a level 20 skill gem or raises an existing one to level 20
+uncut-skill-gem-level-3	3레벨 스킬 젬을 새기거나 가진 젬을 3레벨로	Engraves a level 3 skill gem or raises an existing one to level 3
+uncut-skill-gem-level-4	4레벨 스킬 젬을 새기거나 가진 젬을 4레벨로	Engraves a level 4 skill gem or raises an existing one to level 4
+uncut-skill-gem-level-5	5레벨 스킬 젬을 새기거나 가진 젬을 5레벨로	Engraves a level 5 skill gem or raises an existing one to level 5
+uncut-skill-gem-level-6	6레벨 스킬 젬을 새기거나 가진 젬을 6레벨로	Engraves a level 6 skill gem or raises an existing one to level 6
+uncut-skill-gem-level-7	7레벨 스킬 젬을 새기거나 가진 젬을 7레벨로	Engraves a level 7 skill gem or raises an existing one to level 7
+uncut-skill-gem-level-8	8레벨 스킬 젬을 새기거나 가진 젬을 8레벨로	Engraves a level 8 skill gem or raises an existing one to level 8
+uncut-skill-gem-level-9	9레벨 스킬 젬을 새기거나 가진 젬을 9레벨로	Engraves a level 9 skill gem or raises an existing one to level 9
+ahns-citadel	벽이 여러 갈래의 균열을 따라 생성	Walls form along fissures
+ailiths-chimes	연계를 소모할 때 권능 충전 획득	Consuming combo grants power charges
+ataluis-bloodletting	마나 비용 일부를 생명력으로 바꾸고 그 일부를 추가 물리 피해로	Turns part of the mana cost into life and adds part of it as physical damage
+bhatairs-vengeance	대상을 동결시키면 자신과 동료에게 냉기 주입	Freezing a target gives you and allies cold infusions
+paquates-pact	함성이 생명력을 써서 주변에 타락한 피 유발	Warcries spend life to inflict corrupted blood around you
+einhars-beastrite	처치한 희귀 적의 속성 하나를 훔침, 생명력이 낮은 대상에게만 피해	Steals a mod from rare enemies it kills, but only damages targets on low life
+eonyrs-thunder	번개 피해가 전기 처형을 유발하고 그 상태로 죽은 대상이 폭발, 감전은 못 함	Lightning damage can electrocute, and electrocuted targets explode on death; can't shock
+greatwolfs-bane	인내 충전을 만들면 다음 공격이 혈월 광선 발동	Generating endurance charges makes the next attack trigger a blood moon beam
+hyrris-draw	활 공격이 투사체를 더 쏨, 공격 속도와 투사체 속도는 감소	Bow attacks fire more projectiles, with lower attack and projectile speed
+viridis-lead	치명타를 내면 반려수의 치명타 확률과 피해 증가	Your critical hits raise the companion's critical chance and damage
+ngamahus-fire	화염 주문이 인내 충전을 소모해 강해짐	Fire spells consume endurance charges for more power
+oisins-oath	물리 피해 대신 원소 피해로 마나 흡수	Leeches mana from elemental damage instead of physical
+olroths-hubris	룬 수호를 소모해 추가 물리·냉기 피해, 물리 피해도 동결 축적	Spends Runic Ward for added physical and cold damage; physical damage also builds up freeze
+seviras-devotion	명중한 적에게서 피 폭발 발동	Hits trigger a blood explosion from the enemy
+seviras-malice	동결을 소모해 타락한 피 유발	Consumes freeze to inflict corrupted blood
+silas-hunger	타격에 흡혈귀의 힘, 자신에게 타락한 피	Strikes gain vampiric power and inflict corrupted blood on you
+solerais-spite	점화를 소모해 적을 따라다니며 점화를 퍼뜨리는 태양 생성, 직접 점화는 못 함	Consumes ignite to create a sun that follows enemies and spreads it; can't ignite
+uncut-support-gem-level-1	보조 젬 하나를 골라 새김	Engraves a support gem of your choice
+uncut-support-gem-level-2	보조 젬 하나를 골라 새김	Engraves a support gem of your choice
+uncut-support-gem-level-3	보조 젬 하나를 골라 새김	Engraves a support gem of your choice
+uncut-support-gem-level-4	보조 젬 하나를 골라 새김	Engraves a support gem of your choice
+uncut-support-gem-level-5	보조 젬 하나를 골라 새김	Engraves a support gem of your choice
+uruks-smelting	방어구 파괴 강화, 완전히 파괴한 대상이 받는 물리 피해 증가	Stronger armour break; fully broken targets take more physical damage
+vilentas-propulsion	시전 속도가 투사체 속도에도 적용	Cast speed also applies to projectile speed
+zarokhs-revolt	주문이 저절로 봉인되고, 시전할 때 봉인 수만큼 반복	The spell seals itself over time and repeats once per seal when cast
+olroths-conviction	강화가 더 많은 스킬 사용에 적용	Empowerments last for more skill uses
+simulacrum	환영이 100% 이상인 지도에 복제된 영토 추가	Adds a Simulacrum to a map that is at least 100% delirious
+breachstone	아틀라스에서 균열 요새를 드러냄	Reveals a breach fortress on the Atlas
+an-audience-with-the-king	아틀라스에서 허무의 핵심을 드러냄	Reveals the Crux of Nothingness on the Atlas
+sacred-bloom	지도와 이어진 모든 지도에 취록의 야생림 추가	Adds the Viridian Wildwood to every map connected to a map
+azmeri-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+xeshts-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+tangmazus-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+olroths-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+the-arbiters-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+ritualistic-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+zarokhs-reliquary-key-against-the-darkness	성유물 보관실을 여는 열쇠	Opens a reliquary
+the-trialmasters-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+twilight-reliquary-key	성유물 보관실을 여는 열쇠	Opens a reliquary
+ancient-crisis-fragment	불타는 거석의 문에 넣는 조각	Goes into the door of the Burning Monolith
+faded-crisis-fragment	불타는 거석의 문에 넣는 조각	Goes into the door of the Burning Monolith
+weathered-crisis-fragment	불타는 거석의 문에 넣는 조각	Goes into the door of the Burning Monolith
+origin-core	기원의 탑 정상으로 가져가는 조각	Taken to the top of the origin tower
+origin-cradle	기원의 탑 안에서 다른 기원 조각과 결합	Combined with the other origin piece inside the origin tower
+origin-spark	기원의 탑 안에서 다른 기원 조각과 결합	Combined with the other origin piece inside the origin tower
+call-of-the-shadows	5개를 캐어 타르스의 제웅에 붙이면 이름 없는 자의 의례	5 attached to the effigy start a rite
+amanamus-gaze	갑옷: 정신력 1당 방어도 +2 · 장화: 정신력 15당 이동 속도 1% 증가, 최대 40% 증가, 달리기 속성을 제외한 이동 속도 속성이 적용되지 않음 · 투구: 명령 스킬 사용 시 피해를 주는 상태 이상 제거	Body armours: +2 to Armour per 1 Spirit · Boots: 1% increased Movement Speed per 15 Spirit, up to a maximum of 40%, Other Modifiers to Movement Speed except for Sprinting do not apply · Helmets: Remove a Damaging Ailment when you use a Command Skill
+raven-touched-shard	투구의 빈 홈에 장착하는 조각	Goes into an empty helmet socket
+carved-cunning	갑옷: 최근 4초 이내 명중을 튕겨내지 않은 경우 튕겨낸 명중의 피해 중 방지하는 피해 +5% · 장화: 징표가 활성화되면 4초 동안 맹공 획득 · 투구: 최대 생명력 상태인 적이 플레이어의 명중을 회피할 수 없음	Body armours: Prevent +5% of Damage from Deflected Hits if you've Deflected no Hits Recently · Boots: Gain Onslaught for 4 seconds when your Marks Activate · Helmets: Enemies which are on Full Life cannot Evade your Hits
+carved-majesty	갑옷: 장비에 장착한 우상 하나당 정신력 +3 · 장화: 달리는 동안 유지형 소환수 하나당 이동 속도 1% 증가 · 장갑: 반려수가 플레이어의 징표가 찍힌 대상을 명중시키면 4초 동안 맹공 획득	Body armours: +3 to Spirit per Idol socketed in your Equipment · Boots: 1% increased Movement Speed while Sprinting per Persistent Minion · Gloves: Companions gain Onslaught for 4 seconds on Hitting your Marked targets
+carved-mischief	갑옷: 최근 4초 이내 기절한 경우 기절 한계치 200% 증가 · 장갑: 최근 4초 이내 막기 스킬로 명중을 막아낸 경우 막기 확률 최대치 +5% · 투구: 야만적인 타격을 받을 시 4초 동안 생명력 최대치의 10%와 동일한 가호 획득	Body armours: 200% increased Stun Threshold if you've been Stunned Recently · Gloves: +5% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently · Helmets: Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit
+carved-tenacity	장화: 달리는 동안 플레이어의 속도가 감속의 영향을 받지 않음 · 장갑: 플레이어가 치명타로 명중시키는 적이 4초 동안 생명력 재생 속도 100% 감소 · 투구: 적이 플레이어에게 실명된 후 4초 동안 치명타 피해 보너스 없음	Boots: Your speed is unaffected by Slows while Sprinting · Gloves: Enemies you Critically Hit get 100% reduced Life Regeneration Rate for 4 seconds · Helmets: Enemies have no Critical Damage Bonus for 4 seconds after you Blind them
+emergent-instinct	갑옷: 방어구가 완전히 파괴된 대상에 대한 가시 피해에 행운 적용 · 장갑: 최근 4초 이내 명령 스킬을 사용한 경우 1초마다 생명력 최대치의 5% 재생 · 투구: 실명, 힘줄 절단, 출혈 상태의 적들이 플레이어의 명중을 회피할 수 없음	Body armours: Thorns Damage is Lucky against targets with Fully Broken Armour · Gloves: Regenerate 5% of maximum Life per Second if you have used a Command Skill Recently · Helmets: Targets that are Blinded, Maimed, and Bleeding cannot Evade your Hits
+emergent-possibility	갑옷: 명중당했을 때 받는 카오스 피해의 15%를 무작위 원소 피해로 받음 · 장화: 달리는 동안 룬 수호 재생 속도 50% 증가 · 장갑: 장착한 아이템에 장착된 룬 하나당 피해의 1%를 무작위 원소 추가 피해로 획득	Body armours: 15% of Chaos Damage from Hits taken as Damage of a random Element · Boots: 50% increased Runic Ward Regeneration Rate while Sprinting · Gloves: Gain 1% of Damage as Extra Damage of a random Element per, Rune Socketed in Equipped Items
+emergent-protection	장화: 달리기를 중단하면 달린 시간 1초당 생명력 최대치의 4%와 동일한 가호를 4초 동안 획득, 최대 20% · 장갑: 깃발의 영향을 받는 대상이 1초마다 생명력의 2% 재생 · 투구: 낮은 생명력 상태에 도달 시 인내 충전 1개 획득, 2초에 한 번씩만 획득	Boots: When you stop Sprinting, gain Guard equal to 4% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds · Gloves: Banners also grant 2% of Life Regenerated per second to affected targets · Helmets: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds
+emergent-vigour	갑옷: 장착한 방어구 아이템의 힘 요구사항의 총합의 50%와 동일한 에너지 보호막 최대치 획득 · 장화: 신성화 지대에 있는 동안 플레이어에 대한 명중에 치명타 피해 보너스 없음 · 투구: 장착한 투구의 방어도 8당 생명력 최대치 +1	Body armours: Gain Maximum Energy Shield equal to 50% of total Strength Requirements of Equipped Armour Items · Boots: Hits against you have no Critical Damage Bonus while on Consecrated Ground · Helmets: +1 to maximum Life per 8 Armour on Equipped Helmet
+bat-idol	장화: 이동 중 피의 지대를 생성하여 1초마다 최대 생명력의 25%를 물리 피해로 줌 · 셉터: 소환수가 물리 공격 피해의 8%를 생명력으로 흡수	Boots: Drop Blood Ground while moving, dealing 25% of your maximum Life per second as Physical Damage · Sceptres: Minions Leech 8% of Physical Attack Damage as Life
+idol-of-the-sycophant	셉터를 뺀 무기: 피해의 20%를 무작위 원소 추가 피해로 획득, 모든 원소 저항 -20% · 셉터: 플레이어에게 접근해 있는 반려수들이 피해의 20%를 무작위 원소 추가 피해로 획득, 플레이어에게 접근해 있는 반려수들의 모든 원소 저항 -20%	Weapons except sceptres: Gain 20% of Damage as Extra Damage of a random Element, -20% to all Elemental Resistances · Sceptres: Companions in your Presence Gain 20% of Damage as Extra Damage of a random Element, Companions in your Presence have -20% to all Elemental Resistances
+idol-of-the-martyr	셉터를 뺀 무기: 메타 스킬의 에너지 획득 40% 증가, 정신력 25% 감소 · 셉터: 오라 스킬의 강도 25% 증가, 접근 효과 범위 40% 감소	Weapons except sceptres: Meta Skills gain 40% increased Energy, 25% reduced Spirit · Sceptres: Aura Skills have 25% increased Magnitudes, 40% reduced Presence Area of Effect
+idol-of-the-pharisee	셉터를 뺀 무기: 잃은 마나 10%당 피해의 2%를 추가 물리 피해로 획득, 최대 마나 30% 감소 · 셉터: 소환수가 명령 스킬로 주는 피해 60% 증가, 명령 스킬의 마나 소모 효율 30% 감소	Weapons except sceptres: Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana, 30% reduced maximum Mana · Sceptres: Minions deal 60% increased Damage with Command Skills, 30% reduced Mana Cost Efficiency of Command Skills
+hawk-idol	갑옷: 튕겨내기 평점 10% 증가 · 셉터: 반려수의 공격 속도 12% 증가	Body armours: 10% increased Deflection Rating · Sceptres: Companions have 12% increased Attack Speed
+panther-idol	갑옷: 방어도의 +10%가 카오스 피해에도 적용 · 셉터: 소환수의 카오스 저항 +20%	Body armours: +10% of Armour also applies to Chaos Damage · Sceptres: Minions have +20% to Chaos Resistance
+idol-of-greust	버클러·타지: 회피의 20%와 동일한 튕겨내기 평점 획득 · 문양·거대 방패: 방어도의 +25%가 원소 피해에도 적용 · 셉터: 죽은 보유 반려수의 각기 다른 유형 하나당 반려수가 주는 피해 10% 증폭	Bucklers and targes: Gain Deflection Rating equal to 20% of Evasion Rating · Crest and tower shields: +25% of Armour also applies to Elemental Damage · Sceptres: Companions deal 10% more Damage for each different type of dead Companion you have
+idol-of-yeena	장화: 식물 스킬의 스킬 효과 지속시간 30% 증가 · 셉터: 식물이 처음으로 플레이어의 접근거리에 들어오면 25% 확률로 즉시 과성장	Boots: 30% increased Skill Effect Duration for Plant Skills · Sceptres: Plants have a 25% chance to immediately Overgrow when they enter your Presence for the first time
+idol-of-eramir	갑옷: 스킬이 10% 확률로 충전을 제거하지 않고도 소모한 것으로 간주 · 셉터: 플레이어에게 접근해 있는 동료들이 플레이어와 충전 공유	Body armours: Skills have 10% chance to not remove Charges but still count as consuming them · Sceptres: Allies in your Presence share Charges with you
+idol-of-oak	장화: 인내 충전 획득 시 15% 확률로 인내 충전 1개 추가 획득 · 셉터: 플레이어가 인내 충전을 획득할 상황에서, 플레이어에게 접근해 있는 동료들이 그 충전을 대신 획득	Boots: 15% chance when you gain an Endurance Charge to gain an additional Endurance Charge · Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead
+idol-of-alira	투구: 권능 충전 획득 시 15% 확률로 권능 충전 1개 추가 획득 · 셉터: 플레이어가 권능 충전을 획득할 상황에서, 플레이어에게 접근해 있는 동료들이 그 충전을 대신 획득	Helmets: 15% chance when you gain a Power Charge to gain an additional Power Charge · Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead
+idol-of-kraityn	장갑: 격분 충전 획득 시 15% 확률로 격분 충전 1개 추가 획득 · 셉터: 플레이어가 격분 충전을 획득할 상황에서, 플레이어에게 접근해 있는 동료들이 그 충전을 대신 획득	Gloves: 15% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge · Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead
+idol-of-silk	셉터: 플레이어에게 접근해 있는 반려수가 명중 시 격노 1 획득 · 방패: 반려수가 접근해 있는 동안 막기 확률 15% 증가	Sceptres: Companions in your Presence gain 1 Rage on hit · Shields: 15% increased Block chance while your Companion is in your Presence
+stoat-idol	갑옷: 받는 피해의 5%가 에너지 보호막에 막히지 않음 · 셉터: 반려수의 최대 생명력 25% 증가	Body armours: 5% of Damage taken bypasses Energy Shield · Sceptres: Companions have 25% increased maximum Life
+kurgals-gaze	장화: 최근 4초 이내 회피 구르기를 사용하지 않은 경우 마나 소모 효율 15% 증가 · 장갑: 플레이어에게 적용되는 비전 쇄도 효과 40% 증가 · 투구: 생명력 재생 속도 증가 및 감소 수치가 마나 재생 속도에도 적용	Boots: 15% increased Mana Cost Efficiency if you haven't Dodge Rolled Recently · Gloves: 40% increased effect of Arcane Surge on you · Helmets: Increases and Reductions to Life Regeneration Rate also apply to Mana Regeneration Rate
+glacial-rune	방어구: 냉기 저항 +14% · 무도 무기: 냉기 피해 6~10 추가 · 마법봉·지팡이: 피해의 14%를 추가 냉기 피해로 획득	Armour: +14% to Cold Resistance · Martial weapons: Adds 6 to 10 Cold Damage · Wands and staves: Gain 14% of Damage as Extra Cold Damage
+greater-glacial-rune	방어구: 냉기 저항 +18% · 무도 무기: 냉기 피해 9~15 추가 · 마법봉·지팡이: 피해의 16%를 추가 냉기 피해로 획득	Armour: +18% to Cold Resistance · Martial weapons: Adds 9 to 15 Cold Damage · Wands and staves: Gain 16% of Damage as Extra Cold Damage
+lesser-glacial-rune	방어구: 냉기 저항 +10% · 무도 무기: 냉기 피해 3~5 추가 · 마법봉·지팡이: 피해의 12%를 추가 냉기 피해로 획득	Armour: +10% to Cold Resistance · Martial weapons: Adds 3 to 5 Cold Damage · Wands and staves: Gain 12% of Damage as Extra Cold Damage
+perfect-glacial-rune	방어구: 냉기 저항 +22% · 무도 무기: 냉기 피해 16~20 추가 · 마법봉·지팡이: 피해의 18%를 추가 냉기 피해로 획득	Armour: +22% to Cold Resistance · Martial weapons: Adds 16 to 20 Cold Damage · Wands and staves: Gain 18% of Damage as Extra Cold Damage
+betrayal-of-aldur	무기: 아이템의 모든 화염, 냉기, 번개 속성을 그에 상당하는 카오스 속성으로 변화	Weapons: Transforms all Fire, Cold and Lightning modifiers on the item into equivalent Chaos modifiers
+breath-of-aldur	무기: 장착 시 모든 화염 및 번개 속성을 그에 상응하는 냉기 속성으로 변화	Weapons: When socketed, transforms all Fire and Lightning modifiers to equivalent Cold modifiers
+passion-of-aldur	무기: 아이템의 모든 냉기 및 번개 속성을 그에 상당하는 화염 속성으로 변화	Weapons: Transforms all Cold and Lightning modifiers on the item into equivalent Fire modifiers
+ire-of-aldur	무기: 아이템의 모든 화염 및 냉기 속성을 그에 상당하는 번개 속성으로 변화	Weapons: Transforms all Fire and Cold modifiers on the item into equivalent Lightning modifiers
+adept-rune	모든 장비: 민첩 +9	All gear: +9 to Dexterity
+greater-adept-rune	모든 장비: 민첩 +12	All gear: +12 to Dexterity
+lesser-adept-rune	모든 장비: 민첩 +6	All gear: +6 to Dexterity
+perfect-adept-rune	모든 장비: 민첩 +15	All gear: +15 to Dexterity
+iron-rune	방어구: 방어도, 회피, 에너지 보호막 16% 증가 · 무도 무기: 물리 피해 16% 증가 · 마법봉·지팡이: 주문 피해 40% 증가	Armour: 16% increased Armour, Evasion and Energy Shield · Martial weapons: 16% increased Physical Damage · Wands and staves: 40% increased Spell Damage
+greater-iron-rune	방어구: 방어도, 회피, 에너지 보호막 18% 증가 · 무도 무기: 물리 피해 18% 증가 · 마법봉·지팡이: 주문 피해 50% 증가	Armour: 18% increased Armour, Evasion and Energy Shield · Martial weapons: 18% increased Physical Damage · Wands and staves: 50% increased Spell Damage
+lesser-iron-rune	방어구: 방어도, 회피, 에너지 보호막 14% 증가 · 무도 무기: 물리 피해 14% 증가 · 마법봉·지팡이: 주문 피해 25% 증가	Armour: 14% increased Armour, Evasion and Energy Shield · Martial weapons: 14% increased Physical Damage · Wands and staves: 25% increased Spell Damage
+perfect-iron-rune	방어구: 방어도, 회피, 에너지 보호막 20% 증가 · 무도 무기: 물리 피해 20% 증가 · 마법봉·지팡이: 주문 피해 60% 증가	Armour: 20% increased Armour, Evasion and Energy Shield · Martial weapons: 20% increased Physical Damage · Wands and staves: 60% increased Spell Damage
+desert-rune	방어구: 화염 저항 +14% · 무도 무기: 화염 피해 7~11 추가 · 마법봉·지팡이: 피해의 14%를 추가 화염 피해로 획득	Armour: +14% to Fire Resistance · Martial weapons: Adds 7 to 11 Fire Damage · Wands and staves: Gain 14% of Damage as Extra Fire Damage
+greater-desert-rune	방어구: 화염 저항 +18% · 무도 무기: 화염 피해 13~16 추가 · 마법봉·지팡이: 피해의 16%를 추가 화염 피해로 획득	Armour: +18% to Fire Resistance · Martial weapons: Adds 13 to 16 Fire Damage · Wands and staves: Gain 16% of Damage as Extra Fire Damage
+lesser-desert-rune	방어구: 화염 저항 +10% · 무도 무기: 화염 피해 4~6 추가 · 마법봉·지팡이: 피해의 12%를 추가 화염 피해로 획득	Armour: +10% to Fire Resistance · Martial weapons: Adds 4 to 6 Fire Damage · Wands and staves: Gain 12% of Damage as Extra Fire Damage
+perfect-desert-rune	방어구: 화염 저항 +22% · 무도 무기: 화염 피해 17~20 추가 · 마법봉·지팡이: 피해의 18%를 추가 화염 피해로 획득	Armour: +22% to Fire Resistance · Martial weapons: Adds 17 to 20 Fire Damage · Wands and staves: Gain 18% of Damage as Extra Fire Damage
+resolve-rune	모든 장비: 지능 +9	All gear: +9 to Intelligence
+greater-resolve-rune	모든 장비: 지능 +12	All gear: +12 to Intelligence
+lesser-resolve-rune	모든 장비: 지능 +6	All gear: +6 to Intelligence
+perfect-resolve-rune	모든 장비: 지능 +15	All gear: +15 to Intelligence
+body-rune	방어구: 생명력 최대치 +60 · 무도 무기: 물리 공격 피해의 6%를 생명력으로 흡수 · 마법봉·지팡이: 에너지 보호막 최대치 +45	Armour: +60 to maximum Life · Martial weapons: Leeches 6% of Physical Damage as Life · Wands and staves: +45 to maximum Energy Shield
+greater-body-rune	방어구: 생명력 최대치 +75 · 무도 무기: 물리 공격 피해의 7%를 생명력으로 흡수 · 마법봉·지팡이: 에너지 보호막 최대치 +60	Armour: +75 to maximum Life · Martial weapons: Leeches 7% of Physical Damage as Life · Wands and staves: +60 to maximum Energy Shield
+lesser-body-rune	방어구: 생명력 최대치 +30 · 무도 무기: 물리 공격 피해의 5%를 생명력으로 흡수 · 마법봉·지팡이: 에너지 보호막 최대치 +30	Armour: +30 to maximum Life · Martial weapons: Leeches 5% of Physical Damage as Life · Wands and staves: +30 to maximum Energy Shield
+perfect-body-rune	방어구: 생명력 최대치 +90 · 무도 무기: 물리 공격 피해의 8%를 생명력으로 흡수 · 마법봉·지팡이: 에너지 보호막 최대치 +75	Armour: +90 to maximum Life · Martial weapons: Leeches 8% of Physical Damage as Life · Wands and staves: +75 to maximum Energy Shield
+rebirth-rune	방어구: 1초마다 생명력의 0.4% 재생 · 무도 무기: 처치한 적 하나당 생명력 25 획득 · 마법봉·지팡이: 에너지 보호막 재충전 속도 8% 증가	Armour: Regenerate 0.4% of maximum Life per second · Martial weapons: Gain 25 Life per enemy killed · Wands and staves: 8% increased Energy Shield Recharge Rate
+greater-rebirth-rune	방어구: 1초마다 생명력의 0.45% 재생 · 무도 무기: 처치한 적 하나당 생명력 35 획득 · 마법봉·지팡이: 에너지 보호막 재충전 속도 10% 증가	Armour: Regenerate 0.45% of maximum Life per second · Martial weapons: Gain 35 Life per enemy killed · Wands and staves: 10% increased Energy Shield Recharge Rate
+lesser-rebirth-rune	방어구: 1초마다 생명력의 0.35% 재생 · 무도 무기: 처치한 적 하나당 생명력 15 획득 · 마법봉·지팡이: 에너지 보호막 재충전 속도 6% 증가	Armour: Regenerate 0.35% of maximum Life per second · Martial weapons: Gain 15 Life per enemy killed · Wands and staves: 6% increased Energy Shield Recharge Rate
+perfect-rebirth-rune	방어구: 1초마다 생명력의 0.5% 재생 · 무도 무기: 처치한 적 하나당 생명력 45 획득 · 마법봉·지팡이: 에너지 보호막 재충전 속도 12% 증가	Armour: Regenerate 0.5% of maximum Life per second · Martial weapons: Gain 45 Life per enemy killed · Wands and staves: 12% increased Energy Shield Recharge Rate
+storm-rune	방어구: 번개 저항 +14% · 무도 무기: 번개 피해 1~20 추가 · 마법봉·지팡이: 피해의 14%를 추가 번개 피해로 획득	Armour: +14% to Lightning Resistance · Martial weapons: Adds 1 to 20 Lightning Damage · Wands and staves: Gain 14% of Damage as Extra Lightning Damage
+greater-storm-rune	방어구: 번개 저항 +18% · 무도 무기: 번개 피해 1~30 추가 · 마법봉·지팡이: 피해의 16%를 추가 번개 피해로 획득	Armour: +18% to Lightning Resistance · Martial weapons: Adds 1 to 30 Lightning Damage · Wands and staves: Gain 16% of Damage as Extra Lightning Damage
+lesser-storm-rune	방어구: 번개 저항 +10% · 무도 무기: 번개 피해 1~10 추가 · 마법봉·지팡이: 피해의 12%를 추가 번개 피해로 획득	Armour: +10% to Lightning Resistance · Martial weapons: Adds 1 to 10 Lightning Damage · Wands and staves: Gain 12% of Damage as Extra Lightning Damage
+perfect-storm-rune	방어구: 번개 저항 +22% · 무도 무기: 번개 피해 1~40 추가 · 마법봉·지팡이: 피해의 18%를 추가 번개 피해로 획득	Armour: +22% to Lightning Resistance · Martial weapons: Adds 1 to 40 Lightning Damage · Wands and staves: Gain 18% of Damage as Extra Lightning Damage
+mind-rune	방어구: 마나 최대치 +30 · 무도 무기: 물리 공격 피해의 6%를 마나로 흡수 · 마법봉·지팡이: 마나 최대치 +60	Armour: +30 to maximum Mana · Martial weapons: Leeches 6% of Physical Damage as Mana · Wands and staves: +60 to maximum Mana
+greater-mind-rune	방어구: 마나 최대치 +40 · 무도 무기: 물리 공격 피해의 7%를 마나로 흡수 · 마법봉·지팡이: 마나 최대치 +75	Armour: +40 to maximum Mana · Martial weapons: Leeches 7% of Physical Damage as Mana · Wands and staves: +75 to maximum Mana
+lesser-mind-rune	방어구: 마나 최대치 +20 · 무도 무기: 물리 공격 피해의 5%를 마나로 흡수 · 마법봉·지팡이: 마나 최대치 +45	Armour: +20 to maximum Mana · Martial weapons: Leeches 5% of Physical Damage as Mana · Wands and staves: +45 to maximum Mana
+perfect-mind-rune	방어구: 마나 최대치 +50 · 무도 무기: 물리 공격 피해의 8%를 마나로 흡수 · 마법봉·지팡이: 마나 최대치 +90	Armour: +50 to maximum Mana · Martial weapons: Leeches 8% of Physical Damage as Mana · Wands and staves: +90 to maximum Mana
+inspiration-rune	방어구: 마나 재생 속도 15% 증가 · 무도 무기: 처치한 적 하나당 마나 20 획득 · 마법봉·지팡이: 마나 재생 속도 25% 증가	Armour: 15% increased Mana Regeneration Rate · Martial weapons: Gain 20 Mana per enemy killed · Wands and staves: 25% increased Mana Regeneration Rate
+greater-inspiration-rune	방어구: 마나 재생 속도 18% 증가 · 무도 무기: 처치한 적 하나당 마나 30 획득 · 마법봉·지팡이: 마나 재생 속도 30% 증가	Armour: 18% increased Mana Regeneration Rate · Martial weapons: Gain 30 Mana per enemy killed · Wands and staves: 30% increased Mana Regeneration Rate
+lesser-inspiration-rune	방어구: 마나 재생 속도 12% 증가 · 무도 무기: 처치한 적 하나당 마나 10 획득 · 마법봉·지팡이: 마나 재생 속도 20% 증가	Armour: 12% increased Mana Regeneration Rate · Martial weapons: Gain 10 Mana per enemy killed · Wands and staves: 20% increased Mana Regeneration Rate
+perfect-inspiration-rune	방어구: 마나 재생 속도 21% 증가 · 무도 무기: 처치한 적 하나당 마나 40 획득 · 마법봉·지팡이: 마나 재생 속도 35% 증가	Armour: 21% increased Mana Regeneration Rate · Martial weapons: Gain 40 Mana per enemy killed · Wands and staves: 35% increased Mana Regeneration Rate
+ancient-rune-of-splinters	활: 활 공격 시 추가 투사체를 발사할 초과 확률 +50%	Bows: Bow Attacks have +50% Surpassing chance to fire an additional Projectile
+ancient-rune-of-the-horde	셉터: 소환수의 공격 및 시전 속도 8% 증가	Sceptres: Minions have 8% increased Attack and Cast Speed
+ancient-rune-of-animosity	부적: 희귀 또는 고유 적 강력 기절 시 드루이드의 기량 2 획득	Talismans: Gain 2 Druidic Prowess when you Heavy Stun a Rare or Unique Enemy
+ancient-rune-of-detonation	석궁: 유탄이 10%의 확률로 한 번 더 작동	Crossbows: Grenades have 10% chance to activate a second time
+ancient-rune-of-retaliation	방패: 최근 4초 이내 막아낸 경우 공격 속도 8% 증가	Shields: 8% increased Attack Speed if you have Blocked Recently
+rune-of-vitality	무기: 생명력 최대치 +80 · 방패: 막아낼 시 생명력 15 회복	Weapons: +80 to maximum Life · Shields: Recover 15 Life when you Block
+rune-of-the-hunt	장화: 달리는 동안 이동 속도 8% 증가 · 셉터: 반려수가 주는 피해 30% 증가	Boots: 8% increased Movement Speed while Sprinting · Sceptres: Companions deal 30% increased Damage
+rune-of-liberation	장화: 회피 구르기 거리 +0.3미터 · 무기: 호신부 슬롯 +1개	Boots: +0.3 metres to Dodge Roll distance · Weapons: +1 Charm Slot
+rune-of-culmination	장갑: 명중 시 50% 확률로 추가 연계 축적 · 한손 철퇴·육척봉: 물리 피해가 최솟값과 최댓값 둘 중의 하나로만 판정	Gloves: 50% chance to build an additional Combo on Hit · One-hand maces and quarterstaves: Rolls only the minimum or maximum Damage value for Physical Damage
+rune-of-renown	시전자 무기: 집정관 회복 시간이 30% 빠르게 만료 · 장갑: 영광 재생 50% 증가	Caster weapons: Archon recovery period expires 30% faster · Gloves: 50% increased Glory generation
+rune-of-accumulation	석궁·활·창: 적 명중 시 20초 동안 적의 위세와 동일한 추가 냉기 피해 최대치 획득, 최대 총 32 · 장갑: 플레이어의 공격으로 명중하는 적 하나당 획득하는 생명력 3, 공격으로 명중한 적 하나당 마나 1 획득	Crossbows, bows and spears: On Hitting an enemy, gains maximum added Cold damage equal to the enemy's Power for 20 seconds, up to a total of 32 · Gloves: Gain 3 Life per Enemy Hit with Attacks, Gain 1 Mana per Enemy Hit with Attacks
+ancient-rune-of-dueling	버클러·타지: 흘려보내기 디버프 강도 30% 증가	Bucklers and targes: 30% increased Parried Debuff Magnitude
+rune-of-foundations	갑옷: 방어도 +30, 회피 +30, 에너지 보호막 최대치 +10	Body armours: +30 to Armour, +30 to Evasion Rating, +10 to maximum Energy Shield
+rune-of-the-prism	갑옷: 모든 원소 저항 +20%, 모든 원소 저항 최대치 -10%	Body armours: +20% to all Elemental Resistances, -10% to all Maximum Elemental Resistances
+rune-of-the-blossom	갑옷: 정신력 +50, 레벨 2당 정신력 -1	Body armours: +50 to Spirit, -1 to Spirit per 2 Levels
+rune-of-consistency	시전자 무기: 반려수가 접근해 있는 동안 주문 피해 50% 증가 · 투구: 치명타 확률 200% 증가, 치명타 피해 보너스 없음	Caster weapons: 50% increased Spell Damage while your Companion is in your Presence · Helmets: 200% increased Critical Hit Chance, You have no Critical Damage Bonus
+rune-of-reach	투구: 플레이어가 생성하는 잔류물의 효과 15% 증가 · 마법봉·지팡이: 잔류물을 50% 더 먼 곳에서 획득 가능, 플레이어가 생성하는 잔류물의 효과 25% 감소	Helmets: Remnants you create have 15% increased effect · Wands and staves: Remnants can be collected from 50% further away, Remnants you create have 25% reduced effect
+rune-of-vital-flame	철퇴·부적: 화염 피해 13~16 추가, 스킬의 마나 소모의 15%가 생명력 소모로 전환	Maces and talismans: Adds 13 to 16 Fire Damage, 15% of Skill Mana Costs Converted to Life Costs
+rune-of-confrontation	육척봉·창: 근접 명중 시 격노 4 획득, 격노 최대치 -10	Quarterstaves and spears: Gain 4 Rage on Melee Hit, -10 to Maximum Rage
+ancient-rune-of-extraction	단검: 30%의 초과 확률로 추가 꿰뚫기 1개 추출	Daggers: 30% Surpassing chance to extract an additional Impale
+ancient-rune-of-blades	검: 이동 중 준비 태세 사용 시 적용되는 이동 속도 페널티 20% 감소	Swords: 20% reduced Movement Speed Penalty while Readied
+ancient-rune-of-mechanism	덫: 덫이 15%의 초과 확률로 재무장	Traps: Traps have 15% Surpassing Chance to Rearm
+ancient-rune-of-the-titan	양손 철퇴: 직접 사용하는 강타 스킬이 10%의 초과 확률로 여진 유발	Two-hand maces: 10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock
+ancient-rune-of-shattering	한손 철퇴: 완전히 파괴된 방어구의 효과 40% 증가	One-hand maces: 40% increased effect of Fully Broken Armour
+ancient-rune-of-prowess	창: 충전 획득 시 30% 확률로 충전 1개 추가 획득	Spears: 30% chance when you gain a Charge to gain an additional Charge
+ancient-rune-of-control	육척봉: 이동 불가 축적 50% 증가	Quarterstaves: 50% increased Immobilisation Buildup
+ancient-rune-of-discovery	지팡이: 30% 확률로 잔류물 1개 추가 생성	Staves: 30% chance to create an additional Remnant
+ancient-rune-of-decay	마법봉: 위축 강도 25% 증가	Wands: 25% increased Withered Magnitude
+ancient-rune-of-witchcraft	집중구: 저주의 효과 범위 40% 증가	Foci: 40% increased Area of Effect of Curses
+greater-rune-of-leadership	방어구: 소환수가 물리 피해의 10%를 번개 피해로 받음 · 무도 무기: 소환수가 자신의 물리 피해의 10%를 추가 번개 피해로 획득	Armour: Minions take 10% of Physical Damage as Lightning Damage · Martial weapons: Minions Gain 10% of their Physical Damage as Extra Lightning Damage
+craiceanns-rune-of-warding	갑옷: 플레이어에게 적용되는 저주 효과 50% 감소	Body armours: 50% reduced effect of Curses on you
+saqawals-rune-of-memory	투구: 경험치 획득 2% 증가	Helmets: 2% increased Experience gain
+saqawals-rune-of-erosion	투구: 노출 효과 25% 증가	Helmets: 25% increased Exposure Effect
+farruls-rune-of-the-hunt	무도 무기: 희귀 또는 고유 적에게 주는 공격 피해 50% 증가	Martial weapons: 50% increased Attack Damage against Rare or Unique Enemies
+craiceanns-rune-of-recovery	갑옷: 에너지 보호막 재충전 속도 30% 증가	Body armours: 30% increased Energy Shield Recharge Rate
+courtesan-mannans-rune-of-cruelty	장갑: 플레이어가 유발하는 피해를 주는 상태 이상의 강도 20% 증가	Gloves: 20% increased Magnitude of Damaging Ailments you inflict
+thane-grannells-rune-of-mastery	장갑: 플레이어가 유발하는 비-피해 상태 이상의 강도 30% 증가	Gloves: 30% increased Magnitude of Non-Damaging Ailments you inflict
+fenumus-rune-of-spinning	장갑: 시전 속도 8% 증가	Gloves: 8% increased Cast Speed
+countess-seskes-rune-of-archery	활: 활 공격 시 화살 1개 추가 발사	Bows: Bow Attacks fire an additional Arrow
+thane-girts-rune-of-wildness	마법봉·지팡이: 주문 스킬이 25%의 확률로 투사체 2개 추가 발사	Wands and staves: 25% chance for Spell Skills to fire 2 additional Projectiles
+greater-rune-of-tithing	방어구: 1~100 번개 가시 피해 · 무도 무기: 메타 스킬의 에너지 획득 10% 증가	Armour: 1 to 100 Lightning Thorns damage · Martial weapons: Meta Skills gain 10% increased Energy
+fenumus-rune-of-draining	장갑: 위축 강도 20% 증가	Gloves: 20% increased Withered Magnitude
+thane-myrks-rune-of-summer	무도 무기: 점화된 적 공격에 대한 화염 피해 23~34 추가	Martial weapons: Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies
+lady-hestras-rune-of-winter	무도 무기: 냉각된 적에게 냉기 피해 19~28 추가	Martial weapons: Adds 19 to 28 Cold Damage against Chilled Enemies
+thane-lelds-rune-of-spring	무도 무기: 감전된 적에게 번개 피해 1~60 추가	Martial weapons: Adds 1 to 60 Lightning Damage against Shocked Enemies
+the-greatwolfs-rune-of-claws	장갑: 공격 시 물리 피해 5~12 추가	Gloves: Adds 5 to 12 Physical Damage to Attacks
+the-greatwolfs-rune-of-willpower	갑옷: 받는 피해의 15%를 생명력 대신 마나로 소모	Body armours: 15% of Damage is taken from Mana before Life
+greater-rune-of-alacrity	방어구: 플레이어에게 적용되는 디버프가 8% 더 빠르게 만료됨 · 무도 무기: 스킬 속도 8% 증가	Armour: Debuffs on you expire 8% faster · Martial weapons: 8% increased Skill Speed
+greater-rune-of-nobility	방어구: 플레이어에게 적용되는 감전 효과 10% 감소 · 무도 무기: 이 무기로 공격 시 10%의 확률로 노출 유발	Armour: 10% reduced effect of Shock on you · Martial weapons: Attacks with this Weapon have 10% chance to inflict Exposure
+hedgewitch-assandras-rune-of-wisdom	마법봉·지팡이: 모든 주문 스킬 레벨 +1	Wands and staves: +1 to Level of all Spell Skills
+saqawals-rune-of-the-sky	무도 무기: 피해의 5%를 모든 원소의 추가 피해로 획득 · 마법봉·지팡이: 피해의 7%를 모든 원소의 추가 피해로 획득	Martial weapons: Gain 5% of Damage as Extra Damage of all Elements · Wands and staves: Gain 7% of Damage as Extra Damage of all Elements
+fenumus-rune-of-agony	무도 무기, 마법봉·지팡이: 피해의 13%를 추가 카오스 피해로 획득	Martial weapons, Wands and staves: Gain 13% of Damage as Extra Chaos Damage
+farruls-rune-of-grace	장화: 이동 중 튕겨내기 평점 8% 증가	Boots: 8% increased Deflection Rating while moving
+farruls-rune-of-the-chase	장화: 이동 속도 5% 증가	Boots: 5% increased Movement Speed
+robust-rune	모든 장비: 힘 +9	All gear: +9 to Strength
+greater-robust-rune	모든 장비: 힘 +12	All gear: +12 to Strength
+lesser-robust-rune	모든 장비: 힘 +6	All gear: +6 to Strength
+perfect-robust-rune	모든 장비: 힘 +15	All gear: +15 to Strength
+stone-rune	방어구: 기절 및 상태 이상 한계치 +80 · 무도 무기: 유발하는 기절 축적 30% 증가 · 마법봉·지팡이: 에너지 보호막 최대치의 12%를 기절 한계치에 추가	Armour: +80 to Stun and Ailment Threshold · Martial weapons: Causes 30% increased Stun Buildup · Wands and staves: Add 12% of maximum Energy Shield to your Stun Threshold
+greater-stone-rune	방어구: 기절 및 상태 이상 한계치 +110 · 무도 무기: 유발하는 기절 축적 40% 증가 · 마법봉·지팡이: 에너지 보호막 최대치의 14%를 기절 한계치에 추가	Armour: +110 to Stun and Ailment Threshold · Martial weapons: Causes 40% increased Stun Buildup · Wands and staves: Add 14% of maximum Energy Shield to your Stun Threshold
+lesser-stone-rune	방어구: 기절 및 상태 이상 한계치 +50 · 무도 무기: 유발하는 기절 축적 20% 증가 · 마법봉·지팡이: 에너지 보호막 최대치의 10%를 기절 한계치에 추가	Armour: +50 to Stun and Ailment Threshold · Martial weapons: Causes 20% increased Stun Buildup · Wands and staves: Add 10% of maximum Energy Shield to your Stun Threshold
+perfect-stone-rune	방어구: 기절 및 상태 이상 한계치 +140 · 무도 무기: 유발하는 기절 축적 50% 증가 · 마법봉·지팡이: 에너지 보호막 최대치의 16%를 기절 한계치에 추가	Armour: +140 to Stun and Ailment Threshold · Martial weapons: Causes 50% increased Stun Buildup · Wands and staves: Add 16% of maximum Energy Shield to your Stun Threshold
+masterwork-rune	이미 장착한 룬 업그레이드	Upgrades a socketed rune
+greater-ward-rune	방어구: 최대 룬 수호 +25	Armour: +25 to maximum Runic Ward
+lesser-ward-rune	방어구: 최대 룬 수호 +15	Armour: +15 to maximum Runic Ward
+ward-rune	방어구: 최대 룬 수호 +20	Armour: +20 to maximum Runic Ward
+perfect-ward-rune	방어구: 최대 룬 수호 +30	Armour: +30 to maximum Runic Ward
+greater-charging-rune	방어구: 룬 수호 재생 속도 16% 증가	Armour: 16% increased Runic Ward Regeneration Rate
+charging-rune	방어구: 룬 수호 재생 속도 12% 증가	Armour: 12% increased Runic Ward Regeneration Rate
+perfect-charging-rune	방어구: 룬 수호 재생 속도 20% 증가	Armour: 20% increased Runic Ward Regeneration Rate
+warding-rune-of-reinforcement	방어구: 룬 수호 20% 증가	Armour: 20% increased Runic Ward
+warding-rune-of-stability	방패: 룬 수호 최대치 10당 기절 한계치 +4	Shields: +4 to Stun Threshold per 10 maximum Runic Ward
+warding-rune-of-glancing	갑옷: 룬 수호 최대치 10당 튕겨내기 평점 +3	Body armours: +3 to Deflection Rating per 10 maximum Runic Ward
+warding-rune-of-heart	갑옷: 생명력 최대치의 5%를 추가 룬 수호 최대치로 획득	Body armours: Gain 5% of maximum Life as Extra maximum Runic Ward
+warding-rune-of-nourishment	방어구: 플라스크로 얻는 생명력 회복의 15%가 룬 수호에도 적용	Armour: 15% Life Recovery from Flasks also applies to Runic Ward
+warding-rune-of-annihilation	무도 무기: 공격이 가능한 경우 룬 수호 최대치의 5%를 사용하여 그와 동일한 수치의 추가 물리 피해 획득	Martial weapons: Attacks spend 5% of your maximum Runic Ward if possible to gain that much added Physical damage
+warding-rune-of-armature	무도 무기: 이 무기의 최대 피해의 15%와 동일한 룬 수호 획득	Martial weapons: Gain maximum Runic Ward equal to 15% of this Weapon's maximum damage
+warding-rune-of-obsession	마법봉: 모든 피해가 룬 수호에 막히지 않음, 룬 수호 재생 속도 2배	Wands: All damage taken bypasses Runic Ward, Runic Ward Regeneration Rate is doubled
+warding-rune-of-protection	방어구: 4초마다 2초 동안 룬 수호 최대치의 20%와 동일한 가호 획득	Armour: Every 4 seconds, gain Guard equal to 20% of maximum Runic Ward for 2 seconds
+warding-rune-of-equinox	시전자 무기: 재생으로 인한 마나 회복이 룬 수호에도 적용됨, 마나 재생 속도 60% 감폭	Caster weapons: Mana Recovery from Regeneration is also applied to Runic Ward, 60% less Mana Regeneration Rate
+warding-rune-of-salvaging	셉터: 플레이어의 부활 소환수가 사망하면 플레이어가 룬 수호 최대치의 3% 회복	Sceptres: Recover 3% of maximum Runic Ward when one of your Reviving Minions is Killed
+warding-rune-of-bodyguards	셉터: 낮은 룬 수호 상태일 때 접근해 있는 소환수가 맹공 보유	Sceptres: Minions in your Presence have Onslaught while you are on Low Runic Ward
+warding-rune-of-hollowing	시전자 무기: 생명력 최대치 15% 감폭, 생명력 최대치의 15%를 추가 룬 수호 최대치로 획득	Caster weapons: 15% less maximum Life, Gain 15% of maximum Life as Extra maximum Runic Ward
+warding-rune-of-disintegration	무도 무기: 공격이 룬 수호 최대치의 15%와 동일한 방어구 파괴	Martial weapons: Attacks Break Armour equal to 15% of maximum Runic Ward
+warding-rune-of-desperation	마법봉·지팡이: 낮은 룬 수호 상태일 때 주문 피해가 적 원소 저항의 25%를 관통	Wands and staves: Spell damage Penetrates 25% of enemy Elemental Resistances while on Low Runic Ward
+warding-rune-of-symbiosis	장화: 룬 수호 최대치 30당 에너지 보호막 재충전 속도 1% 증가	Boots: 1% increased Energy Shield Recharge Rate per 30 maximum Runic Ward
+warding-rune-of-courage	투구: 낮은 룬 수호 상태일 때 방어도 및 회피 25% 증가	Helmets: 25% increased Armour and Evasion Rating while on Low Runic Ward
+astrids-creativity	모든 장비: 제작 속성 부여 추가 1개 보유 가능	All gear: Can have 1 additional Crafted Modifier
+serles-triumph	모든 장비: 접미어 속성 부여의 최대 개수 +1개	All gear: +1 Suffix Modifier allowed
+voranas-carnage	투구: 광폭화 속성 부여 가능	Helmets: Can roll Berserking modifiers
+cadigans-epiphany	장갑: 아이템의 증강물 홈을 모두 파괴하여 주얼 슬롯 1개 생성	Gloves: Destroys all Augment Sockets on the item to create a Jewel Socket
+katlas-gloom	장갑: 부패 속성 부여 가능	Gloves: Can roll Decay modifiers
+thruds-might	무기: 파괴 속성 부여 가능	Weapons: Can roll Destruction modifiers
+kolrs-hunt	장갑: 지정사수 속성 부여 가능	Gloves: Can roll Marksman modifiers
+aldurs-legacy	고유 아이템을 룬으로 바꿈	Turns a unique item into a rune
+medveds-tending	갑옷: 영혼 속성 부여 가능	Body armours: Can roll Soul modifiers
+uhtreds-sidereus	장화: 시간술 속성 부여 가능	Boots: Can roll Chronomancy modifiers
+soul-core-of-opiloti	투구: 고정 지속시간 25% 증가 · 무도 무기: 플레이어가 유발하는 출혈의 강도 40% 증가	Helmets: 25% increased Pin Duration · Martial weapons: 40% increased Magnitude of Bleeding you inflict
+soul-core-of-tacati	방어구: 카오스 저항 +13% · 무도 무기: 플레이어가 유발하는 중독의 강도 25% 증가	Armour: +13% to Chaos Resistance · Martial weapons: 25% increased Magnitude of Poison you inflict
+soul-core-of-ticaba	갑옷, 방패: 플레이어에 대한 명중의 치명타 피해 보너스 50% 감소 · 무도 무기: 치명타 피해 보너스 +5%	Body armours, Shields: Hits against you have 50% reduced Critical Damage Bonus · Martial weapons: +5% to Critical Damage Bonus
+soul-core-of-cholotl	방어구, 무도 무기: 요구사항의 40%를 민첩으로 전환	Armour, Martial weapons: Convert 40% of Requirements to Dexterity
+soul-core-of-topotante	장화: 플레이어에게 적용되는 비-피해 상태 이상 효과 25% 감소 · 무도 무기: 이 무기로 공격 시 25%의 원소 저항 관통	Boots: 25% reduced Effect of Non-Damaging Ailments on you · Martial weapons: Attacks with this Weapon Penetrate 25% Elemental Resistances
+soul-core-of-citaqualotl	방어구: 모든 원소 저항 +6% · 무도 무기: 공격 스킬의 원소 피해 40% 증가	Armour: +6% to all Elemental Resistances · Martial weapons: 40% increased Elemental Damage with Attacks
+soul-core-of-tzamoto	투구: 냉기 저항 최대치 +2% · 무도 무기: 동결 축적 60% 증가	Helmets: +2% to Maximum Cold Resistance · Martial weapons: 60% increased Freeze Buildup
+soul-core-of-puhuarte	장갑: 화염 저항 최대치 +2% · 무도 무기: 점화 강도 40% 증가	Gloves: +2% to Maximum Fire Resistance · Martial weapons: 40% increased Ignite Magnitude
+soul-core-of-zantipi	방어구, 무도 무기: 요구사항의 40%를 지능으로 전환	Armour, Martial weapons: Convert 40% of Requirements to Intelligence
+soul-core-of-azcapa	장갑: 처치한 적이 떨어뜨리는 골드 수량 10% 증가 · 무도 무기: 정신력 +15	Gloves: 10% increased Quantity of Gold Dropped by Slain Enemies · Martial weapons: +15 to Spirit
+soul-core-of-jiquani	갑옷: 최대 생명력 5% 증가 · 무도 무기: 처치 시 생명력의 5% 회복	Body armours: 5% increased maximum Life · Martial weapons: Recover 5% of maximum Life on Kill
+soul-core-of-zalatl	투구: 최대 마나 5% 증가 · 무도 무기: 처치 시 마나의 4% 회복	Helmets: 5% increased maximum Mana · Martial weapons: Recover 4% of maximum Mana on Kill
+soul-core-of-xopec	장화: 번개 저항 최대치 +2% · 무도 무기: 플레이어가 유발하는 감전의 강도 25% 증가	Boots: +2% to Maximum Lightning Resistance · Martial weapons: 25% increased Magnitude of Shock you inflict
+hayoxis-soul-core-of-heatproofing	투구: 방어도의 +40%가 냉기 피해에도 적용	Helmets: +40% of Armour also applies to Cold Damage
+xopecs-soul-core-of-power	무도 무기, 마법봉·지팡이: 권능 충전 획득 시 50% 확률로 권능 충전 1개 추가 획득	Martial weapons, Wands and staves: 50% chance when you gain a Power Charge to gain an additional Power Charge
+estazuntis-soul-core-of-convalescence	장화: 회생 효과의 속도 15% 증가 · 투구: 받은 피해의 10%를 생명력으로 회생	Boots: 15% increased speed of Recoup Effects · Helmets: 10% of Damage taken Recouped as Life
+tacatis-soul-core-of-affliction	투구: 저주를 건 적의 카오스 저항 -5%	Helmets: Enemies you Curse have -5% to Chaos Resistance
+cholotls-soul-core-of-war	활: 투사체가 20%의 확률로 지형으로 인해 1회 추가 연쇄	Bows: Projectiles have 20% chance to Chain an additional time from terrain
+citaqualotls-soul-core-of-foulness	무도 무기: 카오스 피해 19~29 추가	Martial weapons: Adds 19 to 29 Chaos damage
+xipocados-soul-core-of-dominion	셉터, 마법봉·지팡이: 소환수가 명령 스킬로 주는 피해 40% 증가	Sceptres, Wands and staves: Minions deal 40% increased Damage with Command Skills
+jiquanis-soul-core-of-automation	무기: 모든 토템 스킬 젬 레벨 +1	Weapons: +1 to Level of all Totem Skill Gems
+jiquanis-soul-core-of-malediction	무기: 모든 저주 스킬 레벨 +1	Weapons: +1 to Level of all Curse Skills
+jiquanis-soul-core-of-targeting	무기: 모든 징표 스킬 레벨 +1	Weapons: +1 to Level of all Mark Skills
+jiquanis-soul-core-of-rallying	무기: 모든 함성 스킬 젬 레벨 +1	Weapons: +1 to Level of all Warcry Skill Gems
+zalatls-soul-core-of-insulation	장화: 방어도의 +40%가 번개 피해에도 적용	Boots: +40% of Armour also applies to Lightning Damage
+jiquanis-soul-core-of-radiance	무기: 모든 전령 스킬 젬 레벨 +1	Weapons: +1 to Level of all Herald Skill Gems
+jiquanis-soul-core-of-severing	무기: 모든 타격 스킬 젬 레벨 +1	Weapons: +1 to Level of all Strike Skill Gems
+jiquanis-soul-core-of-rippling	무기: 모든 폭발 스킬 젬 레벨 +1	Weapons: +1 to Level of all Nova Skill Gems
+jiquanis-soul-core-of-quaking	무기: 모든 강타 스킬 젬 레벨 +1	Weapons: +1 to Level of all Slam Skill Gems
+jiquanis-soul-core-of-munitions	무기: 모든 유탄 스킬 젬 레벨 +1	Weapons: +1 to Level of all Grenade Skill Gems
+jiquanis-soul-core-of-snares	무기: 모든 위해 요소 스킬 젬 레벨 +1	Weapons: +1 to Level of all Hazard Skill Gems
+jiquanis-soul-core-of-abundance	무기: 모든 식물 스킬 젬 레벨 +1	Weapons: +1 to Level of all Plant Skill Gems
+jiquanis-soul-core-of-squalls	무기: 모든 바람 스킬 젬 레벨 +1	Weapons: +1 to Level of all Wind Skill Gems
+jiquanis-soul-core-of-thundering	무기: 모든 폭풍 스킬 젬 레벨 +1	Weapons: +1 to Level of all Storm Skill Gems
+atziris-soul-core-of-devotion	투구: 타락시킬 시 항상 변화 발생, 장착한 타락한 아이템 하나당 정신력 1% 증가	Helmets: Corrupting will always result in change, 1% increased Spirit for each Corrupted Item Equipped
+topotantes-soul-core-of-dampening	장갑: 방어도의 +40%가 화염 피해에도 적용	Gloves: +40% of Armour also applies to Fire Damage
+atziris-soul-core-of-vitality	갑옷: 타락시킬 시 항상 변화 발생, 장착한 타락 아이템 하나당 최대 생명력 1% 증가	Body armours: Corrupting will always result in change, 1% increased Maximum Life for each Corrupted Item Equipped
+atziris-soul-core-of-alacrity	장갑: 타락시킬 시 항상 변화 발생, 장착한 타락한 아이템 하나당 스킬 속도 1% 증가	Gloves: Corrupting will always result in change, 1% increased Skill Speed for each Corrupted Item Equipped
+atziris-soul-core-of-inoculation	장화: 타락시킬 시 항상 변화 발생, 장착한 타락한 아이템 하나당 카오스 저항 +2%	Boots: Corrupting will always result in change, +2% to Chaos Resistance for each Corrupted Item Equipped
+atmohuas-soul-core-of-retreat	갑옷: 장착한 집중구로 얻는 에너지 보호막 40% 증가 · 집중구: 장착한 갑옷으로 얻는 에너지 보호막 30% 증가	Body armours: 40% increased Energy Shield from Equipped Focus · Foci: 30% increased Energy Shield from Equipped Body Armour
+quipolatls-soul-core-of-flow	투구: 스킬 효과 지속시간 8% 증가, 재사용 대기시간 회복 속도 8% 증가	Helmets: 8% increased Skill Effect Duration, 8% increased Cooldown Recovery Rate
+tzamotos-soul-core-of-ferocity	투구: 격노 최대치 +4	Helmets: +4 to Maximum Rage
+uromotis-soul-core-of-attenuation	장화: 저주 지속시간 20% 증가, 중독 지속시간 20% 증가	Boots: 20% increased Curse Duration, 20% increased Poison Duration
+opilotis-soul-core-of-assault	무도 무기, 마법봉·지팡이: 격분 충전 획득 시 50% 확률로 격분 충전 1개 추가 획득	Martial weapons, Wands and staves: 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge
+guatelitzis-soul-core-of-endurance	무도 무기, 마법봉·지팡이: 인내 충전 획득 시 50% 확률로 인내 충전 1개 추가 획득	Martial weapons, Wands and staves: 50% chance when you gain an Endurance Charge to gain an additional Endurance Charge
+soul-core-of-quipolatl	장화: 디버프의 감속 효력 15% 감소 · 무도 무기: 공격 속도 5% 증가	Boots: 15% reduced Slowing Potency of Debuffs on You · Martial weapons: 5% increased Attack Speed
+soul-core-of-atmohua	방어구, 무도 무기: 요구사항의 40%를 힘으로 전환	Armour, Martial weapons: Convert 40% of Requirements to Strength
+soul-core-of-vizoma	무도 무기: 정확도 +150 · 마법봉·지팡이: 주문 치명타 명중 확률 20% 증가	Martial weapons: +150 to Accuracy Rating · Wands and staves: 20% increased Critical Hit Chance for Spells
+bear-idol	투구: 효과 범위 10% 증가 · 셉터: 접근해 있는 동료들이 주는 공격 물리 피해 12~18 추가	Helmets: 10% increased Area of Effect · Sceptres: Allies in your Presence deal 12 to 18 added Attack Physical Damage
+boar-idol	장갑: 근접 명중 시 격노 1 획득 · 셉터: 접근해 있는 동료들이 1초마다 플레이어의 최대 생명력의 0.5% 재생	Gloves: Gain 1 Rage on Melee Hit · Sceptres: Allies in your Presence Regenerate 0.5% of your Maximum Life per second
+cat-idol	장갑: 일반 정확도 25% 증가 · 셉터: 접근해 있는 동료들의 치명타 확률 14% 증가	Gloves: 25% increased Accuracy Rating · Sceptres: Allies in your Presence have 14% increased Critical Hit Chance
+fox-idol	갑옷: 이 아이템에 장착한 다른 우상이 결속된 속성의 혜택을 받음 · 셉터: 접근 효과 범위 50% 증가	Body armours: Other Idols socketed in this item gain the benefits of their Bonded modifiers · Sceptres: 50% increased Presence Area of Effect
+primate-idol	투구: 소환수 최대 생명력 15% 증가 · 셉터: 접근해 있는 동료가 주는 피해 40% 증가	Helmets: Minions have 15% increased maximum Life · Sceptres: Allies in your Presence deal 40% increased Damage
+owl-idol	집중구: 재사용 대기시간 회복 속도 12% 증가 · 셉터: 접근해 있는 동료들의 시전 속도 10% 증가	Foci: 12% increased Cooldown Recovery Rate · Sceptres: Allies in your Presence have 10% increased Cast Speed
+ox-idol	셉터: 접근해 있는 동료들의 모든 원소 저항 +12% · 방패: 막기 확률 15% 증가	Sceptres: Allies in your Presence have +12% to all Elemental Resistances · Shields: 15% increased Block chance
+rabbit-idol	갑옷: 발견하는 아이템 희귀도 12% 증가 · 셉터: 정신력 15% 증가	Body armours: 12% increased Rarity of Items found · Sceptres: 15% increased Spirit
+snake-idol	장갑: 저주 강도 8% 증가 · 셉터: 접근해 있는 동료들의 공격 속도 10% 증가	Gloves: 8% increased Curse Magnitudes · Sceptres: Allies in your Presence have 10% increased Attack Speed
+idol-of-sirrius	장갑: 공격 속도 8% 증가 · 셉터: 접근해 있는 동료들의 이동 속도 8% 증가	Gloves: 8% increased Attack Speed · Sceptres: Allies in your Presence have 8% increased Movement Speed
+idol-of-thruldana	무도 무기: 대상이 동시에 영향을 받을 수 있는 플레이어의 중독 효과 개수 +1, 플레이어가 유발한 중독이 피해 10% 감속 · 셉터: 접근해 있는 동료들이 주는 카오스 공격 피해 13~27 추가	Martial weapons: Targets can be affected by +1 of your Poisons at the same time, Poisons you inflict deal Damage 10% slower · Sceptres: Allies in your Presence deal 13 to 27 added Attack Chaos Damage
+idol-of-grold	장화: 함성이 적용된 총 위세 50% 증가 · 셉터: 접근해 있는 각기 다른 반려수 하나당 피해 15% 증가	Boots: 50% increased total Power counted by Warcries · Sceptres: 15% increased Damage per each different Companion in your Presence
+idol-of-eeshta	투구: 소모 효율 15% 증가 · 셉터: 반려수가 접근해 있는 동안 마나 회복 속도 15% 증가	Helmets: 15% increased Cost Efficiency · Sceptres: 15% increased Mana Recovery rate while your Companion is in your Presence
+idol-of-egrin	투구: 저주를 건 적이 받는 피해 6% 증가 · 셉터: 저주 지속시간 20% 증가	Helmets: Enemies you Curse take 6% increased Damage · Sceptres: 20% increased Curse Duration
+idol-of-maxarius	갑옷: 호신부 슬롯 +1개 · 셉터: 플라스크가 1초마다 충전 0.3 획득	Body armours: +1 Charm Slot · Sceptres: Flasks gain 0.3 charges per Second
+idol-of-ralakesh	투구: 소환수 스킬의 점유 효율 8% 증가 · 셉터: 반려수가 접근해 있는 동안 방어도, 회피, 에너지 보호막 40% 증가	Helmets: 8% increased Reservation Efficiency of Minion Skills · Sceptres: 40% increased Armour, Evasion and Energy Shield while your Companion is in your Presence
+stag-idol	투구: 투사체가 15% 확률로 갈라짐 · 셉터: 접근해 있는 동료들이 주는 공격 번개 피해 1~40 추가	Helmets: Projectiles have 15% chance to Fork · Sceptres: Allies in your Presence deal 1 to 40 added Attack Lightning Damage
+wolf-idol	장갑: 플레이어가 유발하는 출혈의 강도 15% 증가 · 셉터: 접근해 있는 동료들의 치명타 피해 보너스 20% 증가	Gloves: 15% increased Magnitude of Bleeding you inflict · Sceptres: Allies in your Presence have 20% increased Critical Damage Bonus
+tecrods-gaze	갑옷: 1초마다 생명력의 1.5% 재생 · 장화: 낮은 생명력 상태일 때 이동 속도 10% 증가 · 장갑: 생명력 소모 효율 25% 증가	Body armours: Regenerate 1.5% of maximum Life per second · Boots: 10% increased Movement Speed when on Low Life · Gloves: 25% increased Life Cost Efficiency
+guatelitzis-thesis	갑옷: 방지한 물리 피해의 10%를 생명력으로 회생 · 장화: 달리는 동안 1초마다 생명력 최대치의 5% 상실, 달리는 동안 이동 속도 25% 증가 · 투구: 지난 8초 이내 명중으로 상실한 생명력의 35%와 동일한 방어도 획득	Body armours: 10% of Physical Damage prevented Recouped as Life · Boots: Lose 5% of maximum Life per second while Sprinting, 25% increased Movement Speed while Sprinting · Helmets: Gain Armour equal to 35% of Life Lost from Hits in the past 8 seconds
+quipolatls-thesis	갑옷: 에너지 보호막이 최대일 때 방어도의 +75%가 카오스 피해에도 적용 · 장갑: 소환수가 타이머로 인해 부활할 때 플레이어의 에너지 보호막 재충전 시작 · 투구: 플레이어의 징표 활성화 시 영광이 필요한 스킬이 스킬의 최대 영광의 50% 생성	Body armours: +75% of Armour also applies to Chaos Damage while on full Energy Shield · Gloves: Your Energy Shield Recharge starts when your Minions are Revived by the timer · Helmets: A random Skill that requires Glory generates 50% of its maximum Glory when your Marks Activate
+citaqualotls-thesis	갑옷: 플레이어의 공물이 받은 피해의 50%를 생명력으로 회생 · 장화: 회피 구르기 시 생명력 최대치의 10%를 희생하여 같은 값의 가호 획득 · 장갑: 공물이 만료되면 유지형 소환수 중 하나 부활	Body armours: You Recoup 50% of Damage taken by your Offerings as Life · Boots: Sacrifice 10% of maximum Life to gain that much Guard when you Dodge Roll · Gloves: One of your Persistent Minions revives when an Offering expires
+jiquanis-thesis	장화: 이동 속도 증가 및 감소 수치를 에너지 보호막 재충전 속도에도 적용 · 장갑: 에너지 보호막 재충전이 마나 총 2000 소모 후 시작, 2초에 한 번씩만 발동 · 투구: 장착한 투구의 아이템 방어도 3당 마나 최대치 +1	Boots: Increases and Reductions to Movement Speed also apply to Energy Shield Recharge Rate · Gloves: Energy Shield Recharge starts after spending a total of, 2000 Mana, no more than once every 2 seconds · Helmets: +1 to maximum Mana per 3 Item Armour on Equipped Helmet
+ulamans-gaze	갑옷: 튕겨낸 명중의 피해 중 방지하는 피해 +3% · 장갑: 흘려보낸 적에 대한 치명타 명중 확률에 행운 적용 · 투구: 장착한 투구의 아이템 회피 1당 정확도 +1	Body armours: Prevent +3% of Damage from Deflected Hits · Gloves: Critical Hit chance is Lucky against Parried enemies · Helmets: +1 to Accuracy Rating per 1 Item Evasion Rating on Equipped Helmet
+cowardly-fate	혼돈의 시련 끝의 문에 놓고 시련의 대가에게 도전	Placed at the last door of the Trial of Chaos to face the Trialmaster
+deadly-fate	혼돈의 시련 끝의 문에 놓고 시련의 대가에게 도전	Placed at the last door of the Trial of Chaos to face the Trialmaster
+victorious-fate	혼돈의 시련 끝의 문에 놓고 시련의 대가에게 도전	Placed at the last door of the Trial of Chaos to face the Trialmaster

@@ -1,0 +1,73 @@
+# 시세판을 한 시간에 한 번 새로 만들어 깃허브 페이지에 올린다. 저장소에 커밋을 남기지 않는다.
+name: prices
+
+on:
+  schedule:
+    - cron: "7 * * * *"          # 새 시간대는 정시 몇 초 뒤에 나온다. 정시에는 깃허브가 붐벼 늦거나 빠지므로 비켜 간다
+  workflow_dispatch:             # 손으로 돌리기. 이때와 실패한 실행을 다시 돌릴 때는 새 자료가 없어도 가진 것으로 만들어 올린다
+
+permissions: {}
+
+concurrency:                     # 앞의 것이 아직 돌고 있으면 기다린다 (캐시와 올리기가 엇갈리지 않게)
+  group: prices
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      changed: ${{ steps.prices.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Restore hours
+        uses: actions/cache/restore@v6
+        with:
+          path: cache
+          key: hours-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: hours-
+
+      - name: Make data
+        id: prices
+        env:
+          LEAGUE: ${{ vars.LEAGUE }}            # 비워 두면 가장 붐비는 리그
+        run: python3 -X utf8 build/prices.py
+
+      - name: Save hours
+        if: ${{ !cancelled() && steps.prices.outputs.save == 'true' }}
+        uses: actions/cache/save@v6
+        with:
+          path: cache
+          key: hours-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Make pages
+        if: steps.prices.outputs.changed == 'true'
+        env:
+          BASE_URL: ${{ vars.BASE_URL }}        # 비워 두면 site.py 의 기본값
+        run: python3 -X utf8 build/site.py
+
+      - name: Pack pages
+        if: steps.prices.outputs.changed == 'true'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:                 # 올리는 일에만 준다. 바깥 자료를 읽는 build 에는 쓰기 권한이 없다
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
