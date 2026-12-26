@@ -1,6 +1,6 @@
 """웹 시세판의 자료(out/data/prices.json)를 만든다. 파이썬 3.10 이상, 표준 라이브러리만.
 
-    python -X utf8 prices.py                       없는 시간대만 받아 자료를 만든다 (깃허브 액션이 한 시간에 세 번)
+    python -X utf8 prices.py                       없는 시간대만 받아 자료를 만든다 (깃허브 액션이 한 시간에 한두 번)
     python -X utf8 prices.py --always              새로 받은 것이 없어도 만든다
     python -X utf8 prices.py --offline             받지 않고 가진 것으로만 만든다
     python -X utf8 prices.py --raw <폴더>          받아 둔 원본 응답(<시각>.txt)을 캐시에 넣고 만든다 (시험용, 받지 않는다)
@@ -686,8 +686,10 @@ def main(argv=None, get=http_get, clock=time.time):
         return 0
 
     local = bool(args.offline or args.raw)
-    # 손으로 돌렸거나 실패한 실행을 다시 돌린 것이면 새로 받은 것이 없어도 만들어 올린다
-    always = args.always or local or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" or os.environ.get("GITHUB_RUN_ATTEMPT", "1") != "1"
+    # 손으로 돌렸거나 실패한 실행을 다시 돌린 것이면 새로 받은 것이 없어도 만들어 올린다. 앞의 실행이 부른 것(CHAINED)은 예약과 같다
+    chained = os.environ.get("CHAINED") == "true"
+    by_hand = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and not chained
+    always = args.always or local or by_hand or os.environ.get("GITHUB_RUN_ATTEMPT", "1") != "1"
     last, fresh = dict(STATE) if local else read_state(args.cache), always
     if local:
         now = max((start for start in cache.hours if start <= finished(clock())), default=0)
@@ -723,7 +725,7 @@ def main(argv=None, get=http_get, clock=time.time):
     if not local:
         shown = board.newest if data else last["newest"]         # 쪽에 있게 될 값의 시간대
         old = now - shown >= ALARM * HOUR
-        if old and not (last["told"] or always):
+        if old and not (last["told"] or always or chained):      # 앞의 실행이 부른 것은 실패해도 메일이 갈 사람이 없다: 예약으로 돈 실행이 알리게 남겨 둔다
             print("%s. 새 값을 올릴 때까지 다시 알리지 않는다" % ("쪽에 있는 값이 %d시간 묵었다" % ((now - shown) // HOUR) if shown else "아직 올린 것이 없다"))
             data, code = None, 1
         made = {"league": board.league, "items": len(data["items"]), "newest": board.newest} if data else {}

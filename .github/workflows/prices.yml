@@ -1,27 +1,40 @@
 # 시세판을 한 시간에 한 번 새로 만들어 깃허브 페이지에 올린다. 저장소에 커밋을 남기지 않는다.
-# 예약은 한 시간에 세 번 걸어 둔다: 깃허브가 예약을 자주 빼먹는다 (2026-12-26: 여섯 번 가운데 한 번만 돌았다). 그 시간대를 이미 받았으면 요청도 올리기도 없이 끝난다 (전에 못 받은 시간대가 있으면 그것만 다시 묻는다).
+# 실행마다 맨 끝의 next 가 기다렸다가 다음 실행을 부른다: 깃허브가 예약을 자주 빼먹는다 (2026-12-26: 한 시간에 세 번 걸어 두어도 다섯 시간 동안 한 번도 돌지 않았다).
+# 예약은 그 고리가 끊겼을 때 다시 잇는 예비다. 그 시간대를 이미 받았으면 요청도 올리기도 없이 끝난다 (전에 못 받은 시간대가 있으면 그것만 다시 묻는다).
 name: prices
 
 on:
   schedule:
     - cron: "13,28,43 * * * *"   # 새 시간대는 정시 몇 초 뒤에 나온다. 정시와 그 앞뒤에는 깃허브가 붐벼 늦거나 빠지므로 멀찍이 비켜 간다
   workflow_dispatch:             # 손으로 돌리기. 이때와 실패한 실행을 다시 돌릴 때는 새 자료가 없어도 가진 것으로 만들어 올린다
+    inputs:
+      chained:                   # next 가 부른 것. 예약처럼 새 자료가 있을 때만 올린다
+        description: "Started by the previous run (leave off)"
+        type: boolean
+        default: false
 
 permissions: {}
-
-concurrency:                     # 앞의 것이 아직 돌고 있으면 기다린다 (캐시와 올리기가 엇갈리지 않게)
-  group: prices
-  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    concurrency:                 # 앞의 것이 아직 돌고 있으면 기다린다 (캐시가 엇갈리지 않게). 실행 전체에 걸면 next 가 기다리는 동안 다른 실행이 모두 막힌다
+      group: prices-build
+      cancel-in-progress: false
     permissions:
       contents: read
     outputs:
       changed: ${{ steps.prices.outputs.changed }}
+      again: ${{ steps.again.outputs.again }}
     steps:
+      - name: Pick the wait      # 새 시간대는 정시 몇 초 뒤에 나온다. 3~13분에 돌았으면 한 시간 뒤에, 아니면 그 무렵이 될 때까지 10분마다 본다
+        id: again
+        run: |
+          minute=$((10#$(date -u +%M)))
+          if [ "$minute" -ge 3 ] && [ "$minute" -le 13 ]; then again=next-hour; else again=soon; fi
+          echo "again=$again" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
@@ -37,6 +50,7 @@ jobs:
         id: prices
         env:
           LEAGUE: ${{ vars.LEAGUE }}            # 비워 두면 가장 붐비는 리그
+          CHAINED: ${{ inputs.chained }}
         run: python3 -X utf8 build/prices.py
 
       - name: Save hours
@@ -63,6 +77,9 @@ jobs:
     if: needs.build.outputs.changed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    concurrency:                 # 올리기도 하나씩. build 와 같은 묶음에 두면 뒤에 온 build 가 기다리던 올리기를 지운다
+      group: prices-pages
+      cancel-in-progress: false
     permissions:                 # 올리는 일에만 준다. 바깥 자료를 읽는 build 에는 쓰기 권한이 없다
       pages: write
       id-token: write
@@ -72,3 +89,48 @@ jobs:
     steps:
       - id: pages
         uses: actions/deploy-pages@v5
+
+  tell:                          # 고리가 부른 실행은 실패해도 메일이 갈 사람이 없다. 예약으로 돈 실행이 함께 실패해 대신 알린다
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    steps:
+      - name: Tell a failed chain
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          last=$(gh run list -R "$REPO" -w prices.yml -e workflow_dispatch -s completed -L 1 --json conclusion --jq '.[0].conclusion // empty') || last=
+          case "$last" in failure|timed_out|startup_failure) echo "앞의 실행이 실패로 끝났다 ($last). 그 실행의 기록에서 까닭을 본다"; exit 1;; esac
+
+  next:
+    needs: build
+    if: ${{ !cancelled() }}      # 이번 것이 실패해도 다음 것은 부른다
+    runs-on: ubuntu-latest
+    timeout-minutes: 90          # 환경의 대기 시간까지 세더라도 넘지 않게
+    permissions:
+      actions: write             # 다음 실행을 부르는 일에만 쓴다. 이 일은 코드도 바깥 자료도 받지 않는다
+    environment:                 # 기다리는 일은 환경의 대기 시간이 맡는다 (next-hour 58분, soon 10분). 그동안 기계를 쓰지 않는다
+      name: ${{ needs.build.outputs.again || 'next-hour' }}
+      deployment: false
+    steps:
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          REF: ${{ github.ref_name }}
+        run: |
+          for pause in 20 60 180 300 0; do
+            newest=$(gh run list -R "$REPO" -w prices.yml --json databaseId,status --jq '[.[] | select(.status != "completed") | .databaseId] | max // empty') || newest=   # 이미 끝난 실행은 고리를 잇지 못한다
+            if [ -n "$newest" ] && [ "$newest" != "$GITHUB_RUN_ID" ]; then echo "뒤에 온 실행이 잇는다: $newest"; exit 0; fi
+            started=$(gh api "repos/$REPO/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at) || started=
+            if [ -n "$newest" ] && [ -n "$started" ]; then
+              waited=$(( $(date +%s) - $(date -d "$started" +%s) ))
+              if [ "$waited" -lt 480 ]; then echo "기다리지 않고 왔다 (${waited}초). 환경의 대기 시간이 없어졌다. 쉬지 않고 돌지 않게 여기서 멈춘다"; exit 1; fi
+              if gh workflow run prices.yml -R "$REPO" --ref "$REF" -f chained=true; then exit 0; fi
+            fi
+            sleep "$pause"
+          done
+          echo "다음 실행을 부르지 못했다. 예약이 돌면 다시 이어진다"; exit 1
