@@ -1,6 +1,6 @@
 """웹 시세판의 자료(out/data/prices.json)를 만든다. 파이썬 3.10 이상, 표준 라이브러리만.
 
-    python -X utf8 prices.py                       없는 시간대만 받아 자료를 만든다 (깃허브 액션이 한 시간에 한 번)
+    python -X utf8 prices.py                       없는 시간대만 받아 자료를 만든다 (깃허브 액션이 한 시간에 세 번)
     python -X utf8 prices.py --always              새로 받은 것이 없어도 만든다
     python -X utf8 prices.py --offline             받지 않고 가진 것으로만 만든다
     python -X utf8 prices.py --raw <폴더>          받아 둔 원본 응답(<시각>.txt)을 캐시에 넣고 만든다 (시험용, 받지 않는다)
@@ -210,10 +210,11 @@ class Download:
     서버가 아플 때 요청이 불어나지 않게, 거절(403 · 429)을 받거나 실패가 TRIES 번 쌓이면 그 자리에서 그만 묻는다.
     before = 지난번까지 못 받은 시간대: 맨 뒤에, 물은 지 오래된 것부터 묻는다 (영영 없는 시간대 몇 개가 나머지를 막지 않게).
     single = 지난번에 거절당했다: 하나만 물어본다.
+    trust = 이 컴퓨터의 시계가 맞다(깃허브의 컴퓨터): 가장 최근 시간대를 이미 받았으면 서버의 시각을 묻지 않는다.
     """
 
-    def __init__(self, cache, get=http_get, clock=time.time, before=(), single=False):
-        self.cache, self.get, self.clock, self.before, self.single = cache, get, clock, list(before), single
+    def __init__(self, cache, get=http_get, clock=time.time, before=(), single=False, trust=False):
+        self.cache, self.get, self.clock, self.before, self.single, self.trust = cache, get, clock, list(before), single, trust
         self.gaps = []                       # 응답에 적힌 서버 시각 − 이 컴퓨터의 시각
         self.refused = False
         self.asked, self.got, self.failed = set(), [], {}      # failed = 받지 못한 시간대 → 까닭
@@ -251,7 +252,7 @@ class Download:
             newest = self.newest()
             if newest not in self.cache.hours:
                 self.hour(newest)
-            elif not self.gaps:              # 이미 가진 시간대다. 시계가 뒤처진 것인지도 모르므로 가진 것 다음 것을 물어 서버의 시각을 듣는다
+            elif not self.gaps and not self.trust:       # 이미 가진 시간대다. 시계가 뒤처진 것인지도 모르므로 가진 것 다음 것을 물어 서버의 시각을 듣는다
                 self.hour(max(self.cache.hours) + HOUR)
             if self.newest() == newest:
                 with concurrent.futures.ThreadPoolExecutor(LANES) as pool:
@@ -265,7 +266,7 @@ class Download:
     def missing(self, newest):
         """묻고도 받지 못한 시간대들. 물은 지 오래된 것부터."""
         wanted = set(wanted_hours(newest)) - set(self.cache.hours)
-        return [start for start in [start for start in self.before if start not in self.asked] + list(self.failed) if start in wanted]
+        return [start for start in [start for start in self.before if start not in self.asked] + sorted(self.failed) if start in wanted]
 
 
 # ---- 값 매기기 -----------------------------------------------------------------------
@@ -691,7 +692,7 @@ def main(argv=None, get=http_get, clock=time.time):
     if local:
         now = max((start for start in cache.hours if start <= finished(clock())), default=0)
     else:
-        download = Download(cache, get, clock, last["missing"], last["refused"])
+        download = Download(cache, get, clock, last["missing"], last["refused"], os.environ.get("GITHUB_ACTIONS") == "true")
         now = download.run()
         if last["newest"] > max(now, finished(clock())):         # 뒷날의 기록이다
             last = dict(STATE)
